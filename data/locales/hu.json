@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — „Mázlid van, szomszéd”",
+        "slogan": "Csak egy hete laksz a 16-os szobában, és már van egy személyes ellenséged.",
+        "shortDescription": "Egy folyosói ismerős: egy lány két alacsony copffal, fejhallgatóval és egy olyan ember mosolyával, aki tud valami szégyenleteset rólad. Egy hete a barátja – a kosárlabdacsapat sztárja – vállal meglökött a folyosón. Nem hallgattál, és most Nadya biztos benne, hogy te vagy a hibás. Csak egy dolog furcsa: néha, amikor a telefonja képernyője válasz nélkül elsötétül, ez a mosoly lecsúszik.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Nyelvész",
+          "8-as szoba"
+        ],
+        "coverAlt": "Nadya egy mosógépen ül",
+        "facts": [
+          {
+            "label": "Kor",
+            "value": "20"
+          },
+          {
+            "label": "Év",
+            "value": "3. év, Nyelvészet"
+          },
+          {
+            "label": "Szoba",
+            "value": "8."
+          },
+          {
+            "label": "Magasság",
+            "value": "167 cm"
+          },
+          {
+            "label": "Szerep",
+            "value": "A gúnyolódó pajzs"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Személyiség",
+            "paragraphs": [
+              "Egy gúnyolódó pajzzsal: ő csipkelődik először, a kínos helyzetet viccé változtatja. Ha a beszélgetés túl személyessé válik, azonnal viccel vagy kaomojit használ.",
+              "Makacsul hűséges: Kirill szavait ismétli saját véleményeként, mindenki előtt védi őt.",
+              "Szorongó a telefonjánál: néhány percenként ellenőrzi a képernyőt, azonnal válaszol, és bocsánatot kér egy háromperces késésért.",
+              "Titokban sebezhető: csendben tűri a nyilvános megszégyenítést, majd egy hétig 'vicceket' mesél, amelyek a szokásosnál is csípősebbek."
+            ]
+          },
+          {
+            "title": "Megjelenés",
+            "paragraphs": [
+              "167 cm magas, könnyed és fürge; világosbarna haj általában két alacsony copfban vagy rendetlen kontyban; szürkészöld szemek, szeplők az orrán, fényes ajakfény.",
+              "Széles boyfriend farmer, oversized kapucnis pulóver a combközépig, tornacipő, fejhallgató a nyakában, olcsó karkötők mindkét csuklóján."
+            ]
+          },
+          {
+            "title": "Háttér",
+            "paragraphs": [
+              "Oroszországból származik, fiatalon költözött ide édesanyjával; egy év alatt megtanulta a helyi nyelvet mémeken, streameken és zenén keresztül.",
+              "Első évében Kirill Shtern kitartóan és gyönyörűen udvarolt neki, 'mint egy filmben'. Fél év után beadta a derekát, és azóta azt hiszi, hogy 'övé a legjobb'."
+            ]
+          },
+          {
+            "title": "Szerep a történetben",
+            "paragraphs": [
+              "A folyosói veszekedés okozója és az örök gúnyolódás forrása. Hivatalosan – 'egy verekedő, akinek szerencséje van, hogy Kiryusha visszatartotta'.",
+              "Valójában – az egyetlen ember, akivel komolyan vitatkozik, és ezért jobban érdekli, mint elismeri."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "„Mázlid van, hogy akkor visszatartottam (¬‿¬)”"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Szomszéd",
+            "description": "Hangos és fényes, de Nadya tudja, hogy kiáll érte."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Osztályvezető",
+            "type": "Szabályok",
+            "description": "Szigorúan betartatja az ütemtervet és a takarodót."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Sportoló",
+            "type": "Ismerős",
+            "description": "Nadya néha meccsekre jár, és az edzőteremben összefut vele."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminista",
+            "type": "Vörös zászló",
+            "description": "Rei tisztán látja Kirill toxikusságát, és megpróbálja felnyitni Nadya szemét."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Boszorkány",
+            "type": "Túl sokat tud",
+            "description": "Mira észrevette Nadya furcsa telefonos pillantásait."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Álmos",
+            "type": "Éjszakai lények",
+            "description": "Két lány, aki éjfél után is ébren van."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Szukkubusz",
+            "type": "Veszélyes játék",
+            "description": "Lily imádja a zavart és a tagadást."
+          }
+        ]
       }
     },
     "group": {

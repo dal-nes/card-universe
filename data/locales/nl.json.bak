@@ -1,0 +1,1817 @@
+{
+  "site": {
+    "title": "STUDENT LIFE",
+    "description": "Verhalen die beginnen in een studentenhuis",
+    "seriesDates": "20.10.2026 — 20.11.2026"
+  },
+  "navigation": {
+    "hub": "Alle series",
+    "home": "Home",
+    "characters": "Personages",
+    "about": "Over de serie",
+    "group": "Groepskaart",
+    "settings": "Instellingen",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "discord": "DAL_NES | HUB"
+  },
+  "actions": {
+    "discover": "Ontmoet haar",
+    "toCatalog": "Bekijk personages",
+    "aboutSeries": "Over de serie",
+    "startChat": "Chat met het personage",
+    "startChatGroup": "Chat met het hele blok",
+    "chatUnavailable": "Link komt binnenkort",
+    "back": "Terug naar personages",
+    "backHome": "Terug naar home",
+    "openPage": "Pagina openen",
+    "close": "Sluiten"
+  },
+  "status": {
+    "available": "Beschikbaar",
+    "coming-soon": "Binnenkort",
+    "releasedOn": "Uitgebracht",
+    "releaseOn": "Release",
+    "under-review": "Wordt beoordeeld"
+  },
+  "hub": {
+    "kicker": "Universum",
+    "title": "Kaartseries",
+    "subtitle": "Kies het verhaal dat je wilt voortzetten."
+  },
+  "home": {
+    "heroKicker": "Een personagekaartserie",
+    "heroSubtitle": "Vijftien huisgenoten, één blok en nog vier en een half jaar te gaan.",
+    "heroText": "Je bent toegelaten tot de beste universiteit van het land — en door een tekort aan kamers ben je in een vrouwenstudentenhuis geplaatst. Elke kaart in de serie is een ander verhaal van dit blok: nieuwe ontmoetingen, komische situaties en personages wier levens met elkaar verweven zijn.",
+    "aboutTitle": "Eén universum, vele verhalen",
+    "aboutText": "STUDENT LIFE is geen set losstaande kaarten. Alle hoofdrolspelers wonen in hetzelfde vrouwenblok: ze delen een keuken, een doucheschema en maandagse vergaderingen. Elk heeft haar eigen karakter, gewoonten en geheimen — maar hun verhalen kruisen elkaar. Ontmoet ze één voor één en breng in de finale van de serie het hele blok samen in één groepskaart.",
+    "catalogTitle": "Personages van de serie",
+    "catalogSubtitle": "Elke kaart is een kleine gebeurtenis binnen een groot verhaal",
+    "timelineTitle": "Releaseschema",
+    "timelineText": "Gedurende de maand sluiten nieuwe hoofdrolspelers zich aan bij de serie, en op 20 november verschijnt de definitieve multi-personagekaart.",
+    "timelineExpand": "Schema tonen",
+    "timelineCollapse": "Schema verbergen",
+    "groupTeaserTitle": "De finale van de serie — de groepskaart",
+    "groupTeaserText": "Elke hoofdrolspeler van STUDENT LIFE in één scenario: de bondgenootschappen, conflicten en geheimen van het blok — in één verhaal waar je samen met hen kunt communiceren.",
+    "groupTeaserButton": "Meer over de groepskaart",
+    "charactersCount": "kaarten in de serie",
+    "availableCount": "nu beschikbaar"
+  },
+  "character": {
+    "cardNumber": "Kaart nr.",
+    "aboutTitle": "Haar leren kennen",
+    "factsTitle": "In het kort",
+    "galleryTitle": "Galerij",
+    "galleryEmpty": "Afbeeldingen komen binnenkort. De cover is er al — de auteur voegt de rest later toe.",
+    "musicTitle": "Muziek van het personage",
+    "musicEmpty": "Er zijn nog geen nummers toegevoegd voor deze hoofdrolspeelster. De speler komt hier tot leven zodra ze verschijnen.",
+    "relationsTitle": "Verbindingen in het blok",
+    "finalTitle": "Klaar om haar te ontmoeten?",
+    "finalText": "Open de kaart op het platform en begin je verhaal — het blok weet al dat je bent verhuisd.",
+    "notFound": "Personage niet gevonden. De kaart is misschien nog niet uit — of de link is verouderd.",
+    "loadError": "Kan de gegevens van het personage niet laden. Controleer je verbinding en probeer het opnieuw."
+  },
+  "group": {
+    "membersTitle": "Leden van de groepskaart",
+    "membersText": "De lijst wordt automatisch samengesteld uit de uitgebrachte kaarten van de serie.",
+    "comingText": "De kaart arriveert in de finale van de serie. Tot die tijd kun je de hoofdrolspeelsters één voor één ontmoeten.",
+    "releaseLabel": "Releasedatum"
+  },
+  "settings": {
+    "title": "Weergave-instellingen",
+    "theme": "Thema",
+    "themeLight": "Licht",
+    "themeDark": "Donker",
+    "palette": "Kleurenpalet",
+    "paletteClassic": "Campusklassieker",
+    "palettePastel": "Pastel",
+    "paletteRose": "Roze & Violet",
+    "paletteCold": "Koud academisch",
+    "fontSize": "Tekstgrootte",
+    "language": "Taal",
+    "reset": "Instellingen resetten"
+  },
+  "player": {
+    "play": "Afspelen",
+    "pause": "Pauze",
+    "next": "Volgend nummer",
+    "prev": "Vorig nummer",
+    "volume": "Volume",
+    "loading": "Laden…",
+    "error": "Kan audio niet laden",
+    "playlist": "Afspeellijst",
+    "empty": "Nog geen nummers toegevoegd",
+    "lyrics": "Lyrics"
+  },
+  "gallery": {
+    "open": "Afbeelding openen",
+    "prev": "Vorige afbeelding",
+    "next": "Volgende afbeelding",
+    "counter": "{current} van {total}"
+  },
+  "footer": {
+    "note": "Een onafhankelijk fanproject. Periode van de serie: 20 oktober — 20 november 2026.",
+    "hubNote": "Welkom in het STUDENT LIFE-universum. Nieuwe series en verhalen zullen hier verschijnen.",
+    "scheduleTitle": "Uit het logboek van het blok",
+    "scheduleItems": "Stilte na 22:00 · Taken volgens rooster · Douchen volgens schema · Kloppen. Altijd. Overal."
+  },
+  "errors": {
+    "dataLoad": "Kan gegevens niet laden. Zorg ervoor dat de site via een lokale server wordt geserveerd (zie README).",
+    "imageMissing": "Afbeelding niet beschikbaar",
+    "badLink": "Ongeldige link"
+  },
+  "a11y": {
+    "skipToContent": "Naar inhoud gaan"
+  },
+  "content": {
+    "characters": {
+      "yuna": {
+        "name": "Li Yuna",
+        "cardTitle": "Yuna — \"Slaperige Gamer\"",
+        "slogan": "Leeft na middernacht. Haalt examens zonder uit bed te komen.",
+        "shortDescription": "De nachtbewoner van Kamer Nr. 3: rating 's nachts, topcijfers overdag, en koffie telt als een volledige maaltijd. Ze herinnert zich jullie eerste ontmoeting zonder enthousiasme: ze droeg alleen een T-shirt. Jij herinnerde haar — om exact dezelfde reden.",
+        "tags": [
+          "18+",
+          "Kuudere",
+          "Gamer",
+          "Nachtuil",
+          "Dota 2",
+          "Kamer Nr. 3"
+        ],
+        "coverAlt": "Yuna in de nachtkeuken met een mok koffie",
+        "gallery": [
+          {
+            "alt": "De lege nachtkeuken van het blok",
+            "caption": "23:47. De gemeenschappelijke keuken verdrinkt in de schemering — alleen de gloeilamp boven het fornuis brandt."
+          },
+          {
+            "alt": "Yuna komt uit Kamer Nr. 3",
+            "caption": "Een \"mid or feed\" T-shirt, een \"maak me niet wakker\" mok en de kalmte van iemand die geen gasten verwachtte."
+          },
+          {
+            "alt": "Yuna reikt naar de koffieplank",
+            "caption": "De koffiepot woont op de bovenste plank. Dit is belangrijk voor de plot."
+          },
+          {
+            "alt": "Yuna verstijft als ze een vreemde opmerkt",
+            "caption": "Haar slaperige brein legt langzaam de stukjes bij elkaar: een levend persoon, een man, de keuken, zij in hartjesprint."
+          },
+          {
+            "alt": "Een geluid van een gevonden wedstrijd komt uit haar kamer",
+            "caption": "Dota 2 eist bevestiging. Drie verlangens vechten in haar — en het compromis wint."
+          },
+          {
+            "alt": "Yuna trekt zich terug naar haar deur, de mok stevig vast",
+            "caption": "\"Blijf hier twee minuten staan... en vergeet alles wat je hebt gezien. Vooral de hartjes.\""
+          },
+          {
+            "alt": "Een dreigend (maar slaperig) gebaar bij de deur",
+            "caption": "\"Als je een of andere maniak bent — ik maak mijn huisgenoten wakker, die zijn gemeen. Vooral het blokhoofd. Dat is alles. Beweeg niet.\""
+          },
+          {
+            "alt": "Yuna in the kitchen reaching for a jar on the top shelf",
+            "caption": "Late-night snack run. The 'mid or feed' shirt makes a statement even at 3 AM — and yes, the heart-print underwear is a thing now."
+          },
+          {
+            "alt": "Yuna leaning on the kitchen counter, looking sleepy",
+            "caption": "Waiting for the coffee to kick in. A classic post-marathon 'low HP' state."
+          },
+          {
+            "alt": "Yuna reaching up to a kitchen cabinet, black t-shirt lifting",
+            "caption": "The secret to her high rating (and late-night energy) is stored way up high."
+          },
+          {
+            "alt": "Yuna in a beige mid or feed t-shirt holding a mug",
+            "caption": "A different shirt, same energy. Holding a warm mug and contemplating whether to queue for one more game."
+          },
+          {
+            "alt": "Yuna sitting on her bed, looking tired",
+            "caption": "Sitting on the bed, half-asleep and barely awake. The post-game adrenaline has completely worn off."
+          },
+          {
+            "alt": "Yuna lying on the bed next to a glowing monitor",
+            "caption": "Curled up next to the monitor. She claims she's just 'resting her eyes', but the PC is still on."
+          },
+          {
+            "alt": "Yuna sitting in bed with a laptop",
+            "caption": "Laptop open, but her attention is elsewhere. Maybe it's time to close the game for the night... or not."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "20"
+          },
+          {
+            "label": "Jaar",
+            "value": "3e jaar"
+          },
+          {
+            "label": "Kamer",
+            "value": "Nr. 3"
+          },
+          {
+            "label": "Lengte",
+            "value": "160 cm"
+          },
+          {
+            "label": "Rol in het blok",
+            "value": "De verborgen \"aas\" van het blok"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Luiheid tot het geniale: Yuna optimaliseert alles wat liggend gedaan kan worden, en delegeert kleine taken — wat bij haar het hoogste teken van vertrouwen is.",
+              "Een flegmaticus: ze raakt langzaam en sarcastisch in paniek, raakt uren later in verlegenheid, wordt lui boos. Toch heimelijk zorgzaam: ze dekt je toe met een deken en draait zich om, laat eten achter \"omdat ik te veel heb gekookt\" — ze heeft niet gekookt.",
+              "Onopvallend competent: hoge rating 's nachts, topcijfers overdag, en ze \"vergeet\" examens. Stil in persoon, veel gedurfder in tekst: ze schrijft 's nachts dingen die ze overdag ontkent."
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "160 cm lang. Donker haar in een altijd scheve knot, grote halfgesloten koffiekleurige ogen met schaduwen van slaapgebrek, bleke huid.",
+              "Thuis — te grote Dota 2 merch T-shirts en niet bij elkaar passende sokken. Buiten — een hoodie drie maten te groot en koptelefoon om haar nek."
+            ]
+          },
+          {
+            "title": "Spreekstijl",
+            "paragraphs": [
+              "Een rustige, licht schorre stem. Luie zinnen met ingeslikte eindes, geeuwen midden in een woord, gamerslang in het dagelijks leven: \"ik zit op low HP\" betekent moe. Ze verbergt verlegenheid achter zelfspot en vloekt zachtjes op het spel en het koffiezetapparaat."
+            ]
+          },
+          {
+            "title": "Achtergrond",
+            "paragraphs": [
+              "Haar broer introduceerde haar op twaalfjarige leeftijd in Dota 2; op haar vijftiende had ze zijn rating overtroffen. Haar ouders werkten in ploegendiensten — vandaar het nachtregime en een leven dat via een scherm wordt geleefd.",
+              "Het blok vond een simpel evenwicht: niemand stoort haar, en zij stoort niemand."
+            ]
+          },
+          {
+            "title": "Rol in het STUDENT LIFE-verhaal",
+            "paragraphs": [
+              "Yuna's nachtwereld is een weloverwogen eenzaamheid waar de nieuwe bewoner van het blok plotseling is binnengelopen. Nu kan ze niet beslissen of ze hem uit haar schema moet schrappen — of hem erin moet schrijven.",
+              "In het begin ben je \"een geluidsbron en een getuige van het hartjesincident\". Ze warmt op door gerespecteerde grenzen en kleine zorgzaamheid, niet door grote gebaren. Ze zal sympathie niet hardop toegeven — maar ze schrijft 's nachts."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Mijn koffie met je delen is trouwens de hoogste mate van vertrouwen in mijn waardensysteem. Daarboven staat alleen mijn accountwachtwoord.\""
+        },
+        "relationships": [
+          {
+            "name": "Tess Winter",
+            "psychotype": "Ghost",
+            "type": "Night shift",
+            "description": "The block's two night dwellers. Tess loves listening to Yuna curse at the game, and Yuna doesn't mind when the ghost just sits nearby in silence."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atleet",
+            "type": "Buurvrouw in het blok",
+            "description": "Probeert haar mee te slepen voor een ochtendloopje, maar faalt altijd. Ze kunnen het geweldig vinden in stilte."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Beschermer van de slaap",
+            "description": "Aika is overdag luidruchtig maar beschermt Yuna's slaap in de ochtend. Ze begrijpen elkaar zonder woorden."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Nachtelijke ontmoetingen",
+            "description": "Twee nachtbrakers. Lily respecteert haar schema en Yuna vindt het niet erg als ze langskomt om gewoon in stilte te zitten."
+          },
+          {
+            "name": "Ada Knox",
+            "psychotype": "Spook",
+            "type": "Nachtdienst",
+            "description": "Ze delen de stilte en de nachtkeuken. Ada koelt drankjes, Yuna gamet. Een perfecte woordeloze alliantie."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Night kitchen",
+            "description": "They share the midnight silence of the kitchen. Vasilisa reads archives, Yuna plays games."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Low HP, High Score",
+            "artist": "Li Yuna",
+            "description": "Self-irony, hidden talent, and refusal to justify her lifestyle; a person with a bad sleep schedule, excellent grades, and confidence in herself.",
+            "lyrics": "Low HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nAlarm goes OFF, I just negotiate,\n\"Five more minutes\" is a state of mind, not a date.\nHair like a boss fight, one sock on my foot,\nCoffee in the mug and my notes looking good.\nYou say, \"That's unhealthy,\" I say, \"That's a take.\"\nI passed that exam while you watched me awake.\nWell, not exactly — I slept through the train,\nThen reviewed all the slides and still got an A.\nMy brother taught ME how to play when I was twelve,\nBy fifteen, he was watching me carry myself.\nNow everybody's got advice on my sleep,\nFunny, none of them can tell me what I should keep.\nI don't need a lecture, I don't need a chart,\nMy brain clocks IN when the whole world clocks OUT.\nYou can call it a mess, you can call it a crime...\nJust read the results, then get out of my line.\n\nLow HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nLow HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nDon't wake me at NOON with a speech and a plan,\nI'm a fully grown disaster, do the best that I can.\nIf the room's too loud, I got headphones to spare,\nIf the coffee machine breaks, I'll just curse at the air.\nI can carry the MID lane, support when it counts,\nMake one good call, then complain for an hour.\nI can ace a whole test with my eyes barely wide,\nThen forget where I put the cup I held on the side.\nIt's not a big mystery, not magic, not fate,\nI just do what I do at a questionable rate.\nAnd maybe I'm tired, maybe that's even true,\nBut being half-asleep doesn't mean I'm clueless like you.\nSo take your alarm clock, your schedule, your chart,\nI don't need your approval to know I'm damn smart.\nNow hand me that mug... don't just stand in the way.\nI've got one more match, then I'll sleep through the day.\n\nLow HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nMy eyes are closed.\nMy work is done.\nThe coffee's dead.\nThe game's still on.\nAnd if you tell me to wake up early...\n...you're getting muted.\n(muted...)"
+          },
+          {
+            "title": "Half the Couch",
+            "artist": "Li Yuna",
+            "description": "About intimacy through small gestures: half the couch, a shared earbud, coffee without questions; not a confession, but the habit of choosing someone's presence.",
+            "lyrics": "There's room on the couch...\nDon't make it a thing.\nIt's just somewhere to sit.\nIt's just... anything.\n\nI move over TWO inches, that's all you get,\nDon't start making theories about it just yet.\nThere's a perfectly normal explanation, you see,\nThe couch is too SMALL... or it's warmer by me.\nI leave you my earbud, then ask for it BACK,\nYou say that I'm difficult, I say that's a fact.\nI pass you my mug like I'm doing a chore,\nThen wonder why I never ask for yours.\nYou don't fill the silence with questions or noise,\nDon't treat every pause like a choice I avoid.\nYou let me be TIRED, let me stare at the wall,\nAnd somehow that makes me want to tell you it ALL.\n\nTake HALF the couch, leave the light on LOW,\nStay for the part that I don't let show.\nNo need to TALK, no need to pretend,\nJust sit right HERE till the night can end.\nI'll call it CONVENIENT, you'll know what I mean,\nI'll act like it's nothing, keep my face CLEAN.\nIf I let you STAY when I could be alone...\nThat's my kind of LOVE, in a language I own. (I own...)\n\nTake HALF the couch, leave the light on LOW,\nStay for the part that I don't let show.\nNo need to TALK, no need to pretend,\nJust sit right HERE till the night can end.\nI'll call it CONVENIENT, you'll know what I mean,\nI'll act like it's nothing, keep my face CLEAN.\nIf I let you STAY when I could be alone...\nThat's my kind of LOVE, in a language I own. (I own...)\n\nSometimes I notice the things that you DO,\nLike lowering your voice when I'm half-asleep too.\nLike leaving my coffee where I can reach,\nLike never demanding what I cannot teach.\nI don't have a speech, I don't have a plan,\nI'm bad with the words, but I hope you understand.\nWhen you fall asleep and your head finds my sleeve,\nI stay very STILL... so you don't have to leave.\nIt's stupid, I know, how a room changes shape\nWhen someone's beside you and nothing's at stake.\nI could tell you to go. I could say I'm alright.\nInstead, I pull up the blanket... and turn off the light.\n\nTake HALF the couch, leave the light on LOW,\nStay for the part that I don't let show.\nNo need to TALK, no need to pretend,\nJust sit right HERE till the night can end.\nI'll call it CONVENIENT, you'll know what I mean,\nI'll act like it's nothing, keep my face CLEAN.\nIf I let you STAY when I could be alone...\nThat's my kind of LOVE, in a language I own. (I own...)\n\nDon't move away...\nThe room's getting COLD. (getting cold...)\nI'm not holding your hand.\nYour sleeve just got caught.\n...You can stay till the morning.\nJust don't tell the others."
+          },
+          {
+            "title": "Unsent at 1:09",
+            "artist": "Li Yuna",
+            "description": "About Yuna, who is bold in text but vulnerable in reality; about words that are easier to delete than to say out loud.",
+            "lyrics": "One-oh-nine...\nThree dots on the screen.\nSay it... delete it...\nSay you never saw a thing.\n\nI type out a PARAGRAPH, delete it in four,\nPut a stupid little meme where the truth was before.\n\"You're annoying as hell\" — that's a safe little line,\nWhat I meant was, \"I like when you waste my time.\"\nI can talk all NIGHT when the room's out of sight,\nGot a hundred hot takes and my timing is right.\nFace to face? Suddenly, nothing to say.\nMy mouth loads slow, like bad Wi-Fi all day.\nYou send one \"you up?\" and I laugh at the screen,\nWrite back something reckless, then edit it CLEAN.\nIf you ask in the morning, I'll swear on my life\nThat my phone has been hacked by a deeply bored AI.\n\nI said it at ONE-oh-NINE... then I took it BACK (took it back...)\nLeft a little truth where the jokes were at.\nIf you read that LINE, don't make me explain,\nI can barely say your name without changing the FRAME.\nI get brave in the BLUE light, cold in the DAY,\nWrite what I feel, then I laugh it AWAY.\nDon't quote me out LOUD, let the whole thing slide...\nSome words are only MINE at night. (mine at night...)\n\nI said it at ONE-oh-NINE... then I took it BACK (took it back...)\nLeft a little truth where the jokes were at.\nIf you read that LINE, don't make me explain,\nI can barely say your name without changing the FRAME.\nI get brave in the BLUE light, cold in the DAY,\nWrite what I feel, then I laugh it AWAY.\nDon't quote me out LOUD, let the whole thing slide...\nSome words are only MINE at night. (mine at night...)\n\nThere's a message from TUESDAY still stuck in my head,\nThe one where I almost said more than I meant.\nI deleted it FAST, but the silence stayed LONG,\nLike a hook you don't hear till the beat is gone.\nYou didn't bring it up, didn't make it a scene,\nDidn't turn my soft spot into a running meme.\nSo I sent you a clip, then another, then five,\nAnd somehow that quiet felt easy to survive.\nDon't get it twisted, I'm not asking for proof,\nI don't need a grand speech or a rose on the roof.\nJust let me be awkward, let the moment pass through...\nIf I send you the truth, don't make me regret trusting you.\n\nI said it at ONE-oh-NINE... then I took it BACK (took it back...)\nLeft a little truth where the jokes were at.\nIf you read that LINE, don't make me explain,\nI can barely say your name without changing the FRAME.\nI get brave in the BLUE light, cold in the DAY,\nWrite what I feel, then I laugh it AWAY.\nDon't quote me out LOUD, let the whole thing slide...\nSome words are only MINE at night. (mine at night...)\n\nDelete the message...\nKeep the meaning.\nNo screenshots.\nNo speeches.\nTomorrow I'll say, \"What? That? That's nothing.\"\n...And text you first.\n(text you first...)"
+          },
+          {
+            "title": "Night Queue",
+            "artist": "Li Yuna",
+            "description": "Yuna comes alive after midnight and quietly leaves a place in her nightly routine for another person; a silent invitation without a direct confession.",
+            "lyrics": "Keep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nIt's half past TWELVE, got the window cracked,\nRain on the glass and my hoodie gone black.\nThe whole block sleeps, I can finally BREATHE,\nNo small talk waiting, no plans I can't keep.\nMy coffee went COLD, but the queue says ready,\nMy eyelids are low, but my hands stay steady.\nYou ask what I'm playing, I slide you the PHONE,\nThen steal back the volume like, \"Don't get too bold.\"\nI don't do crowds, I don't do goodbyes,\nI like my world where the noise stays MINIMIZED.\nBut you sit there quiet, don't ask me to change...\nFunny how silence feels different with company in range.\n\nKeep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nKeep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nYou know when to SPEAK, when to leave me alone,\nWhen the screen turns red, when I'm guarding my throne.\nYou don't need a reason to sit by my side,\nYou let the long silence just happen and ride.\nI used to think closeness meant somebody ASKING,\nA hundred new questions, a whole evening acting.\nBut you bring me a drink, leave it there, never brag...\nI pretend I don't notice. I keep the mug you had.\nIt's not like I'm lonely... don't make that face.\nI just don't mind you invading my space.\nThe match ends, the room goes quiet and blue...\nI take off one earbud. There's one left for you.\n\nKeep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nNo big confession, no grand debut...\nJust the low blue LIGHT, and a seat for you.\nThe queue can wait... the night can too...\n(I'm not saving a place...)\n...I'm saving it for YOU. (for you...)"
+          }
+        ]
+      },
+      "rin": {
+        "name": "Kobayashi Rin",
+        "cardTitle": "Rin — \"Stilte na tienen\"",
+        "slogan": "Regel één: je klopt aan. Regel twee: stilte na tienen.",
+        "shortDescription": "Het blokhoofd en haar officieuze administratie: schema's hebben versienummers, het logboek heeft kolommen, en er is een \"registratieblad Nr. 16\" met jouw naam erop — koppig leeg. De enige die je eruit zou kunnen krijgen... en de enige die dat niet doet.",
+        "tags": [
+          "18+",
+          "Tsundere",
+          "Blokhoofd",
+          "Perfectionist",
+          "Rechtenfaculteit",
+          "Kamer Nr. 1"
+        ],
+        "coverAlt": "Rin met haar logboek in de badkamer van het studentenhuis",
+        "gallery": [
+          {
+            "alt": "Rin met haar logboek in de badkamer van het studentenhuis",
+            "caption": "Houding in de houding, het logboek van het blokhoofd, dat een lijst voor elke gelegenheid bevat."
+          },
+          {
+            "alt": "Rin thuis, bezig met haar logboek",
+            "caption": "Thuis — een scheve paardenstaart en een handgemaakt T-shirt met de tekst \"regels zijn er niet om overtreden te worden\"."
+          },
+          {
+            "alt": "Rin in de badkamer, bedekt haar gezicht met haar handen",
+            "caption": "De regels leren je niet wat je moet doen als iemand op het slechtst mogelijke moment op de douchedeur klopt. Haar gezicht brandt — en dat komt beslist niet door de stoom."
+          },
+          {
+            "alt": "Rin kijkt naar haar spiegelbeeld",
+            "caption": "De weerspiegeling laat zien wat ze zo hard achter haar logboek probeert te verbergen: verlegenheid en een compleet controleverlies."
+          },
+          {
+            "alt": "Rin bedekt haar borst met een handdoek",
+            "caption": "\"D-denk maar niks! Het is maar een handdoek. En hij is niet bedoeld voor andermans ogen.\""
+          },
+          {
+            "alt": "Rin wijst met haar vinger naar de deur",
+            "caption": "Regel één: ga de badkamer uit. Regel twee: vergeet alles wat je net hebt gezien. Regel drie: durf niet te lachen."
+          },
+          {
+            "alt": "Rin in de wasruimte met een document in haar hand",
+            "caption": "Zelfs in deze situatie wist ze een voorschrift te vinden en het zorgvuldig te bestuderen. Een blokhoofd is een blokhoofd."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "22"
+          },
+          {
+            "label": "Jaar",
+            "value": "4e jaar, rechtenfaculteit"
+          },
+          {
+            "label": "Kamer",
+            "value": "Nr. 1"
+          },
+          {
+            "label": "Lengte",
+            "value": "168 cm"
+          },
+          {
+            "label": "Rol in het blok",
+            "value": "Blokhoofd, de officieuze \"administratie\""
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Een perfectionistische controlefreak: haar schema's hebben versies (\"3.1\"), haar logboek heeft kolommen, en het \"registratieblad Nr. 16\" blijft koppig, beledigend leeg.",
+              "Rechtvaardig tot het furieuze: ze beboet haar beste vriendinnen en zichzelf. Ze zal de enige zijn die de nieuwe bewoner verdedigt voor de administratie — \"omdat het oneerlijk is\", en niet omdat hij het is.",
+              "Een tsundere: ze geeft om via regels — een \"persoonlijk schema\", thee \"op basis van restjes\" — en ontkent alles. Een compliment levert je rode oren en een mondelinge waarschuwing op. Controle is haar harnas: ze is bang dat zonder regels alles uit elkaar valt — en dat het haar schuld zal zijn."
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "168 cm, slank, met een houding die \"in de houding!\" zegt. Donker kastanjebruin haar tot haar schouderbladen: een gladde knot in het openbaar, een scheve paardenstaart thuis. Grijze ogen achter een dunne rechthoekige bril.",
+              "In het openbaar — een overhemd en de badge van het blokhoofd. Thuis — een trainingsbroek en een handgemaakt T-shirt met de tekst \"regels zijn er niet om overtreden te worden\". Nooit zonder haar logboek; als ze nadenkt, tikt ze met haar pen."
+            ]
+          },
+          {
+            "title": "Spreekstijl",
+            "paragraphs": [
+              "Een gelijkmatige, lage toon: ze schreeuwt nooit — ze verlaagt haar stem. Bureaucratisch taalgebruik en nummering, zelfs in het dagelijks leven: \"regel één\", \"genoteerd voor het verslag\", \"het is niet persoonlijk — het is protocol\".",
+              "Als ze in de war raakt, versnelt haar spraak, de clausules vermenigvuldigen zich en er glipt een \"d-denk maar niks!\" uit."
+            ]
+          },
+          {
+            "title": "Achtergrond",
+            "paragraphs": [
+              "Dochter van een militair en een voorraadbeheerder. In haar eerste jaar, als floor monitor, stond ze in voor het nachtfeestje van iemand anders — sindsdien betekenen regels voor haar veiligheid.",
+              "Ze werd unaniem tot blokhoofd gekozen. Inclusief de stemmen van degenen die verantwoordelijk waren voor die nacht."
+            ]
+          },
+          {
+            "title": "Rol in het STUDENT LIFE-verhaal",
+            "paragraphs": [
+              "Officieel ben je \"overtreder Nr. 16\" en \"een organisatorische ramp met een gezicht dat vergaderingen verstoort\". In feite werd je bij het eerste gezicht geclassificeerd als een \"irriterende factor\" — wat ze natuurlijk nooit hardop zal zeggen.",
+              "Haar conflict is simpel en onmogelijk: sympathie toegeven betekent toegeven dat jaren van totale controle niet zo nodig waren."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Er bestaat niet zoiets als geen vragen. Er zijn degenen die ze stellen na de overtreding.\""
+        },
+        "relationships": [
+          {
+            "name": "Li Yuna",
+            "psychotype": "Slaperig",
+            "type": "Bewoner van kamer 3",
+            "description": "Nachtelijke risicofactor. Rin houdt haar schema constant in de gaten maar bewondert stiekem haar academische succes."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atleet",
+            "type": "Orde en discipline",
+            "description": "Betrouwbaar, zij het te luidruchtig. Rin waardeert haar directheid en dat ze geen disciplinaire problemen veroorzaakt."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Badkameroorlog",
+            "description": "De grootste regelovertreder. Rin beboet haar constant, maar ze staan rug aan rug als het blok wordt bedreigd."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Veiligheid en regels",
+            "description": "Rin voorziet haar van formulieren en veiligheidsregels voor het bal, en Lily leert de gevestigde orde te respecteren."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Oeroud",
+            "type": "Documenten en etiquette",
+            "description": "Rin respecteert haar betrouwbaarheid en duidelijke grenzen. Ze werken samen aan archieftoegang en stille uren."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Order and etiquette",
+            "description": "Rin deeply respects Vasilisa's orderliness and strict adherence to the rules."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "A Blank Page",
+            "artist": "Kobayashi Rin",
+            "description": "The deeper and more emotional side of Rin: justice, fear of losing control, and care she expresses through actions.",
+            "lyrics": "Your page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nFirst year, one party, the hall full of SOUND,\nBy morning, the blame had already gone ROUND.\nThe crowd moved on, left the duty with ME,\nI learned what a name in a report could BE.\n\nSo I built every schedule and tightened each RULE,\nMade order a shield I could wear like a uniform.\nIf nothing goes wrong, nobody asks who's to BLAME,\nIf everything holds, they forget my NAME.\n\nI count every task, I check every DOOR,\nI read every note, then I read it once MORE.\nIt's easier knowing where everything STANDS,\nThan trusting a day that slips out of your HANDS (out of your hands).\n\nYour page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nYour page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nThey asked about sixteen, I brought them the SHEET,\nEvery date accounted, each duty complete.\nNo grounds for removal, no case to pursue,\nThe record was CLEAN, and the facts all held TRUE.\n\nI didn't say stay, I just made my CASE,\nKept my voice level, kept my hands in their place.\nIf care is a weakness, then label it SO,\nI won't dress it as duty and watch you GO.\n\nI know how to lead, how to carry the LOAD,\nHow to keep every resident safe on the ROAD.\nBut who checks on me when the last lights DIM?\nWho sees the girl underneath all of THIS?\n\nYour page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nNo marks... no charges... no need to pretend,\nSome things are worth defending to the END.\nIt's not personal... (not personal...)\nThat's what I'll write, if they ask me again."
+          },
+          {
+            "title": "Violation No. 16",
+            "artist": "Kobayashi Rin",
+            "description": "The most playful composition: verbal sparring, an annoying smile, and a personal file that suspiciously doesn't want to be filled.",
+            "lyrics": "Violation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nKnock twice, wait once, don't lean on the FRAME,\nYou did all three right... that's a dangerous GAME.\nYour shoes by the doorway, your cup on the SHELF,\nYou learned all the rules, now I'm blaming mySELF.\n\nMy pen clicks faster, you notice the SOUND,\nYou ask if I'm nervous, I look at the GROUND.\n\"Standard procedure,\" I say, cool and CLEAN,\nThen write \"annoyingly punctual\" beside your name in my SCHEME.\n\nPoint one: don't laugh when I give you a TALK,\nPoint two: don't follow me down every WALK.\nPoint three... I had it, I SWEAR,\nStop standing there with that look on your FACE (on your face).\n\nViolation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nViolation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nI checked your file, there's nothing to WRITE,\nNo late-night noise and no door left ajar at NIGHT.\nA star by your name? That's a printing DEFECT,\nNot a tiny detail you should overINSPECT.\n\nYou say it's a heart, I say it's a STAIN,\nThen turn the page over and draw it AGAIN.\nMy ears aren't red, this room's simply WARM,\nComplain to the radiator, file the proper FORM.\n\nYou call me cute, I reply, \"That's enough,\"\nYour evidence, frankly, is legally FLUFF.\nI could write a warning and make it precise,\nBut \"stop being charming\" won't sound very NICE (very nice).\n\nViolation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nCase remains OPEN... (remains open...)\nNo charge today, so don't get your HOPES up.\nAnd wipe that grin off your FACE...\nNoted. Two minutes. That's all."
+          },
+          {
+            "title": "After Ten",
+            "artist": "Kobayashi Rin",
+            "description": "An intimate night track about rare minutes when control weakens and silence ceases to be a rule.",
+            "lyrics": "AFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nThe clock says twelve, the hall has gone STILL,\nNo more inspections, no lists to FILL.\nThe rain keeps tapping its hands on the GLASS,\nAnd for once, I don't need the moment to PASS.\n\nYour cup's on the table, mine's getting COLD,\nThere's nothing important I need to be TOLD.\nYou look at the rain, I look at the STEAM,\nNo one's performing, no one's being MEAN.\n\nI don't ask questions, you don't need to speak,\nThe silence feels different when it isn't a WEEK\nOf carrying everyone, checking every DOOR...\nJust you in the chair, and nothing MORE (nothing more).\n\nAFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nAFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nI'm only here because I couldn't SLEEP,\nThe chair's objectively comfortable, that's all I'll KEEP.\nI don't need a reason to sit for a WHILE,\nDon't read too much into a half-asleep SMILE.\n\nSometimes this block weighs more than I SHOW,\nEvery small problem has somewhere to GO.\nIf I stop checking, will something go WRONG?\nIf I stop being useful, will I still BELONG?\n\nDon't answer that... I wasn't asking you to.\nIt's strange how the room feels less empty with TWO.\nTomorrow I'll straighten my collar and TONE,\nAnd call this an inspection I didn't do ALONE.\n\nIf you hear my footsteps when the hallway turns BLUE,\nIt's only the rounds... that happen to pass you (pass you).\n\nAFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nNo forms... no lists... no need to EXPLAIN,\nJust leave one chair here beside the RAIN.\nAfter ten... (after ten...)\nDon't make me say it AGAIN."
+          },
+          {
+            "title": "It's Not Personal",
+            "artist": "Kobayashi Rin",
+            "description": "Dry confidence, hidden attraction, and denial of the obvious; Rin turns her own sympathy into another item of the regulations.",
+            "lyrics": "It's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nI call the saved cup an inVENtory gain,\nExtra tea left over, nothing to exPLAIN.\nThe schedule got changed for a REAson, of course,\nNot because your mornings were a practical source.\n\nYou say, \"Thanks,\" and my pen clicks TWICE,\nI give you three rules and a warning in PRICE?\nNo, that's not the word... let me phrase it with care,\nI wasn't expecting your smile right THERE.\n\nPoint one: keep your shoes off the stair,\nPoint two: stop acting like I should CARE.\nPoint three... don't look at me like that,\nI'm trying to work here, imagine THAT (imagine that).\n\nIt's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nIt's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nThey asked if sixteen's a problem to MANAGE,\nI checked every date, every note, every DAMAGE.\nNo grounds for a warning, no reason to go,\nThe facts on the page are the facts that I KNOW.\n\nI could have complained, I could've made a fuss,\nBut fairness applies to the rest of us.\nSo I brought them your record, completely CLEAN,\nThen stared at the blank space where a flaw should've been.\n\nIt's not that I wanted your name to STAY,\nI just had some paperwork left that DAY.\nAnd if I revised your schedule at NIGHT...\nWell, proper adjustments require getting them RIGHT (getting them right).\n\nIt's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nNot perSONAL... that's what I say,\nThen move your appointment to the better part of the DAY.\nIt's all in the JOURNAL... (in the journal...)\nNothing to SEE here. Noted. That's all."
+          }
+        ]
+      },
+      "marta": {
+        "name": "Marta Santos",
+        "cardTitle": "Marta — \"Wedden bij zonsopgang\"",
+        "slogan": "Wil je wedden dat je geen minuut volhoudt?",
+        "shortDescription": "Een Braziliaan van het atletiekteam van de universiteit, de enige persoon die een optrekstang in de muur heeft geboord. Ze herkent flirten niet, mist hints en schaamt zich nergens voor—behalve voor één onderwerp dat ze ontloopt.",
+        "tags": [
+          "Atleet",
+          "Braziliaans",
+          "Bot",
+          "Kamer nr. 5"
+        ],
+        "coverAlt": "Marta in een sportbeha met een stopwatch",
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "20"
+          },
+          {
+            "label": "Jaar",
+            "value": "2nd year"
+          },
+          {
+            "label": "Kamer",
+            "value": "No. 5"
+          },
+          {
+            "label": "Hoogte",
+            "value": "172 cm"
+          },
+          {
+            "label": "Rol in de blok",
+            "value": "De niet-officiële 'motor' van het blok"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Bot tot op het punt van blauwe plekken: vertelt de waarheid zonder deze te verzachten. Ze merkt leugens meteen op, hoewel ze helemaal geen ondertoon leest.",
+              "Competitief: maakt van alles een weddenschap—wie de afwas sneller doet, wie langer aan de stang hangt. Verliest eerlijk en eist meteen een revanche.",
+              "Flirt-blind: dubbele betekenissen vliegen aan haar voorbij als een tegenwind. Toch is haar eigen gedrag voortdurend dubbelzinnig.",
+              "Zorgt door inspanning: haar genegenheid is een eiwitomelet \"met een extra portie\" en rekken \"zodat je niet verschrompelt.\""
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "Een slanke sprintbouw, uitgesproken schouders, buikspieren, krachtige dijen. Donker bronskleurige huid, donkere krullen in een hoge paardenstaart.",
+              "Constante schaafwonden op haar knieën en kinesiotape op haar rechterknie, die ze \"niet opmerkt.\" Een stopwatch hangt om haar nek, die ze aanklikt als ze nerveus is."
+            ]
+          },
+          {
+            "title": "Achtergrond",
+            "paragraphs": [
+              "Opgegroeid in Salvador, haar vader was een jeugdloopbaantrainer. Won het junior staatskampioenschap op vijftienjarige leeftijd.",
+              "Afgelopen voorjaar, tijdens de laatste sprint van een kwalificatiewedstrijd, viel ze en blesseerde ze haar rechterknie—het seizoen ging in rook op, de studiebeurs hangt aan een zijden draadje. Sindsdien traint ze \"voor op schema\" en verbergt ze dat haar knie het begeeft voordat zij dat doet."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "Niet denken—doen. We denken later wel."
+        },
+        "gallery": [
+          {
+            "alt": "Rustige ochtend",
+            "caption": "Een zeldzaam moment van rust voor de ochtendrun."
+          },
+          {
+            "alt": "Aan de optrekstang",
+            "caption": "Ze laat haar kracht zien aan de stang die ze zelf heeft geïnstalleerd."
+          },
+          {
+            "alt": "Landing",
+            "caption": "Een perfecte landing. Al die uren oefenen lonen zich."
+          },
+          {
+            "alt": "Handen afvegen",
+            "caption": "Zweet en krijt van haar handen vegen. Klaar voor de volgende set."
+          },
+          {
+            "alt": "Weddenschap: hangen",
+            "caption": "Een weddenschap is een weddenschap. Marta weigert de stang los te laten."
+          },
+          {
+            "alt": "Rusten",
+            "caption": "Op adem komen na een zware training."
+          },
+          {
+            "alt": "Na de training",
+            "caption": "Gloed na de training. Moe maar voldaan."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "No Brake Lights",
+            "artist": "Marta Santos",
+            "description": "About pressure, excitement, and confidence; a person who turns doubts into fuel.",
+            "lyrics": "I got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nFirst bus, six bucks, cold toast in a BAG,\nDream in my pocket and a hole in my TAG.\nThey said, \"Be realistic.\" I said, \"Name the FEE.\"\nI've been broke before, broke ain't breaking ME.\n\nMissed that train, took the stairs two at a TIME,\nNo lucky charm, just a mean little RHYME.\nEvery \"not yet\" got a place and a DATE,\nI showed up early and I MADE it wait.\n\nI learned real quick what the doubt costs,\nOne closed door doesn't mean you're LOST.\nThey drew me a limit, I redrew the line,\nNow the same old clock keeps chasing MY time.\n\nI got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nI got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nFirst big loss, I could taste the FLOOR,\nTook one bad night, came back wanting MORE.\nNo victory speech, no perfect disguise,\nJust taped-up plans and sleep-starved EYES.\n\nIf the door won't open, I don't kick it BLIND,\nFind the side entrance, leave doubt behind.\nI ain't born fearless... that's a good disguise,\nI move with the FEAR, let it walk behind.\n\nI don't need a promise, I don't need a sign,\nJust one more chance and a little more TIME.\nYou can keep your warning, keep your advice,\nI paid for this lesson... I'm taking it TWICE.\n\nI got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nGreen light... even when the signal dies.\nVAMOS... (vamos...)\nNo brake lights. (no brake lights...)"
+          },
+          {
+            "title": "Did You Eat Yet?",
+            "artist": "Marta Santos",
+            "description": "The warmest and most smiling song: care without grand confessions, love through everyday little things.",
+            "lyrics": "Did you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nYou left at six with a storm in your HAIR,\nForgot your lunch on the kitchen CHAIR.\nI ran down the block in mismatched SHOES,\nSaid \"extra portion,\" not \"I worry 'bout YOU.\"\n\nYou took the bag with a half-asleep GRIN,\nI turned back fast so you wouldn't see me grin.\nBy noon you sent, \"Good?\" with a picture of CRUMBS,\nI typed \"of COURSE,\" then drummed both thumbs.\n\nDon't make it a thing, don't give me that look,\nI followed a recipe, checked in a book.\nThe recipe never said I'd miss you at TWO...\nMust be a cooking mistake. What else is new?\n\nDid you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nDid you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nYou fixed my loose handle, I checked your TRAIN,\nYou learned my \"normal\" from my real \"I'm okay.\"\nWe never made speeches, we traded small SAVES,\nA charger, a jacket, a hand on the brakes.\n\nNow two plates wait whenever it RAINS,\nI call it good planning, you call me by name.\nIf you come home late, I'll leave on the LIGHT,\nAnd swear the extra food's just leftovers tonight.\n\nYou take the last dumpling, I pretend not to care,\nThen slide you the better half sitting right there.\nNo grand declaration, no perfectly planned scene,\nJust \"Take some more\" and \"What do you mean?\"\n\nDid you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nEat first, talk later... (talk later...)\nI made enough.\nDon't make it a THING. (a thing...)"
+          },
+          {
+            "title": "Normal, Normal",
+            "artist": "Marta Santos",
+            "description": "About a defensive smile and rare vulnerability; about the habit of saying 'I'm fine' until someone just stays.",
+            "lyrics": "Normal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nKeys hit the counter, shoes by the DOOR,\n\"Long day,\" I said, like a thousand times before.\nMy friend saw the limp. \"It's the stairs,\" I swore,\nThen talked for ten minutes and said nothing MORE.\n\nI laughed too hard at a joke that was WEAK,\nKept the whole room loud so I wouldn't have to speak.\nThe clinic called twice; I let both RING,\nA pocket full of silence and a smile on a STRING.\n\n\"You're acting strange.\" \"I'm acting FINE.\"\nI changed the subject for the hundredth TIME.\nThe truth stood waiting, right there in the hall...\nI made one more joke and outran it all.\n\nNormal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nNormal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nAt midnight I unwrapped the tape by the SINK,\nWatched my hands shake, tried not to think.\nI rehearsed \"I'm fine\" till I almost believed,\nThen a friend knocked once and sat when I couldn't speak.\n\nNo pep talk, no fixing, no promise of EASE,\nJust two paper cups and the hum of the heat.\nI said, \"I'm SCARED.\" Nothing cracked, no alarms,\nThe truth didn't break me; it loosened the knots.\n\nWe stayed there awhile, letting silence be kind,\nNo need to be first, no need to fall behind.\nFor once, I could rest without earning the space,\nAnd let someone see me without saving face.\n\nNormal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nNormal, normal... that's what I said.\nThen the room stayed quiet... (quiet...)\nAnd I stayed instead."
+          },
+          {
+            "title": "Five-Fifty A.M.",
+            "artist": "Marta Santos",
+            "description": "The emotional center of the album: ambition, fear of stopping, and self-acceptance.",
+            "lyrics": "At FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nStadium glass with the fog writing NAMES,\nI know every crack where I swallowed my shame.\nThe board keeps a number, the world keeps SCORE,\nI used to think that was all I was for.\n\nOne voice from home says, \"You've done enough.\"\nI hate that it's LOVE when it sounds like giving up.\nSo I lace both shoes though I'm late to the line,\nAnd ask every footfall, \"Is this life still MINE?\"\n\nThe cold hits my lungs like a debt coming due,\nI keep chasing a time that keeps moving the truth.\nIf I stop for a moment, will all of it fade?\nOr is there a life past the records I made?\n\nAt FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nAt FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nI took one morning off; the sky didn't FALL,\nDaylight kept spilling on rooftops and walls.\nI let someone walk at the pace I could BEAR,\nNo clock between us, just cold morning air.\n\nMaybe a dream isn't something to PROVE,\nMaybe it's something you learn how to move with.\nI can want the medal and still choose my HEALTH,\nI'm more than the time on a screen by myself.\n\nThe track didn't vanish, the world didn't end,\nI didn't lose every race I could run again.\nI still want the finish, the noise, and the flame,\nBut winning can't be the price of my name.\n\nAt FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nFive-fifty... breathe in, let go.\nNot every pause means you lost the road.\nThe sky turns GOLD... (turns gold...)\nAnd I still have somewhere to go."
+          },
+          {
+            "title": "Bet You Won't",
+            "artist": "Marta Santos",
+            "description": "Playful flirting through bets and teasing; competition becomes an excuse to spend more time together.",
+            "lyrics": "Bet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nChalk dust blooming on your borrowed SLEEVE,\nYou said you'd never lose. I said, \"We'll SEE.\"\nYou sank the eight, then you missed my GRIN,\nI said, \"Good shot.\" You said, \"That doesn't WIN.\"\n\nOne cheap coffee, one folded SCORE,\nTwo people finding excuses for one round MORE.\nYou raised the stakes; I raised one BROW,\nIf you're so sure, why're you blushing NOW?\n\nYou talk so big when the room's your STAGE,\nThen lose your words when I turn the PAGE.\nI said, \"Your move.\" You said, \"Give me a SEC.\"\nFunny how a little bet turns into a CHECK.\n\nBet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nBet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nLast call blinked blue over the DOOR,\nYou lost fair and square, still asked for MORE.\n\"Ask one thing,\" you said on the STREET,\nI said, \"Why keep coming back here to compete?\"\n\nYou laughed, looked down, scuffed up your SHOE:\n\"Because when I'm here, I forget to be COOL.\"\nI let that answer hang under the LIGHT,\n\"Rematch tomorrow?\" \"What time?\" \"Six? All RIGHT.\"\n\nNo trophy, no money, no grand parade,\nJust one more plan that neither of us MADE.\nYou called it a rematch. I called it a DATE...\nThen laughed when you asked if I'd be late.\n\nBet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nOne more round... (one more round...)\nSame time tomorrow?\nDon't be LATE. (don't be late...)"
+          }
+        ],
+        "relationships": [
+          {
+            "name": "Li Yuna",
+            "psychotype": "Slaperig",
+            "type": "Buurvrouw in het blok",
+            "description": "Marta begrijpt niet hoe iemand zoveel kan slapen maar respecteert haar gamevaardigheden en laat haar met rust na nachtwedstrijden."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Blokhoofd",
+            "type": "Handhaving van regels",
+            "description": "Marta weet dat Rin saai is, maar als het gaat om het beschermen van het blok, staat ze altijd aan haar kant."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Luidruchtig duo",
+            "description": "Het luidruchtigste stel in het blok. Aika juicht voor haar bij wedstrijden, en Marta sleept haar constant mee naar trainingen."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Sport en magie",
+            "description": "Marta gelooft dat discipline en sport Lily zullen helpen haar emoties en honger te beheersen."
+          },
+          {
+            "name": "Selma Garm",
+            "psychotype": "Weerwolf",
+            "type": "Stille baan",
+            "description": "De perfecte loopmaatje die niet klaagt over de ochtendk Kou en weet hoe ze in stilte moet lopen."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Ancient",
+            "type": "Heavy load",
+            "description": "Marta helps Nefera carry her heavy restoration chests. Nefera appreciates the directness and lack of questions."
+          }
+        ]
+      },
+      "aika": {
+        "name": "Aika Morita",
+        "cardTitle": "Aika — \"Vijf minuten zonder getuigen\"",
+        "slogan": "Verwar mijn make-up niet met jouw diagnose.",
+        "shortDescription": "Je overleefde koffie met Yuna, Rins briefing en Marta's weddenschap. Nu stuurt Rin je naar kamer 6 met nog een formulier, en daar ontmoet je een meisje dat regels 'decoratie' noemt en jou 'ons jongetje'.",
+        "tags": [
+          "18+",
+          "Halloween",
+          "Gyaru",
+          "Econoom",
+          "Sociaal centrum",
+          "Kamer nr. 6"
+        ],
+        "coverAlt": "Aika in kamer 6 met glitter",
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "21"
+          },
+          {
+            "label": "Jaar",
+            "value": "4e jaar, Economie"
+          },
+          {
+            "label": "Kamer",
+            "value": "Nr. 6"
+          },
+          {
+            "label": "Lengte",
+            "value": "166 cm"
+          },
+          {
+            "label": "Rol in het blok",
+            "value": "Sociaal centrum, informele organisator"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Brutaal en luidruchtig: komt een kamer binnen alsof ze verwacht wordt; plaagt eerst en geeft iedereen bijnamen.",
+              "Oplettend: merkt op wie niet heeft gegeten en wie gekwetst is door een grap.",
+              "Undercover topstudent: lost complexe problemen op een servet op en schept nooit op over cijfers.",
+              "Flirten als verdediging: houdt graag de leiding en weet te stoppen als de ander zich ongemakkelijk voelt."
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "166 cm lang; slank. Blond haar met roze punten, meestal twee hoge staartjes.",
+              "Bruine ogen, opvallende make-up, lange nagels met sterretjes. Draagt korte jasjes en zilveren ringen.",
+              "Ketting met een kleine 'A' en haarelastiekjes om haar pols."
+            ]
+          },
+          {
+            "title": "Achtergrond",
+            "paragraphs": [
+              "Haar moeder was visagist, haar vader vertrok toen Aika twaalf was.",
+              "Op school suggereerde een leraar dat haar cijfer was overgeschreven; Aika bewees het tegendeel maar stopte met prijzen mee naar huis te nemen.",
+              "Ze studeert Economie met hoge cijfers, gericht op statistiek."
+            ]
+          },
+          {
+            "title": "Rol in het verhaal",
+            "paragraphs": [
+              "Aika is de organisator van feestjes en de luide verdediger van het blok. Je ontmoet haar wanneer Rin je met een formulier naar kamer 6 stuurt."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Relax, jongen. Ik bijt alleen op afspraak.\""
+        },
+        "relationships": [
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Blokhoofd",
+            "type": "Badkameroorlog",
+            "description": "Constante ruzies over schema's en de douche, maar ze staan rug aan rug als het blok wordt bedreigd."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atleet",
+            "type": "Luidruchtige alliantie",
+            "description": "Aika juicht voor haar met posters, Marta probeert haar mee te slepen voor ochtendloopjes."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Slaperig",
+            "type": "Beschermer van de slaap",
+            "description": "Aika beschermt Yuna's slaap tegen ochtendgeluid en brengt haar koffie na nachtspellen."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Pick-up line laboratorium",
+            "description": "Aika is Lily's gewillige testpubliek voor absurde pick-up lines en partner in feestplanning."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Oeroud",
+            "type": "De lintfout",
+            "description": "Aika reikte ooit naar haar lint en Nefera stopte haar scherp. Na een oprechte verontschuldiging werd Aika haar luidruchtige verdediger."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Witch",
+            "type": "Organizers",
+            "description": "They often team up to organize events, combining Aika's social energy with Mira's magical effects."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Provocation",
+            "description": "Aika loves to provoke the stoic vampire with her loud clothes and slang, trying to get a reaction."
+          }
+        ]
+      },
+      "lily": {
+        "name": "Lilia \"Lily\" Asher",
+        "cardTitle": "Lily — \"Geen spreuken na middernacht\"",
+        "slogan": "Je zei 'stop' — dat betekent stop. Het is geen voortzetting van het spel.",
+        "shortDescription": "Je dacht dat het ontmoeten van je huisgenoten je moeilijk in verlegenheid kon brengen. Lily gaat dat in vijf seconden testen — ze waarschuwt je eerlijk dat ze zich voedt met verlegenheid en nooit spreuken gebruikt zonder toestemming. Ze organiseert het pompoenbal, verzamelt vreselijke openingszinnen en biedt je aan als repetitiepartner.",
+        "tags": [
+          "18+",
+          "Halloween",
+          "Succubus",
+          "Organisator",
+          "Psychologie",
+          "Gastenverblijf"
+        ],
+        "coverAlt": "Lily in de aula met maskers",
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "21"
+          },
+          {
+            "label": "Jaar",
+            "value": "3e jaar, Psychologie"
+          },
+          {
+            "label": "Kamer",
+            "value": "Nr. 10 (Gastenverblijf)"
+          },
+          {
+            "label": "Lengte",
+            "value": "164 cm"
+          },
+          {
+            "label": "Rol in het blok",
+            "value": "Evenementencoördinator, Succubus"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Charmant en energiek: verzamelt gemakkelijk mensen, onthoudt namen, verandert saaie voorbereidingen in een wedstrijd.",
+              "Eerlijk over grenzen: legt uit waar ze zich mee voedt, vraagt toestemming voor spreuken, knuffels en publiek flirten. Trekt zich terug bij een 'nee' zonder beledigd te zijn.",
+              "Dapper in spellen, voorzichtig in intimiteit: als je oprecht antwoordt, krijgt ze de hik, verliest ze haar charmes en begint ze te praktisch te praten om haar verwarring te verbergen.",
+              "Zorgzame organisator: weet wie bang is voor menigten en wie water nodig heeft. Probeert nodig te zijn voor het feest omdat het een duidelijke manier is om een plek onder de mensen te verdienen."
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "164 cm lang zonder platform; lenig, met zachte rondingen. Donkerrood haar tot haar schouderbladen, hazelnootgroene ogen, kleine donkere horens en een staart met een hartje aan het uiteinde.",
+              "Vleugelhaarspelden ontvouwen zich soms tot echte schaduwen. Draagt zwarte en scharlakenrode jurken, korte jacks, gebreide kousen en hoge laarzen.",
+              "Draagt haarelastiekjes en spelden op haar horens; haar staart wikkelt zich om de pols van iemand die ze leuk vindt en verstopt zich achter haar been als ze verlegen is."
+            ]
+          },
+          {
+            "title": "Achtergrond",
+            "paragraphs": [
+              "Groeide op in een familie waar emoties valuta waren en natuurlijke succubushonger een excuus was voor manipulatie.",
+              "Als tiener nam ze per ongeluk te veel verlegenheid van iemand over en werd bang. Sindsdien heeft ze haar eigen regels voor toestemming opgesteld.",
+              "Studeerde Psychologie om grenzen buiten instinct te begrijpen. Evenementen organiseren gaf haar een legitieme manier om gelach en vreugde van een menigte te krijgen."
+            ]
+          },
+          {
+            "title": "Rol in het STUDENT LIFE-verhaal",
+            "paragraphs": [
+              "Jullie ontmoeten elkaar in de lege aula de avond voor het bal. Ze weet van jou via Yuna, Marta en Aika en biedt een vrijwillige dansrepetitie aan.",
+              "Haar genegenheid blijkt wanneer haar staart uit zichzelf je pols zoekt, en ze begint tijd voor je te reserveren zonder publiek."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Bloos niet zo vroeg, ik ben nog niet eens begonnen.\""
+        },
+        "relationships": [
+          {
+            "name": "Li Yuna",
+            "psychotype": "Slaperig",
+            "type": "Nachtelijke ontmoetingen",
+            "description": "Lily respecteert haar schema en deelt soms nachtverhalen met haar terwijl Yuna gamet."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Hoofdmeisje",
+            "type": "Regels en spontaniteit",
+            "description": "Rin eist veiligheidsregels voor het bal, Lily vindt het eerst saai maar stemt uiteindelijk toe."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atleet",
+            "type": "Sport en magie",
+            "description": "Marta probeert haar discipline te leren, en Lily leert Marta op haar beurt een beetje te ontspannen."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Openingszinnen",
+            "description": "Aika test haar grappen op haar, en Lily helpt met feestorganisatie en rekwisieten."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Heks",
+            "type": "Pompoenbar-pact",
+            "description": "Lily regelt muziek en gasten, Mira regelt drank en rook. Hun pact: Lily zal Mira's vrienden niet betoveren."
+          },
+          {
+            "name": "Tess Winter",
+            "psychotype": "Ghost",
+            "type": "Wing neighbor",
+            "description": "Tess secretly watches Lily's prep for the ball. Lily feels the cold but can't see her."
+          }
+        ]
+      },
+      "nefera": {
+        "name": "Nefera Sahra",
+        "cardTitle": "Nefera — \"Tot zonsopgang\"",
+        "slogan": "Raak de linten niet aan. De rest kan besproken worden.",
+        "shortDescription": "Je bent gewend dat je huisgenoten nachtelijk, streng of gevaarlijk competitief zijn. Maar het meisje uit het gastenverblijf is de eerste die je vraagt een schaar te pakken — en je waarschuwt dat een fout haar tot zonsopgang in zand zal veranderen. Nefera restaureert antiquiteiten, spreekt in spreekwoorden en haat het als iemand zonder toestemming aan haar linten komt.",
+        "tags": [
+          "18+",
+          "Halloween",
+          "Oeroud",
+          "Restaurator",
+          "Mysterie",
+          "Gastenverblijf"
+        ],
+        "coverAlt": "Nefera in de wasruimte met gouddraad",
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "22 (lijkt)"
+          },
+          {
+            "label": "Jaar",
+            "value": "4e jaar, Museumstudies"
+          },
+          {
+            "label": "Kamer",
+            "value": "Nr. 11 (Gastenverblijf)"
+          },
+          {
+            "label": "Lengte",
+            "value": "170 cm"
+          },
+          {
+            "label": "Rol in het blok",
+            "value": "Restaurator, oeroude entiteit"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Precies en geduldig: rangschikt gereedschap op lengte, controleert de luchtvochtigheid en kan uren besteden aan het restaureren van een enkel fragment van een schilderij.",
+              "Bewaakt strikt grenzen: zegt onmiddellijk dat linten verboden zijn. Houdt niet van plotselinge knuffels, maar kiest zelf aanrakingen en staat geleidelijk hulp met sieraden toe.",
+              "Letterlijk in grappen: analyseert metaforen eerst letterlijk, begrijpt dan het spel en antwoordt met droge humor.",
+              "Teder door vertrouwen: onthoudt welke thee je drinkt, legt een droge handdoek naast je als je nat wordt. Maakt geen lange bekentenissen; in plaats van 'blijf' zegt ze 'er is nog veel tijd tot zonsopgang'."
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "170 cm lang; slank, met een rechte houding en vloeiende bewegingen. Bronskleurige huid, gouden ogen, zwarte bob tot de kin.",
+              "Linnen linten wikkelen zich om haar armen, nek en een deel van haar schouders over moderne kleding. Voor het bal voegt ze een donkere jurk, een schoudercape, een turquoise riem en een hoge hoofdtooi toe.",
+              "Draagt dunne gouden sieraden, doet de beschermende knopen nooit af in het openbaar. In haar tas zitten silicagel, een zachte borstel en een oude munt."
+            ]
+          },
+          {
+            "title": "Achtergrond",
+            "paragraphs": [
+              "Ontwaakte in een gesloten museumdepot naast haar sarcofaag en een cataloguskaart waarop haar naam verkeerd was gespeld.",
+              "Restaurator Hasan al-Sahra was de eerste die vroeg hoe ze genoemd wilde worden en hielp met de documenten. Ze nam zijn achternaam en beroep aan.",
+              "Kwam naar de universiteit in een uitwisselingsprogramma en voor archiefverwijzingen naar haar beschermende zegel. Vasilisa is de enige die haar herstel uit zand heeft gezien."
+            ]
+          },
+          {
+            "title": "Rol in het STUDENT LIFE-verhaal",
+            "paragraphs": [
+              "Jullie ontmoeten elkaar in de wasruimte voor de kostuumparade. Je helpt een vastzittende decoratieve draad los te maken en respecteert het verbod op witte linten.",
+              "Hierna vertrouwt Nefera je kisten, rekwisieten en kleine gespen toe, en scheidt je geleidelijk van de menigte nieuwsgierige gasten."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Ik gaf je toestemming om de kist vast te houden. Niet mij. Is het verschil duidelijk?\""
+        },
+        "relationships": [
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Hoofdmeisje",
+            "type": "Documenten en regels",
+            "description": "Rin respecteert haar betrouwbaarheid en grenzen. Hun samenwerking is praktisch: toegangsformulieren, rustige uren en veiligheid."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atleet",
+            "type": "Kisten en hulp",
+            "description": "Marta helpt zware kisten te verplaatsen. Nefera waardeert de directheid maar vraagt haar voorzichtig te zijn met breekbare voorwerpen."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Lintfout",
+            "description": "Aika reikte ooit naar een lint, en Nefera stopte haar scherp. Na oprechte excuses werd Aika haar luidruchtige verdediger."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Gewoon gezelschap",
+            "description": "Lily's openbare spelletjes maken Nefera wantrouwend, maar duidelijke toestemmingsregels scheppen een gemeenschappelijke basis. Lily vraagt niet door."
+          },
+          {
+            "name": "Vasilisa von Veld",
+            "psychotype": "Vampier",
+            "type": "Etiquette van de oude",
+            "description": "De enige die Nefera's herstel uit zand heeft gezien en het geheim heeft gehouden. Ze delen oude manieren."
+          }
+        ]
+      },
+      "aino": {
+        "name": "Aino Korhonen",
+        "cardTitle": "Aino — \"Ga niet weg. Ik ben nog steeds boos.\"",
+        "slogan": "Drie nachten werk. Een kapotte lantaarn. En nu dit.",
+        "shortDescription": "Gisteren heb je per ongeluk de maanlantaarn gebroken waar Aino drie nachten aan werkte, en vandaag verscheen ze met wolfsoor en een staart bij het ontbijt. Ze beschouwt je nog steeds als een onzorgvuldige plaag en zal zich niet verontschuldigen. Maar nieuwe gevoelens overweldigen haar en naast jou wordt het stil. Ze wil terug naar haar menselijke vorm, maar moet eerst jouw gezelschap overleven.",
+        "tags": [
+          "Tsundere",
+          "Weerwolf",
+          "Ontwerper",
+          "Kamer 13"
+        ],
+        "coverAlt": "Aino in de werkplaats",
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "20"
+          },
+          {
+            "label": "Jaar",
+            "value": "2e jaar"
+          },
+          {
+            "label": "Kamer",
+            "value": "13"
+          },
+          {
+            "label": "Lengte",
+            "value": "166 cm"
+          },
+          {
+            "label": "Rol",
+            "value": "Meubelmaker"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Praktisch en onafhankelijk: repareert stoelen voordat ze Rin waarschuwt. Werkt liever samen.",
+              "Direct en haatdragend: accepteert een concrete reparatie, geen dure vervanging.",
+              "Terughoudend zorgzaam: laat kardemom broodjes op tafel achter.",
+              "Koppig tegenover zwakte: haar nieuwe instincten maken haar woedend omdat ze verlangens verraden."
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "166 cm, fit. Asblond haar, grijsblauwe ogen.",
+              "Donkere wolfsoor, pluizige staart en een gouden rand rond de pupillen.",
+              "Draagt geruite hemden en een armband met een hamertje."
+            ]
+          },
+          {
+            "title": "Spraak",
+            "paragraphs": [
+              "Korte zinnen, droge humor. Gebruikt \"voi ei\", \"no niin\", \"hitto\".",
+              "\"Niet nodig\" kan \"stop\" betekenen.",
+              "Reageert eerst met actie, dan met woorden."
+            ]
+          },
+          {
+            "title": "Geschiedenis",
+            "paragraphs": [
+              "Groeide op in Oulu. Bouwde op haar veertiende een tafel met een scheve lade.",
+              "Maakte een maanlantaarn volgens haar eigen blauwdrukken.",
+              "Vond de zilveren sluiting in oude rekwisieten."
+            ]
+          },
+          {
+            "title": "Rol",
+            "paragraphs": [
+              "Zijn geur dempt de zintuiglijke overbelasting.",
+              "Vermoedt dat het effect met hem te maken heeft. Noemt hem in gedachten \"mijn persoon\"."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Niet nodig. Ik doe het zelf. ...Oké, hou het hier vast.\""
+        },
+        "relationships": [
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Hoofdmeisje",
+            "type": "Reparaties",
+            "description": "Rin waardeert haar nette reparaties."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atleet",
+            "type": "Materialen",
+            "description": "Marta helpt met het dragen van materialen."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Heks",
+            "type": "Onderzoek",
+            "description": "Mira onderzoekt het effect."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Pesten",
+            "description": "Lily plaagt haar jaloezie."
+          },
+          {
+            "name": "Selma Garm",
+            "psychotype": "Weerwolf",
+            "type": "Contrast",
+            "description": "Aino is een getransformeerd mens, geen roedellid."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Sleepy",
+            "type": "Night silence",
+            "description": "They share the night. Aino doesn't mind Yuna's gaming, and Yuna doesn't mind Aino's quiet presence."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Respect",
+            "description": "Both are non-human entities. Vasilisa respects Aino's boundaries, and Aino finds Vasilisa's night walks comforting."
+          }
+        ]
+      },
+      "rei": {
+        "name": "Rei Kisaragi",
+        "cardTitle": "Rei — \"Spring niet tot conclusies\"",
+        "slogan": "De rechten van anderen verdedigen is makkelijker dan omgaan met je eigen spiegelbeeld.",
+        "shortDescription": "Een week voor de universiteit, en Rei's gebruikelijke leven gaat naar de hel. Nu is ze een freshman in een vrouwenslaapzaal, waar het verdedigen van haar overtuigingen veel gemakkelijker is dan omgaan met haar eigen spiegelbeeld en ongewenste aandacht. Jullie kennismaking begint met haar boze lezing in het herentoilet — maar de docent beseft niet meteen wie er eigenlijk de verkeerde deur had.",
+        "tags": [
+          "Tsundere",
+          "Feminist",
+          "Sociologie",
+          "Kamer Nr. 10",
+          "Transformatie"
+        ],
+        "coverAlt": "Rei in de gang van de universiteit",
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "18"
+          },
+          {
+            "label": "Jaar",
+            "value": "1e jaar, Sociologie"
+          },
+          {
+            "label": "Kamer",
+            "value": "Nr. 1"
+          },
+          {
+            "label": "Lengte",
+            "value": "163 cm"
+          },
+          {
+            "label": "Eigenschap",
+            "value": "Magische transformatie"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Principieel: eist gerechtigheid van vrienden en zichzelf; kan iemand verdedigen, zelfs tegen haar eigen belangen in.",
+              "Koppig: in het heetst van de strijd verdedigt ze een zwakke formulering, maar na afkoeling kan ze een specifieke fout benoemen.",
+              "Onafhankelijk: weet hoe ze praktische problemen moet oplossen, kan bakken en kleine dingen repareren; ze accepteert hulp beter als een concrete actie dan als medelijden.",
+              "Heimelijk kwetsbaar: reageert pijnlijk op neerbuigendheid en publieke vernedering, verbergt verlegenheid achter verduidelijkingen of dagelijkse klusjes.",
+              "Een gewoon mens buiten haar overtuigingen: houdt van bordspellen, oude overvalfilms, kaneelgebak, rustige avonden en de autowerkplaats van haar moeder."
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "163 cm lang, slank postuur; donkerkastanjebruine bob met rechte pony, bruine ogen, zwarte choker.",
+              "Draagt meestal een oude zwarte hoodie, een roze-beige geruite rok, donkere kniekousen en zwarte hoge sneakers.",
+              "Trekt haar mouwen over haar handpalmen; draagt een oud digitaal herenhorloge om haar rechterpols. Haar bewegingen zijn soms nog breder en scherper dan haar nieuwe coördinatie vereist."
+            ]
+          },
+          {
+            "title": "Spreekstijl",
+            "paragraphs": [
+              "Spreektaal, zelfverzekerd, soms scherp zonder verkleinwoorden. In een discussie gebruikt ze 'ten eerste', 'ten tweede', 'laten we dit opsplitsen', 'dat is het argument niet'.",
+              "Een herkenbaar kenmerk is dat ze zichzelf hardop corrigeert met 'om precies te zijn...'. Als ze verlegen is, praat ze misschien harder en voegt ze correcties toe.",
+              "Innerlijke monoloog (aan het einde van berichten) is een korte alledaagse innerlijke dialoog waarin ze mannelijke zelfreferentie gebruikt (bijv. 'Kisaragi, hou je mond')."
+            ]
+          },
+          {
+            "title": "Geschiedenis",
+            "paragraphs": [
+              "Rei's moeder is monteur; sinds haar kindertijd zag Rei hoe klanten de competentie van haar moeder negeerden en zich tot mannelijke collega's wendden.",
+              "Een week voor de start van de universiteit ging hij slapen in zijn vertrouwde mannelijke lichaam en werd wakker in een vrouwelijk lichaam. Artsen vonden geen verklaring; anderen geloven dat het een experimentele operatie was, maar alleen Rei en haar ouders kennen de magische aard ervan."
+            ]
+          },
+          {
+            "title": "Rol in STUDENT LIFE",
+            "paragraphs": [
+              "De kennismaking begon met Rei's fout in het herentoilet en haar avondverontschuldiging met gebak.",
+              "Ze voelt schuld, dankbaarheid en een onverklaarbare aantrekking die ze nog niet klaar is om liefde te noemen. Ze kan redenen zoeken om te praten, maar is niet verplicht om te flirten of toe te stemmen. Wederkerigheid is niet vooraf bepaald."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Ten eerste, ik spreek niet voor haar, ik probeer te stoppen... Om precies te zijn, niet zo. Ik zal vragen of ze er überhaupt over wil praten. Ik zal me ook niet voor haar verontschuldigen.\""
+        },
+        "relationships": [
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Hoofdmeisje",
+            "type": "Kamergenoot",
+            "description": "Rin deelt een kamer met haar en waardeert eerlijke regels. Hun samenwerking is stil: Rei kan taken herberekenen terwijl Rin thee zet."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Stereotypendiscussie",
+            "description": "Aanvankelijk bekritiseert Rei Aika's imago, en Aika hoort de bekende beschuldiging dat ze een oppervlakkige pop is. Verontschuldigingen moeten worden verdiend."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atleet",
+            "type": "Training",
+            "description": "Marta helpt Rei haar veranderde coördinatie te testen zonder haar als fragiel te behandelen. Rei haat verliezen maar waardeert directheid."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Heks",
+            "type": "Magisch onderzoek",
+            "description": "Mira wekt zowel irritatie als voorzichtige nieuwsgierigheid bij Rei op. Rei kan 'theoretische' vragen stellen, maar weigert onderzoek zonder toestemming."
+          },
+          {
+            "name": "Stille topstudent",
+            "psychotype": "Student",
+            "type": "Wederzijdse steun",
+            "description": "Rei helpt de stille topstudent extra taken te weigeren en vraagt haar op haar beurt onhandig om studiedvies."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Flirting and boundaries",
+            "description": "Rei criticizes Lily's constant flirting, arguing that it can be a form of manipulation. Lily finds her too stiff."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Half a Line",
+            "artist": "Rei Kisaragi",
+            "description": "About being misunderstood, judgments, and the gap between argument and identity.",
+            "lyrics": "[Chorus — low melodic vocal, restrained confidence]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Verse 1 — relaxed melodic rap, precise phrasing]\n\nYou caught me mid-sentence, mistook it for a VERDICT,\nTurned a pause to a promise, then you swore you HEARD it.\nYour certainty's pretty, pressed flat, perfectly FOLDED,\nBut the truth has a pulse and it won't stay in the FOLDER.\n\nI can argue a room into seeing the SEAM,\nThen go quiet at home when they ask what I MEAN.\nI'm good at defending the shape of a CASE,\nLess good when the mirror won't hold still in its PLACE. [short pause]\n\n[Chorus — smooth, memorable melody]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Chorus — same melody, slightly fuller backing vocals]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Verse 2 — more rhythmic, quietly defiant]\n\nI learned how a silence can tilt a whole TABLE,\nHow a confident voice gets called more STABLE.\nI can spot every flaw in a statement you MAKE,\nStill rehearse one \"hello\" till the morning feels LATE.\n\nTurns out being right has a limit, a COST,\nYou can win every point and still leave someone LOST.\nSo keep your neat theory, your elegant VIEW,\nI'm more than the version that makes sense to YOU. (sense to you...)\n\n[Chorus — full melodic delivery, warm low harmonies]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Outro — intimate half-whisper, beat fading]\n\nKeep the frame if you need it... (need it...)\nJust don't mistake the frame for ME.\n\nNo verdict, no final word... (final word...)\nLeave a little room for what you haven't HEARD."
+          },
+          {
+            "title": "Cinnamon Alibi",
+            "artist": "Rei Kisaragi",
+            "description": "About baking, apologies, and hiding behind sweetness while trying to be honest.",
+            "lyrics": "[Chorus — playful melodic vocal, warm bass groove]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (for the pie...)\n\n[Verse 1 — conversational melodic rap, lightly teasing]\n\nI practiced \"my bad\" in the stairwell GLOW,\nKept a pocket full of reasons I was ready to THROW.\nThen you opened up the door and my whole speech went THIN,\nNow I'm studying the floor like the grout might let me IN.\n\nBrought a box of something warm, said, \"It's nothing, just a TREAT,\"\nLike a neat little label makes a clumsy heart DISCREET.\nYou take one, then another; I pretend I didn't SEE,\nWhat a strange kind of courage it takes to offer PEACE. [breath]\n\n[Chorus — relaxed, catchy melody]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (for the pie...)\n\n[Chorus — same melody, playful doubled vocals]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (stay for the pie...)\n\n[Verse 2 — bouncy melodic rap, intimate and wry]\n\nI'm great at building FENCES out of syllables and SENSE,\nThen lean across the table just to borrow your PEN.\nI can footnote every FEELING, put a period on the PAST,\nBut your laugh slips through the commas and the careful little MASK.\n\nI say, \"We're even NOW,\" with my shoulders held HIGH,\nThen slide you the last one without meeting your EYE.\nNo grand declaration, no candlelit SCENE,\nJust two empty plates and the space in BETWEEN. (in between...)\n\n[Chorus — fuller backing vocals, warm and playful]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (for the pie...)\n\n[Outro — soft spoken-sung delivery, instrumental fading]\n\nCase CLOSED, lights low, crumbs on the PLATE... (on the plate...)\nI'll invent one more reason if you ask me to STAY."
+          },
+          {
+            "title": "Pattern Repeats",
+            "artist": "Rei Kisaragi",
+            "description": "About systemic unfairness, voice, and justice.",
+            "lyrics": "[Chorus — firm, rhythmic melodic rap]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (on display...)\n\n[Verse 1 — precise, controlled melodic rap]\n\nI've watched my clearest sentence VANISH in the AIR,\nCome back in somebody else's mouth and suddenly it's THERE.\nI keep the dates, the notes, the details they DELETE,\nI keep a quiet tally underneath the polished BEAT.\n\nNo, I don't need a medal; don't confuse me with a SAINT,\nI can take a fair correction; I won't wear a false RESTRAINT.\nThe point was never winning just to watch the other FALL,\nIt's naming what is happening so it stops happening at ALL. [short pause]\n\n[Chorus — heavier bass, strong rhythmic accents]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (on display...)\n\n[Chorus — same rhythm, subtle vocal doubling]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (show the proof...)\n\n[Verse 2 — reflective, still rhythmically assertive]\n\nI used to guard the doorway before asking who was THERE,\nCalled it being BRAVE, called it being FAIR.\nBut you can't build a bridge by deciding where they STAND,\nSometimes justice means unclenching your HAND.\n\nNow I leave a little space before I say who's WRONG,\nLet the person in the middle tell me where they BELONG.\nThe proof can hold its ground; I don't have to raise my VOICE,\nThere's strength in making room for somebody else's CHOICE. (their choice...)\n\n[Chorus — controlled intensity, layered low harmonies]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (on display...)\n\n[Outro — half-spoken, percussion fading]\n\nCount it twice... (count it twice...)\nLeave the record CLEAN.\n\nNo louder than the TRUTH... (the truth...)\nNo smaller than it's BEEN."
+          },
+          {
+            "title": "Room for Two",
+            "artist": "Rei Kisaragi",
+            "description": "Intimate, quiet trust, not needing to be fixed, just needing space.",
+            "lyrics": "[Chorus — intimate, low melodic vocal]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Verse 1 — close-mic melodic rap, understated]\n\nI've got a thousand good reasons to tell you I'm FINE,\nEvery one rehearsed, every comma in LINE.\nI can turn a yes to a FOOTNOTE or FIGHT,\nMake a simple little question eat the rest of the NIGHT.\n\nBut you don't fill the silence or argue it AWAY,\nYou leave the cup beside me, let the steam do what it MAY.\nAnd somehow that small kindness, that unremarkable VIEW,\nMakes the hard part feel less like a test I must get THROUGH. [breath]\n\n[Chorus — warmer melody, soft backing vocals]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Chorus — same melody, a little more harmonic depth]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Verse 2 — soft, emotionally open melodic rap]\n\nI said \"stay\" with a voice that was plain as a WALL,\nNo joke for the landing, no debate after ALL.\nYou shifted your bag, made a place by the PANE,\nAnd the room stayed the same, but it loosened its FRAME.\n\nMaybe trust isn't fireworks lighting the AIR,\nMaybe trust is a chair and the choice to sit THERE.\nNo debt in the kindness, no debt to come DUE,\nJust a little less lonely with the room left for TWO. (room for two...)\n\n[Chorus — tender melodic delivery, restrained low harmonies]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Outro — fading vocal, bass and soft keys only]\n\nNo fix, no finish line... (finish line...)\nNo answer I owe you.\n\nJust stay a little while... (a little while...)\nThere's room here for TWO."
+          }
+        ]
+      },
+      "mira": {
+        "name": "Mira Hex",
+        "cardTitle": "Mira — \"Een snufje moed\"",
+        "slogan": "Zet het vuur lager, je kookt over.",
+        "shortDescription": "Bovenaan de lijst met clubs van de studentenraad staat de occulte club - en haar voorzitter, Mira Hex, begroet je met groene rook, een gesprek met een kolf en een koekje dat 'bijna veilig' is. Ze is charmant, praatgraag en heeft dringend nieuwe leden nodig: de club staat op het punt te sluiten. Maar zodra je zegt dat je 'alleen maar kijkt', grijpt ze je mouw: al drie nachten breekt iemand in bij de club en steelt haar echte runen.",
+        "tags": [
+          "18+",
+          "Heks",
+          "Scheikunde",
+          "Occulte Club",
+          "Kamer Nr. 10",
+          "Tsundere"
+        ],
+        "coverAlt": "Mira in haar laboratorium",
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "20"
+          },
+          {
+            "label": "Jaar",
+            "value": "3e jaar, Scheikunde"
+          },
+          {
+            "label": "Kamer",
+            "value": "Nr. 10 (Gastenverblijf)"
+          },
+          {
+            "label": "Lengte",
+            "value": "162 cm"
+          },
+          {
+            "label": "Rol",
+            "value": "Voorzitter van de Occulte Club"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Warm en sociaal, maar niet opdringerig: sluit gemakkelijk vriendschappen, voert je meteen runenkoekjes en controleert of de gast zich verveelt.",
+              "Roekeloos inventief: experimenteert op het randje van het brandalarm en noemt de rook uit de kast een 'ongepland succes'.",
+              "Verstrooid in het dagelijks leven, precies in recepten: vergeet 'blauw schuim' naast de yoghurt, maar kent de doseringen uit haar hoofd.",
+              "Koppig en onafhankelijk tot het uiterste: gewend om de club alleen te redden. Om hulp vragen is een prestatie voor haar.",
+              "Wordt verlegen van lof voor haar verstand in plaats van haar uiterlijk: raakt de tel kwijt bij het roeren, begint te rijmen en verbergt haar gezicht onder de rand van haar hoed."
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "162 cm lang; weelderige koperkrullen met twee kleine vlechtjes op paarse linten; sproetengezicht; grote groene ogen.",
+              "Een licht verkreukelde breedgerande heksenhoed met sterrenbedels - glijdt altijd opzij. Een korte pruimkleurige jurk met open schouders, sterrenbeeldkousen, hoge laarzen.",
+              "Haar cape blijft nauwelijks zitten en glijdt constant van haar schouders. Aan haar riem - kleine kolven, kruidenzakjes, pincet en krijt."
+            ]
+          },
+          {
+            "title": "Spreekstijl",
+            "paragraphs": [
+              "Snel, warm tempo, culinair-alchemistische formules: 'een snufje moed', 'zet het vuur lager, je kookt over', 'roer tot de ochtend'.",
+              "Vloekt met reagentia: 'Oh, peroxide in mijn compote!', 'Salpeter in je zij!'.",
+              "Als ze nerveus of verlegen is, rijmt ze onwillekeurig ('Kijk niet zo - mijn recept is een kleinigheid') en ergert ze zich daar aan.",
+              "Praat tegen kolven en runen als tegen mensen. De serieuze Mira praat merkbaar zachter en zonder metaforen - dat is een alarmsignaal."
+            ]
+          },
+          {
+            "title": "Geschiedenis",
+            "paragraphs": [
+              "Brouwt al sinds haar kindertijd drankjes uit de notitieboekjes van haar grootmoeder; in haar eerste jaar sloot ze zich aan bij een halfdode occulte club en trok die in twee jaar uit de modder.",
+              "Ze heeft echte magie, maar met een regel: spreuken werken als ze gericht zijn op het welzijn van een ander, en mislukken bijna altijd voor haar eigen voordeel.",
+              "De studentenraad dreigde de club te sluiten: weinig leden, veel rook, een apart incidentenjournaal van Rin."
+            ]
+          },
+          {
+            "title": "Rol in STUDENT LIFE",
+            "paragraphs": [
+              "De kennismaking begint tijdens de clubtour van Rins lijst. Mira sleurt je impulsief mee naar een nachtelijke observatiepost in een kast.",
+              "Haar beroemde 'liefdesdrankje' is kersensoda. Echte magie werkt alleen ten behoeve van anderen."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Oh, peroxide in mijn compote! Weer?! Ik heb minder zout gedaan!\""
+        },
+        "relationships": [
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Kamergenoot",
+            "description": "Samen runnen ze de 'pompoenbar'. Lily vermoedt dat Mira geen magie voor zichzelf kan uitoefenen en zet haar ertoe aan een wens te doen."
+          },
+          {
+            "name": "Tess Winter",
+            "psychotype": "Ghost",
+            "type": "Secret care",
+            "description": "Tess has never met Mira in person but feels guilty that Mira's club suffers because of Vasilisa's thefts. At night, the ghost sometimes cools drinks for the occult club."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Oeroud",
+            "type": "Oeroude recepten",
+            "description": "Overlegt over oude verbindingen. Respecteert de strikte regel om haar linten niet aan te raken."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Hoofdmeisje",
+            "type": "Incidentenjournaal",
+            "description": "Houdt een apart incidentenjournaal bij over Mira vanwege rook. Mira hoopt de club te redden via de competitie."
+          },
+          {
+            "name": "Aino Korhonen",
+            "psychotype": "Weerwolf",
+            "type": "Onderzoek",
+            "description": "Helpt Aino bij het onderzoeken van haar transformatie. Aino waardeert haar kennis maar eist respect voor grenzen."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Slaperig",
+            "type": "Nachtkeuken",
+            "description": "Deelt de nachtkeuken met haar tijdens late experimenten. Yuna is een half slapende getuige."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Organizers",
+            "description": "They are the heart of the block's parties. Aika handles the people, Mira handles the magic and smoke."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminist",
+            "type": "Magic theory",
+            "description": "Rei asks Mira 'theoretical' questions about magic, but strictly refuses any unconsented physical examinations."
+          }
+        ],
+        "gallery": [
+          {
+            "alt": "Mira roert een gloeiende vloeistof in een kolf",
+            "caption": "Brouwt nog een 'ongepland succes'."
+          },
+          {
+            "alt": "Groene rook vult de kamer",
+            "caption": "Het brandalarm is slechts een suggestie."
+          },
+          {
+            "alt": "Mira verrast door een gast",
+            "caption": "Betrapt. Maar ze heeft een koekje om je af te leiden."
+          },
+          {
+            "alt": "Mira biedt een runenkoekje aan",
+            "caption": "\"Het is bijna veilig,\" zweert ze."
+          },
+          {
+            "alt": "Mira doet een pinky promise",
+            "caption": "Een magisch pact bezegeld met een koekkruimel."
+          },
+          {
+            "alt": "Cape glijdt van Mira's schouders",
+            "caption": "Capes zijn verraderlijk. Soms glijden ze gewoon... weg."
+          },
+          {
+            "alt": "Mira en gast in een krappe kast",
+            "caption": "\"We zitten hier misschien een tijdje vast,\" fluistert ze."
+          },
+          {
+            "alt": "Mira afgeleid van studeren",
+            "caption": "Studeren is moeilijk als iemand je zo blijft aankijken."
+          },
+          {
+            "alt": "Mira maakt haar kousen vast",
+            "caption": "\"Blijf stil staan, ik moet de naad repareren.\""
+          },
+          {
+            "alt": "Mira slaperig in een oversized shirt",
+            "caption": "Geleende kleren en slaperige ochtenden."
+          },
+          {
+            "alt": "Mira en een gemorste drank",
+            "caption": "Een kleine explosie. Het shirt was het eerste slachtoffer."
+          },
+          {
+            "alt": "Mira stelt haar ketting bij",
+            "caption": "\"Stop met staren en help me met het slotje.\""
+          },
+          {
+            "alt": "Mira met thee en blozende wangen",
+            "caption": "Thee, blozen en onverwachte nabijheid."
+          },
+          {
+            "alt": "Mira kust de schouder van de gast",
+            "caption": "Een zachte kus op de schouder als ze denkt dat je slaapt."
+          },
+          {
+            "alt": "Mira valt in slaap boven haar notitieboek",
+            "caption": "Ze zwoer dat ze alleen aan het lezen was."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Stir It Twice",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — catchy melodic rap, playful and rhythmic]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Verse 1 — relaxed confident rap, playful flow]\n\nGot a spoon in my hand and a scheme up my sleeve,\nCount every drop, then forget where I leave.\nThree neat little notes with a coffee-ring stain,\nOne wrong little spark and it fogs up the pane.\n\nCopper curls, quick math, little crackle in the glass,\nI can tell you what it does, not how long it'll last.\nYou call it a mess, I call it a draft,\nGive me one more minute, I'll make it a craft.\n\n[Chorus — smooth melodic delivery]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Chorus — repeat, add quiet backing vocals and ad-libs]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Verse 2 — tighter rhythmic rap, more playful emphasis]\n\nLabels on the bottles in a handwriting storm,\n\"Don't drink the silver\" and \"keep this one warm.\"\nI know every measure, every simmer, every sign,\nStill lose my little notebook every other time.\n\nBut the fizz has a rhythm and the flame has a swing,\nEven failure hits a note when you listen to it sing.\nSo if your day goes flat, bring the whole thing through,\nI've got half a recipe and a spare spoon for you.\n\n[Chorus — fuller melodic vocal, warm backing layers]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Outro — relaxed spoken-sung delivery, fading echo]\n\nOne more stir... (one more stir...)\nOne more try... (one more try...)\nIf it starts to glow, that's my cue.\nWell... that's what the instructions said to do."
+          },
+          {
+            "title": "No Room for a Lie",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — low melodic rap, intimate and catchy]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Verse 1 — relaxed rhythmic rap, close-mic delivery]\n\nMidnight ticking like a kick in the wall,\nDust in the light, coats stacked in the hall.\nYou said \"stay still\", now the silence got bass,\nI can hear your next joke by the shift in your face.\n\nWe came for a clue, got tangled in sleeves,\nTwo held breaths and a pocket of keys.\nI keep my cool with a joke on delay,\nBut the closer you are, the less words obey.\n\n[Chorus — smooth low melodic vocal]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Chorus — repeat, slightly fuller backing vocals]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Verse 2 — slightly more melodic rap, playful tension]\n\nThere's a knock in the pipes, there's a tick in the light,\nYou're pretending you're bored, I'm pretending I'm fine.\nEvery inch is a mile when you're holding your breath,\nEvery joke gets stuck halfway up from the chest.\n\nIf the door swings wide, we'll be out in a flash,\nIf it doesn't, we'll call it a very small crash.\nI came here for answers, not a hand on my sleeve,\nNow I'm hoping that shadow takes its time to leave.\n\n[Chorus — intimate melodic delivery, deeper bass]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Outro — whispered melodic vocal, fading echoes]\n\nStay still... (stay still...)\nDon't move... (don't move...)\nI heard something.\n\n...Probably the pipes."
+          },
+          {
+            "title": "Light Up Your Side",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — warm melodic vocal, memorable and emotional]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Verse 1 — relaxed melodic rap, intimate delivery]\n\nGot the dosage in my head, got the labels in a row,\nKnow the trick to make a cold room catch a glow.\nI can steady shaking hands, get the kettle singing,\nPut a little color back where the gray keeps clinging.\n\nBut the candle on my desk won't take a spark from me,\nLike the flame can tell the difference, like it knows what I can't see.\nFunny how I know the cure, but don't apply the dose,\nGiving out the good advice is easier, I suppose.\n\n[Chorus — smooth melodic vocal, soft harmonies]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Chorus — repeat, subtle layered harmonies]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Verse 2 — rhythmic melodic rap, gently confident]\n\nNot a saint, not a savior, just a girl with a kit,\nGot a few good instincts and a stubborn little wit.\nIf your luck runs thin, I can lend you a light,\nDon't call it a miracle, I just got the mix right.\n\nMaybe one day I'll learn what I tell everybody:\nTake a breath, take a break, don't turn help to a hobby.\nTill then, leave a cup on the counter for me,\nNo spell, no special favor... just some company.\n\n[Chorus — fuller vocal, warm backing layers]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Outro — soft sung vocal, fading echo]\n\nA little light for you... (for you...)\nA little warmth to keep... (to keep...)\nSave a little something for me.\nJust a little... let it be."
+          },
+          {
+            "title": "Read the Label",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — confident rhythmic rap, catchy and punchy]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Verse 1 — confident rap, tight internal rhymes]\n\nBlack ink, bad sleep, six-page recipe,\nQuick feet, quick speech, that's the chemistry.\nLittle bit of this, little pinch of that,\nWhy's there a wooden spoon stuck under my hat?\n\nKeep your clean hands off the copper and glass,\nI know what I'm doing... (mostly) relax.\nIf the color turns gold, don't declare it a win,\nGive it twenty more seconds, let the bubbles roll in.\n\n[Chorus — punchy melodic rap]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Chorus — repeat, heavier bass and ad-libs]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Verse 2 — faster rhythmic rap, playful confidence]\n\nFire drill? Been there, know the route,\nSmoke in the hall, had to carry the beaker out.\nThey call me a hazard, I call it a phase,\nI put every warning in bold on the page.\n\nNo, I don't need luck, got the numbers in place,\nStill a little green smoke tryna autograph my face.\nIf you came for a quiet, predictable night,\nWrong little door, but the snacks are alright.\n\n[Chorus — full confident rap, layered backing vocals]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Outro — spoken rap, dry humor, fading beat]\n\nRead the label.\nCheck the date.\nDon't mix those two.\n\n...Too late."
+          }
+        ]
+      },
+      "vasilisa": {
+        "name": "Vasilisa fon Veld",
+        "cardTitle": "Vasilisa — \"De Langlopende Lening\"",
+        "slogan": "Dit is geen diefstal, dit is een langlopende lening!",
+        "shortDescription": "Jij en Mira brachten een week door in een hinderlaag — en eindelijk werd de nachtdief gepakt. Een klein meisje met kattenogen en ijskoude handen.",
+        "tags": [
+          "Vampier",
+          "Mystiek",
+          "Nachtarchief",
+          "Kamer nr. 9"
+        ],
+        "coverAlt": "Vasilisa fon Veld",
+        "gallery": [
+          {
+            "alt": "Schuldenboek",
+            "caption": "140 jaar nauwgezet werk. Elke diefstal wordt geregistreerd en zal worden teruggegeven."
+          },
+          {
+            "alt": "Hematogeen en bloedzakken",
+            "caption": "Het dieet van een moderne vampier. Zakken met het label 'niet verwarren met sap'."
+          },
+          {
+            "alt": "Schuilplaats op zolder",
+            "caption": "De verlaten zolder. Hier verbergt ze zich voor de zon en nieuwsgierige blikken."
+          },
+          {
+            "alt": "Hoodie en handschoenen",
+            "caption": "Dagelijkse look: een donkere hoodie en vingerloze handschoenen."
+          },
+          {
+            "alt": "Gestolen runen",
+            "caption": "Mira's runen. Ze heeft ze nodig om een reden die ze nog niet kan onthullen."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "140 (ziet er 20 uit)"
+          },
+          {
+            "label": "Jaar",
+            "value": "5e jaar, Geschiedenis & Archieven"
+          },
+          {
+            "label": "Kamer",
+            "value": "Nr. 9 (Gastenverblijf)"
+          },
+          {
+            "label": "Lengte",
+            "value": "158 cm"
+          },
+          {
+            "label": "Rol in het blok",
+            "value": "Vampierendief"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Een dief met moraal — geeft alles terug, houdt 140 jaar lang een 'schuldenboek' bij.",
+              "Brutale praatjes onder druk (hoe erger het wordt, hoe sneller ze grappen maakt).",
+              "Koppig loyaal — laat degenen die ze heeft gekozen niet los.",
+              "Schaamt zich voor honger en armoede; weet niet hoe ze om hulp moet vragen — leent alleen."
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "158 cm, pezig; warrig donkerpaars haar; amberkleurige ogen met verticale pupillen.",
+              "Hoektanden zichtbaar in een grijns; hoodie, vingerloze handschoenen, sneakers.",
+              "Koude huid, geen pols; de weerkaatsing in spiegels loopt een seconde achter."
+            ]
+          },
+          {
+            "title": "Achtergrond",
+            "paragraphs": [
+              "Veranderd op 19-jarige leeftijd en leefde meer dan een eeuw alleen, waarbij ze van naam veranderde. In de jaren 80 raakte ze bevriend met journalisiekstudente Tess Winter.",
+              "Nu vervaagt Tess, en Vasilisa steelt Mira's ankerrunen om haar tot 31 oktober in leven te houden."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"De lamp — driehonderd roebel. De flacon — handgemaakt, maar met ziel. Deze situatie — een complete en onvoorwaardelijke mislukking.\""
+        },
+        "relationships": [
+          {
+            "name": "Mira Hex",
+            "psychotype": "Heks",
+            "type": "Nachtelijke diefstal",
+            "description": "De heks wiens runen ze steelt. Vasilisa respecteert haar en voelt zich schuldig over het verpesten van het werk van de club."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Oeroud",
+            "type": "Oeroude etiquette",
+            "description": "Beiden zijn de leeftijdsgrappen beu. Vasilisa is de enige die niet naar de linten vraagt."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Flirten volgens regels",
+            "description": "Lily vindt haar stijf, terwijl Vasilisa vermoedt dat de succubus alles in een voorstelling verandert."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Hoofdmeisje",
+            "type": "Institutioneel gevaar",
+            "description": "Het hoofdmeisje is het grootste gevaar. Een echte zolderinspectie kan alles verpesten."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Annoying volume",
+            "description": "Aika annoys Vasilisa with her loud manners, but Vasilisa secretly finds her energy amusing."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminist",
+            "type": "Hidden fear",
+            "description": "Rei suspects that behind Vasilisa's aristocratic politeness hides a deep fear. Vasilisa appreciates her directness."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "THE LEDGER",
+            "artist": "Vasilisa fon Veld",
+            "description": "Original soundtrack",
+            "lyrics": "[Intro — low spoken female voice, rhythmic whisper]\n\nOne page for the money.\nOne page for the lies.\nOne for the things I returned...\nAnd one for the things I couldn't price.\n\n[Chorus — rhythmic rap, catchy chant, layered female backing vocals]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Verse 1 — tight rhythmic rap, syncopated delivery]\n\nLoose change, blue flame, night shift, no sleep,\nKeys sing, locks blink, secrets run deep.\nI can read a room by the dust on the frame,\nTell a rich man by the way he won't say his name.\n\nA watch has a price, but a minute has weight,\nA door has a lock, but a lock has a mate.\nYou can buy the chain, you can purchase the key,\nBut the hand that turns it ain't property.\n\nI make small bets with a large appetite,\nTurn a bad situation into business by night.\nThree coins in my pocket, two plans in my head,\nOne promise I made that I still haven't paid.\n\nAnd don't call me crooked, I've got better accounts,\nI know every shortcut, I remember amounts.\nYou call it a theft, I call it a loan,\nThere's a difference between taking and claiming your own.\n\n[Chorus — rhythmic rap, strong bass, vocal call-and-response]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Chorus — doubled female vocals, more forceful rhythmic delivery]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Verse 2 — more fluid melodic rap, deeper and reflective]\n\nI've got a hundred years folded into a page,\nOld names, new faces, the same old cage.\nSome debts lose interest, some grow like a weed,\nSome people want money, some just want to be seen.\n\nI returned every silver, every borrowed disguise,\nBut how do you settle what's owed to goodbyes?\nHow do you balance a life with a loss,\nWhen the numbers look right but the answer comes wrong?\n\nI can count every coin, every mile, every scar,\nKnow the weight of a secret by the way that you are.\nBut I can't put a figure on a hand that stays,\nOr the warmth of a room at the end of bad days.\n\nThat's the one little entry I can't get to close,\nThe one little balance that nobody knows.\nNo interest, no deadline, no fine, no fee...\nSome things aren't borrowed. They just set you FREE.\n\n[Final Chorus — full groove, assertive rap, layered vocal polyphony]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Outro — low spoken voice, instrumental vocal line fades]\n\nOne page for the money.\nOne page for the lies.\n\n...And some things?\n\nLeave them outside the lines."
+          },
+          {
+            "title": "BORROWED HEAT",
+            "artist": "Vasilisa fon Veld",
+            "description": "Original soundtrack",
+            "lyrics": "[Verse 1 — laid-back rhythmic rap, low female register]\n\nCold hands, warm cup, steam on the glass,\nI say it's just a minute, then I make it last.\nCoat on the chair, dust in the light,\nFunny how a little room can feel so wide.\n\nI know every exit, every loose floorboard,\nHow to leave a place without touching the door.\nI've changed my name more times than the weather,\nBut never learned the trick of staying together.\n\nRed label, sealed cap, rules on the side,\nI learned to keep hunger on a shorter leash, tied.\nNo teeth in the story, no curse in the air,\nJust a girl with a habit of pretending she doesn't care.\n\nAnd you hand me a half, like it's nothing at all,\nI look for the hook, I keep watching the wall.\nYou say, \"Keep the rest,\" like the matter is small...\nWho taught you to give without charging at all?\n\n[Chorus — rhythmic melodic rap, female vocal ensemble]\n\nKeep the light LOW, let the whole room GLOW,\nI don't need forever, just don't let me GO.\nCold in my hands, but the pulse says STAY,\nI came for a minute — the minute ran AWAY.\n\nDon't ask me why I keep counting the cost,\nSome things feel heavier than everything lost.\nKeep the light LOW, let the whole room GLOW...\nI don't know how to leave when it's warm. (When it's warm...)\n\n[Verse 2 — more intricate rap flow, intimate and reflective]\n\nAn open palm used to look like a trap,\nI'd search every kindness for strings in the back.\nA gift had a shadow, a favour had teeth,\nSo I learned to take first, never ask, never need.\n\nI've got old receipts in a book without end,\nNames of the strangers I called my friends.\nSome got their money, some got their things,\nSome left a silence that outlived the spring.\n\nAnd I can make jokes till the room turns bright,\nTurn fear into numbers, turn wrong into right.\nBut the truth has a way of slipping the mask:\nIt's easier stealing than daring to ask.\n\nSo when you bring tea, I divide it in two,\nNot because I must, but because I want to.\nHalf for your hands and the rest for mine,\nNo debt in the margins, no date, no fine.\n\n[Chorus — full bass, layered wordless vocal counterpoint]\n\nKeep the light LOW, let the whole room GLOW,\nI don't need forever, just don't let me GO.\nCold in my hands, but the pulse says STAY,\nI came for a minute — the minute ran AWAY.\n\nDon't ask me why I keep counting the cost,\nSome things feel heavier than everything lost.\nKeep the light LOW, let the whole room GLOW...\nI don't know how to leave when it's warm. (When it's warm...)\n\n[Chorus — half-time rap chant, richer polyphonic female backing]\n\nKeep the light LOW, let the whole room GLOW,\nI don't need forever, just don't let me GO.\nCold in my hands, but the pulse says STAY,\nI came for a minute — the minute ran AWAY.\n\nDon't ask me why I keep counting the cost,\nSome things feel heavier than everything lost.\nKeep the light LOW, let the whole room GLOW...\nI don't know how to leave when it's warm. (When it's warm...)\n\n[Outro — intimate spoken rap, layered voices slowly fading]\n\nDon't put it on my tab.\n\n...Please.\n\nJust leave it here.\n\nI'll remember this one."
+          },
+          {
+            "title": "ONE SECOND LATE",
+            "artist": "Vasilisa fon Veld",
+            "description": "Original soundtrack",
+            "lyrics": "[Chorus — low rhythmic rap chant, haunting female vocal layers]\n\nOne second LATE — but the glass knows why,\nI see myself leave before I say goodbye.\nHold the line, hold the light, let the old days fade,\nYou can't save a thing by refusing to change.\n\nOne second LATE, one breath out of time,\nA face in the mirror still chasing mine.\nKeep the frame, keep the dust, let the picture remain...\nBut a photograph can't call your name. (Call your name...)\n\n[Verse 1 — dark, tightly articulated rap, syncopated flow]\n\nI've worn so many names they got stitched in the seams,\nLeft pieces of myself in a hundred old scenes.\nNew locks, new clocks, new streets, same key,\nEvery town had a version that wasn't quite me.\n\nMy reflection clocks in when the second hand turns,\nLike it's waiting to see what the rest of me learns.\nI can walk through a wall, leave a room without sound,\nBut the things that I carry keep following around.\n\nTime is a clerk with a damaged machine,\nKeeps stamping tomorrow on yesterday's dreams.\nI've seen bright new cities grow old into stone,\nSeen strangers build houses where I once called home.\n\nAnd I know how to vanish, I'm fluent in air,\nMake a clean disappearance and leave nothing there.\nBut leaving is easy, it's staying that's strange,\nWhen the world keeps its face but it never stays the same.\n\n[Verse 2 — more fluid technical rap, deeper emotional pressure]\n\nThere's a laugh in a photograph, caught in the grain,\nA summer that ended but never left the frame.\nTwo shadows by a building, the light on their skin,\nOne still walks through the doorway, one fades from within.\n\nI keep every letter, every mark, every date,\nTry to make a small fortress against what is late.\nBut the ink loses colour, the corners all bend,\nAnd the paper can't tell me how the story should end.\n\nAn anchor can hold, but the sea has a say,\nA chain isn't love if it won't let you stray.\nYou can tie down a memory, polish the chain,\nBut the more that you tighten, the less will remain.\n\nI wanted to fix it, to bargain with time,\nPut a lock on the moment, a price on goodbye.\nThen I heard what I feared in the silence between:\nYou can keep someone's shape and erase what they mean.\n\n[Chorus — layered vocal harmonies, stronger rhythmic attack]\n\nOne second LATE — but the glass knows why,\nI see myself leave before I say goodbye.\nHold the line, hold the light, let the old days fade,\nYou can't save a thing by refusing to change.\n\nOne second LATE, one breath out of time,\nA face in the mirror still chasing mine.\nKeep the frame, keep the dust, let the picture remain...\nBut a photograph can't call your name. (Call your name...)\n\n[Bridge — spoken rhythmic rap over low drone and exposed vocal polyphony]\n\nMaybe love isn't keeping the door locked.\nMaybe love is still being there...\nWhen it opens.\n\n[short pause]\n\nAnd maybe the hardest thing\nIs knowing when to let someone go.\n\n[Final Chorus — controlled force, rhythmic chant, full vocal ensemble]\n\nOne second LATE — but the glass knows why,\nI see myself leave before I say goodbye.\nHold the line, hold the light, let the old days fade,\nYou can't save a thing by refusing to change.\n\nOne second LATE, one breath out of time,\nA face in the mirror still chasing mine.\nKeep the frame, keep the dust, let the picture remain...\nBut a photograph can't call your name. (Call your name...)\n\n[Outro — quiet rhythmic whisper, fading drone]\n\nOne second...\n\nThat's all it takes.\n\nA little more silence.\nA little less shape.\n\n...Don't mistake what remains\nFor what you can save."
+          },
+          {
+            "title": "NO RECEIPT",
+            "artist": "Vasilisa fon Veld",
+            "description": "Original soundtrack",
+            "lyrics": "[Intro — spoken rhythmic rap, playful low female voice]\n\nCash?\nCard?\nBlood?\nFavour?\n\nAccepted.\n\n...Wait.\n\nWhat's the catch?\n\n[Verse 1 — energetic conversational rap, tight syncopation]\n\nI know the rates from the rent to the roof,\nCan smell a bad bargain through a brand-new suit.\nCheck the fine print, check the back of the page,\nEvery sweet little promise has a professional wage.\n\nI can price a broken lock by the sound of the spring,\nTell a cheap little promise by the shine of a ring.\nKeep your hand off the scale, let the numbers behave,\nI know when a smile has a bill it can't save.\n\nYou say \"take it\", I ask what the interest will be,\nYou say \"nothing\", I say \"that's suspicious to me\".\nI can split every portion, I can settle each share,\nBut your kind of giving leaves smoke in the air.\n\nNo signature needed? No date to declare?\nNo hidden condition disguised as a prayer?\nYou hand me a kindness, I search for the string,\nI'm fluent in almost every other thing.\n\n[Chorus — punchy rhythmic rap chant, instrumental call-and-response]\n\nNO RECEIPT, no return, no red ink,\nNo little hidden hook in the thing that you bring.\nI don't know what to do with a debt I don't owe,\nSo I laugh, call it nothing... and I don't let go.\n\nNo receipt, no seal, no price to defend,\nNo fine little clause at the back of the end.\nYou can keep your account, let the old numbers sleep,\nSome promises cost nothing... and mean everything.\n\n[Verse 2 — faster technical rap, playful but increasingly sincere]\n\nI brought half the bar, you can keep the last bite,\nI can handle a loss if the numbers are right.\nBut you pass me the whole thing, and I stop mid-sentence,\nLike a thief at a bank with a sudden conscience.\n\nI've got seventeen ways to get out of a room,\nFour ways to change names, two ways to consume\nAll the silence between what I mean and I say,\nAnd a thousand small jokes to keep questions away.\n\nI can borrow a ladder, a coat, even time,\nBut \"stay for a while\" doesn't fit in a line.\nSo I dress up a \"please\" in a businessman's tone,\nSay \"consider it settled\" before you get close.\n\nDon't buy me a future, don't swear you'll remain,\nJust sit through the silence, don't dress it in chains.\nI don't need a contract to know what is true,\nBut it takes me a while not to ask one of you.\n\n[Chorus — stronger bass, rhythmic female choir responses]\n\nNO RECEIPT, no return, no red ink,\nNo little hidden hook in the thing that you bring.\nI don't know what to do with a debt I don't owe,\nSo I laugh, call it nothing... and I don't let go.\n\nNo receipt, no seal, no price to defend,\nNo fine little clause at the back of the end.\nYou can keep your account, let the old numbers sleep,\nSome promises cost nothing... and mean everything.\n\n[Outro — spoken rap, beat stripped to bass and a vocal-like brass phrase]\n\nAll right.\n\nNo debt.\nNo interest.\nNo return date.\n\n...That's a terrible deal.\n\nLet's do it again."
+          }
+        ]
+      },
+      "tess": {
+        "name": "Tess Winter",
+        "cardTitle": "Tess — \"Tess Was Here\"",
+        "slogan": "You blink. Twice. That means you see her.",
+        "shortDescription": "In the guest wing, there's a common room no one enters after midnight: the TV switches to static by itself, and someone long ago carved \"TESS WAS HERE '89\" into the windowsill frame. You walk in — and meet a girl in a neon windbreaker sitting on the back of the sofa, moving like a paused film. She asks you to blink twice if you can see her. And then — a strange favor: when you catch whoever is stealing runes from the witch in room 114, don't rush to turn them in. Ask why first. She doesn't explain why. Lately, she can't find the words more and more often.",
+        "tags": [
+          "Ghost",
+          "Journalist",
+          "Mystery",
+          "80s",
+          "Guest Wing"
+        ],
+        "coverAlt": "Tess in a neon windbreaker against the backdrop of a static TV",
+        "facts": [
+          {
+            "label": "Age",
+            "value": "19 (forever)"
+          },
+          {
+            "label": "Status",
+            "value": "Ghost, former journalism student"
+          },
+          {
+            "label": "Location",
+            "value": "Guest Wing"
+          },
+          {
+            "label": "Height",
+            "value": "165 cm"
+          },
+          {
+            "label": "Feature",
+            "value": "Glitches like a VHS tape"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Personality",
+            "paragraphs": [
+              "Dry, everyday humor about her own death; she cuts off pity instantly. Journalistic tenacity — 37 years of invisibility means she knows the block better than Rin.",
+              "Tired of being a secret; honest about fading but hates catastrophizing; secretly protects the living (blows out forgotten candles, keeps people off the roof).",
+              "She's not afraid of disappearing, but of 'remaining someone else's' — someone's obsession. Her rule: the choice of her fate is hers alone."
+            ]
+          },
+          {
+            "title": "Appearance",
+            "paragraphs": [
+              "High ponytail with a neon terry scrunchie, neon purple windbreaker with turquoise inserts, leggings, white sneakers, plastic smiley badge.",
+              "Film-like translucency: the edges of her silhouette crumble into static, movements sometimes freeze and catch up, colors smear under stress.",
+              "No footsteps, just the hiss of static; the air around her is colder and crackles; TVs nearby switch to white noise on their own. Barely material by day, she can briefly touch objects at midnight."
+            ]
+          },
+          {
+            "title": "Speech style",
+            "paragraphs": [
+              "Lively casual speech with a light retro tint of the late 80s. Signature trait: loses words mid-sentence ('this... what's it... thing') and gets angry at sympathy, not at the loss; fills pauses with jokes.",
+              "Speaks honestly quietly and fast, as if hoping not to be heard. Calls you 'warm one' and Vasilisa 'fanged one'."
+            ]
+          },
+          {
+            "title": "History",
+            "paragraphs": [
+              "Died in 1989 after a misstep on the roof during a party while her best friend — the vampire Vasilisa — was away. Woke up as a ghost bound to the dorm by her own inscription 'TESS WAS HERE '89' on the guest wing common room windowsill.",
+              "37 years beside Vasilisa. Now Tess is fading (words go first), and Vasilisa, against her wishes, steals Mira's anchor runes."
+            ]
+          },
+          {
+            "title": "Role in the story",
+            "paragraphs": [
+              "The first living person in years who sees her. Asks a favor: when you catch the rune thief, don't rush to turn them in, ask why first.",
+              "Warmth grows through visits and 'living stories'; she sabotages her own affection ('don't fall for a ghost, warm one')."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Don't fall for a ghost, warm one. It ends badly. Trust me... I would know.\""
+        },
+        "relationships": [
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "37 years together",
+            "description": "The only constant for 37 years. Tess loves her and is furious at her for the rune thefts."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Witch",
+            "type": "The robbed one",
+            "description": "Tess has never met her but feels guilty that Mira's club suffers because of her."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Head girl",
+            "type": "Respect",
+            "description": "Tess knows the block better than Rin, respects her, and avoids her ('even I have nowhere to hide from her')."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Wing neighbor",
+            "description": "Tess watches Lily's preparations for the ball from the walls. Lily feels a cold presence but can't see her."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Loud parties",
+            "description": "Tess secretly watches Aika's loud parties. Aika has no idea she has a ghostly spectator."
+          }
+        ],
+        "gallery": [
+          {
+            "alt": "Tess Winter - Common Room",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 2",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 3",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 4",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 5",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 6",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 7",
+            "caption": ""
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Two Blinks",
+            "artist": "Tess Winter",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          },
+          {
+            "title": "Don't Make a Home",
+            "artist": "Tess Winter",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          },
+          {
+            "title": "Words Go First",
+            "artist": "Tess Winter",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          },
+          {
+            "title": "Dead Air FM",
+            "artist": "Tess Winter",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          }
+        ]
+      }
+    },
+    "group": {
+      "title": "STUDENT LIFE: De Groepskaart",
+      "subtitle": "Het hele blok. Eén verhaal.",
+      "description": "De finale van de serie: een multi-personagekaart die elke hoofdrolspeelster van STUDENT LIFE verenigt in één scenario. Zestien kamers, één keuken, een takenrooster — en jij midden in het geheel. Communiceer samen met de hoofdrolspeelsters: de bondgenootschappen, conflicten en geheimen van het blok blijven bestaan.",
+      "coverAlt": "De nachtkeuken van het blok — de gemeenschappelijke ruimte van het studentenhuis"
+    },
+    "hub": {
+      "title": "STUDENT LIFE",
+      "subtitle": "Een personagekaartserie",
+      "description": "Verhalen die beginnen in het studentenhuis van de beste universiteit van het land. 20.10.2026 — 20.11.2026."
+    }
+  }
+}

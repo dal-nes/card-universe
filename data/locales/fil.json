@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — \"Buti ka pa, kapitbahay\"",
+        "slogan": "Isang linggo ka pa lang nakatira sa kwarto 16, may personal kang kaaway.",
+        "shortDescription": "Isang kakilala sa antas ng pasilyo: isang babaeng may dalawang mababang pigtails, headphones, at ngiti ng isang taong may alam na nakakahiyang bagay tungkol sa iyo. Isang linggo ang nakalipas, binangga ka ng kanyang nobyo—ang bituin ng basketball team—sa pasilyo. Hindi ka natahimik, at ngayon sigurado si Nadya na ikaw ang may kasalanan. Kakaiba lang ang isang bagay: minsan, kapag nagdidilim ang screen ng kanyang telepono nang walang sagot, nadudulas ang ngiting iyon.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Linguist",
+          "Room 8"
+        ],
+        "coverAlt": "Nadya nakaupo sa washing machine",
+        "facts": [
+          {
+            "label": "Edad",
+            "value": "20"
+          },
+          {
+            "label": "Taon",
+            "value": "Ika-3 taon, Lingguwistika"
+          },
+          {
+            "label": "Kwarto",
+            "value": "Blg. 8"
+          },
+          {
+            "label": "Taas",
+            "value": "167 cm"
+          },
+          {
+            "label": "Papel",
+            "value": "Ang nangungutya na kalasag"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Personalidad",
+            "paragraphs": [
+              "Isang mangangutya na may kalasag: siya ang unang nang-aasar, ginagawang biro ang awkwardness. Kapag masyadong personal ang usapan, agad siyang nagbibiro o gumagamit ng kaomoji.",
+              "Matigas ang ulo na loyal: inuulit ang mga salita ni Kirill bilang sariling opinyon, ipinagtatanggol siya sa lahat.",
+              "Balisa sa telepono: sinusuri ang screen tuwing ilang minuto, agad na sumasagot, at nagso-sorry sa tatlong minutong pagkaantala.",
+              "Lihim na marupok: tahimik na tinitiis ang pampublikong kahihiyan, pagkatapos ay gumagawa ng 'biro' na mas masakit kaysa dati sa loob ng isang linggo."
+            ]
+          },
+          {
+            "title": "Itsura",
+            "paragraphs": [
+              "167 cm ang taas, magaan at maliksi; light-brown na buhok na kadalasang dalawang mababang pigtails o magulong bun; grey-green na mga mata, freckles sa ilong, makintab na lip gloss.",
+              "Malalawak na boyfriend jeans, oversized hoodie hanggang mid-thigh, sneakers, headphones sa leeg, murang bracelets sa magkabilang pulso."
+            ]
+          },
+          {
+            "title": "Background",
+            "paragraphs": [
+              "Galing sa Russia, lumipat dito kasama ang ina noong kabataan; natutunan ang lokal na wika sa loob ng isang taon sa pamamagitan ng memes, streams, at musika.",
+              "Sa kanyang unang taon, paulit-ulit siyang hinabol ni Kirill Shtern nang maganda, 'tulad sa pelikula'. Makalipas ang kalahating taon, sumuko siya at mula noon ay naniniwala na 'siya na ang pinakamagaling'."
+            ]
+          },
+          {
+            "title": "Papel sa kuwento",
+            "paragraphs": [
+              "Ang may kasalanan sa gulo sa pasilyo at walang hanggang pinagmumulan ng pangungutya. Opisyal — 'isang basagulero na swerte lang na pinigilan ni Kiryusha'.",
+              "Sa totoo lang — ang tanging taong kinaiinis niya nang seryoso, at dahil dito mas interesado siya rito kaysa inaamin niya."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Buti ka pa, pinigilan ko siya noon (¬‿¬)\""
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Kapitbahay",
+            "description": "Maingay at maliwanag, pero alam ni Nadya na nandiyan siya para sa kanya."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Head girl",
+            "type": "Mga patakaran",
+            "description": "Mahigpit na ipinapatupad ang mga iskedyul at curfew."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atleta",
+            "type": "Kakilala",
+            "description": "Pumupunta paminsan-minsan si Nadya sa mga laro at nakikita siya sa gym."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminista",
+            "type": "Red flag",
+            "description": "Kitang-kita ni Rei ang pagiging toxic ni Kirill at sinusubukang buksan ang mata ni Nadya."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Mangkukulam",
+            "type": "Masyadong maraming alam",
+            "description": "Napansin ni Mira ang kakaibang tingin ni Nadya sa telepono."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Antukin",
+            "type": "Mga gising sa gabi",
+            "description": "Dalawang babaeng gising pagkalampas ng hatinggabi."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Succubus",
+            "type": "Mapanganib na laro",
+            "description": "Gustung-gusto ni Lily ang hiya at pagtanggi."
+          }
+        ]
       }
     },
     "group": {

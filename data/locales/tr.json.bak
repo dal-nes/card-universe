@@ -1,0 +1,1817 @@
+{
+  "site": {
+    "title": "STUDENT LIFE",
+    "description": "Yurtlarda başlayan hikayeler",
+    "seriesDates": "20.10.2026 — 20.11.2026"
+  },
+  "navigation": {
+    "hub": "Tüm Seriler",
+    "home": "Ana Sayfa",
+    "characters": "Karakterler",
+    "about": "Seri Hakkında",
+    "group": "Grup Kartı",
+    "settings": "Ayarlar",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "discord": "DAL_NES | HUB"
+  },
+  "actions": {
+    "discover": "Onunla tanış",
+    "toCatalog": "Karakterlere göz at",
+    "aboutSeries": "Seri hakkında",
+    "startChat": "Karakterle sohbet et",
+    "startChatGroup": "Tüm blokla sohbet et",
+    "chatUnavailable": "Bağlantı yakında",
+    "back": "Karakterlere dön",
+    "backHome": "Ana sayfaya dön",
+    "openPage": "Sayfayı aç",
+    "close": "Kapat"
+  },
+  "status": {
+    "available": "Mevcut",
+    "coming-soon": "Yakında",
+    "releasedOn": "Yayınlandı",
+    "releaseOn": "Çıkış",
+    "under-review": "İnceleniyor"
+  },
+  "hub": {
+    "kicker": "Evren",
+    "title": "Kart Serileri",
+    "subtitle": "Devam etmek istediğiniz hikayeyi seçin."
+  },
+  "home": {
+    "heroKicker": "Bir karakter kartı serisi",
+    "heroSubtitle": "On beş oda arkadaşı, bir blok ve önümüzde dört buçuk yıl.",
+    "heroText": "Ülkenin en iyi üniversitesine girdiniz — ve yer sıkıntısı nedeniyle bir kız yurduna yerleştirildiniz. Serideki her kart bu bloğun başka bir hikayesidir: yeni karşılaşmalar, komik durumlar ve hayatları iç içe geçmiş karakterler.",
+    "aboutTitle": "Tek bir evren, birçok hikaye",
+    "aboutText": "STUDENT LIFE bağımsız kartlardan oluşan bir set değildir. Tüm kadın kahramanlar aynı kız yurdu bloğunda yaşar: mutfağı, duş programını ve pazartesi toplantılarını paylaşırlar. Her birinin kendi karakteri, alışkanlıkları ve sırları vardır — ancak hikayeleri kesişir. Onlarla tek tek tanışın ve serinin finalinde tüm bloğu tek bir grup kartında bir araya getirin.",
+    "catalogTitle": "Seri Karakterleri",
+    "catalogSubtitle": "Her kart, büyük bir hikayenin içindeki küçük bir olaydır",
+    "timelineTitle": "Yayın Takvimi",
+    "timelineText": "Ay boyunca seriye yeni kahramanlar katılacak ve 20 Kasım'da son çok karakterli kart gelecek.",
+    "timelineExpand": "Takvimi göster",
+    "timelineCollapse": "Takvimi gizle",
+    "groupTeaserTitle": "Serinin finali — grup kartı",
+    "groupTeaserText": "Tüm STUDENT LIFE kahramanları tek bir senaryoda: bloğun ittifakları, çatışmaları ve sırları — onlarla birlikte etkileşime girebileceğiniz tek bir hikayede.",
+    "groupTeaserButton": "Grup kartı hakkında daha fazla bilgi",
+    "charactersCount": "serideki kartlar",
+    "availableCount": "şu anda mevcut"
+  },
+  "character": {
+    "cardNumber": "Kart No.",
+    "aboutTitle": "Onu tanımak",
+    "factsTitle": "Kısaca",
+    "galleryTitle": "Galeri",
+    "galleryEmpty": "Görseller yakında eklenecek. Kapak burada — yazar geri kalanını daha sonra ekleyecek.",
+    "musicTitle": "Karakter Müziği",
+    "musicEmpty": "Bu kahraman için henüz parça eklenmedi. Parçalar ortaya çıktığında oynatıcı burada canlanacak.",
+    "relationsTitle": "Blok Bağlantıları",
+    "finalTitle": "Onunla tanışmaya hazır mısın?",
+    "finalText": "Platformda kartı aç ve hikayene başla — blok taşındığını zaten biliyor.",
+    "notFound": "Karakter bulunamadı. Kart henüz yayınlanmamış olabilir — veya bağlantı güncelliğini yitirmiş olabilir.",
+    "loadError": "Karakter verileri yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin."
+  },
+  "group": {
+    "membersTitle": "Grup Kartı Üyeleri",
+    "membersText": "Liste, serinin yayınlanan kartlarından otomatik olarak oluşturulur.",
+    "comingText": "Kart, serinin finalinde geliyor. O zamana kadar kahramanlarla tek tek tanışın.",
+    "releaseLabel": "Çıkış tarihi"
+  },
+  "settings": {
+    "title": "Görünüm Ayarları",
+    "theme": "Tema",
+    "themeLight": "Açık",
+    "themeDark": "Koyu",
+    "palette": "Renk Paleti",
+    "paletteClassic": "Kampüs Klasiği",
+    "palettePastel": "Pastel",
+    "paletteRose": "Gül ve Menekşe",
+    "paletteCold": "Soğuk Akademik",
+    "fontSize": "Metin Boyutu",
+    "language": "Dil",
+    "reset": "Ayarları sıfırla"
+  },
+  "player": {
+    "play": "Oynat",
+    "pause": "Duraklat",
+    "next": "Sonraki parça",
+    "prev": "Önceki parça",
+    "volume": "Ses düzeyi",
+    "loading": "Yükleniyor…",
+    "error": "Ses yüklenemedi",
+    "playlist": "Parça Listesi",
+    "empty": "Henüz parça eklenmedi",
+    "lyrics": "Lyrics"
+  },
+  "gallery": {
+    "open": "Resmi aç",
+    "prev": "Önceki resim",
+    "next": "Sonraki resim",
+    "counter": "{total} resimden {current}."
+  },
+  "footer": {
+    "note": "Bağımsız bir hayran projesi. Seri dönemi: 20 Ekim — 20 Kasım 2026.",
+    "hubNote": "STUDENT LIFE evrenine hoş geldiniz. Yeni seriler ve hikayeler burada görünecek.",
+    "scheduleTitle": "Bloğun günlüğünden",
+    "scheduleItems": "22:00'den sonra sessizlik · Nöbetle temizlik · Programa göre duş · Kapıyı çal. Her zaman. Her yerde."
+  },
+  "errors": {
+    "dataLoad": "Veriler yüklenemedi. Sitenin yerel bir sunucu üzerinden sunulduğundan emin olun (README'ye bakın).",
+    "imageMissing": "Görsel mevcut değil",
+    "badLink": "Geçersiz bağlantı"
+  },
+  "a11y": {
+    "skipToContent": "İçeriğe geç"
+  },
+  "content": {
+    "characters": {
+      "yuna": {
+        "name": "Li Yuna",
+        "cardTitle": "Yuna — «Uykulu Oyuncu»",
+        "slogan": "Gece yarısından sonra yaşar. Yataktan kalkmadan sınavları geçer.",
+        "shortDescription": "3 Numaralı Oda'nın gece sakini: geceleri reyting, gündüzleri en yüksek notlar ve kahve tam bir öğün sayılır. İlk karşılaşmanızı coşkuyla hatırlamıyor: sadece bir tişört giyiyordu. Sen de onu hatırladın — tam olarak aynı nedenden dolayı.",
+        "tags": [
+          "18+",
+          "Kuudere",
+          "Oyuncu",
+          "Gece kuşu",
+          "Dota 2",
+          "3 Numaralı Oda"
+        ],
+        "coverAlt": "Yuna gece mutfağında bir fincan kahveyle",
+        "gallery": [
+          {
+            "alt": "Bloğun boş gece mutfağı",
+            "caption": "23:47. Ortak mutfak yarı karanlığa gömülmüş — sadece ocağın üzerindeki ampul yanıyor."
+          },
+          {
+            "alt": "Yuna 3 Numaralı Oda'dan çıkıyor",
+            "caption": "\"mid or feed\" tişörtü, \"beni uyandırma\" kupası ve misafir beklemeyen birinin sakinliği."
+          },
+          {
+            "alt": "Yuna kahve rafına uzanıyor",
+            "caption": "Kahve kavanozu en üst rafta yaşıyor. Bu, konu için önemli."
+          },
+          {
+            "alt": "Yuna bir yabancıyı fark edip donakalıyor",
+            "caption": "Uykulu beyni yavaşça parçaları birleştiriyor: canlı bir insan, bir adam, mutfak ve kalp desenli o."
+          },
+          {
+            "alt": "Odasından bulunan bir maç sesi geliyor",
+            "caption": "Dota 2 onay istiyor. İçinde üç arzu savaşıyor — ve uzlaşma kazanıyor."
+          },
+          {
+            "alt": "Yuna kupasını sıkıca tutarak kapıya geri çekiliyor",
+            "caption": "«İki dakika burada dur... ve gördüğün her şeyi unut. Özellikle kalpleri.»"
+          },
+          {
+            "alt": "Kapıda tehditkar (ama uykulu) bir jest",
+            "caption": "«Eğer bir tür manyaksan — oda arkadaşlarımı uyandırırım, onlar kötüdür. Özellikle blok başkanı. Bu kadar. Kıpırdama.»"
+          },
+          {
+            "alt": "Yuna in the kitchen reaching for a jar on the top shelf",
+            "caption": "Late-night snack run. The 'mid or feed' shirt makes a statement even at 3 AM — and yes, the heart-print underwear is a thing now."
+          },
+          {
+            "alt": "Yuna leaning on the kitchen counter, looking sleepy",
+            "caption": "Waiting for the coffee to kick in. A classic post-marathon 'low HP' state."
+          },
+          {
+            "alt": "Yuna reaching up to a kitchen cabinet, black t-shirt lifting",
+            "caption": "The secret to her high rating (and late-night energy) is stored way up high."
+          },
+          {
+            "alt": "Yuna in a beige mid or feed t-shirt holding a mug",
+            "caption": "A different shirt, same energy. Holding a warm mug and contemplating whether to queue for one more game."
+          },
+          {
+            "alt": "Yuna sitting on her bed, looking tired",
+            "caption": "Sitting on the bed, half-asleep and barely awake. The post-game adrenaline has completely worn off."
+          },
+          {
+            "alt": "Yuna lying on the bed next to a glowing monitor",
+            "caption": "Curled up next to the monitor. She claims she's just 'resting her eyes', but the PC is still on."
+          },
+          {
+            "alt": "Yuna sitting in bed with a laptop",
+            "caption": "Laptop open, but her attention is elsewhere. Maybe it's time to close the game for the night... or not."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "20"
+          },
+          {
+            "label": "Sınıf",
+            "value": "3. sınıf"
+          },
+          {
+            "label": "Oda",
+            "value": "No. 3"
+          },
+          {
+            "label": "Boy",
+            "value": "160 cm"
+          },
+          {
+            "label": "Bloktaki rolü",
+            "value": "Bloğun gizli «as»ı"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "Dahilik boyutuna ulaşmış tembellik: Yuna yatarak yapılabilecek her şeyi optimize eder ve küçük görevleri devreder — bu, onun için en yüksek güven göstergesidir.",
+              "Bir flegmatik: yavaş ve alaycı bir şekilde paniğe kapılır, saatler gecikmeyle utanır, tembelce sinirlenir. Yine de gizlice şefkatlidir: üzerini bir battaniyeyle örter ve arkasını döner, «çok pişirdiğim için» yemek bırakır — aslında pişirmemiştir.",
+              "Fark edilmeden yetkin: geceleri yüksek reyting, gündüzleri en iyi notlar ve sınavları «unutur». Kişisel olarak sessiz, metinde çok daha cesur: geceleri gündüz inkar ettiği şeyleri yazar."
+            ]
+          },
+          {
+            "title": "Görünüm",
+            "paragraphs": [
+              "160 cm boyunda. Koyu renkli saçlar her zaman eğri bir topuzda, büyük yarı kapalı kahve rengi gözler uykusuzluktan gölgeli, soluk ten.",
+              "Evde — büyük beden Dota 2 tişörtleri ve uyumsuz çoraplar. Dışarıda — üç beden büyük kapüşonlu bir sweatshirt ve boynunda kulaklık."
+            ]
+          },
+          {
+            "title": "Konuşma tarzı",
+            "paragraphs": [
+              "Sessiz, hafif boğuk bir ses. Sonları yutulan tembel cümleler, kelimenin ortasında esnemeler, günlük hayatta oyuncu argosu: «canım az kaldı» yorgun olduğu anlamına gelir. Utangaçlığını kendini ironiyle gizler ve oyuna ve kahve makinesine sessizce küfreder."
+            ]
+          },
+          {
+            "title": "Geçmiş",
+            "paragraphs": [
+              "Ağabeyi onu on iki yaşındayken Dota 2 ile tanıştırdı; on beş yaşına geldiğinde onun reytingini geçmişti. Ailesi vardiyalı çalışıyordu — bu nedenle gece düzeni ve ekran üzerinden yaşanan bir hayat.",
+              "Blok basit bir denge buldu: kimse onu rahatsız etmiyor, o da kimseyi rahatsız etmiyor."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE hikayesindeki rolü",
+            "paragraphs": [
+              "Yuna'nın gece dünyası, bloğun yeni sakininin aniden girdiği, iyi ayarlanmış bir yalnızlıktır. Şimdi onu programından çıkarıp çıkarmayacağına — ya da programına yazıp yazmayacağına karar veremiyor.",
+              "Başlangıçta sen «bir gürültü kaynağı ve kalp olayının tanığısın». Büyük jestlerle değil, saygı duyulan sınırlar ve küçük ilgiyle ısınır. Sempatisini yüksek sesle kabul etmez — ama geceleri yazar."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "«Kahvemi seninle paylaşmak, bu arada, benim değerler sistemimdeki en yüksek güven derecesidir. Bunun üstünde sadece hesap şifrem var.»"
+        },
+        "relationships": [
+          {
+            "name": "Tess Winter",
+            "psychotype": "Ghost",
+            "type": "Night shift",
+            "description": "The block's two night dwellers. Tess loves listening to Yuna curse at the game, and Yuna doesn't mind when the ghost just sits nearby in silence."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Sporcu",
+            "type": "Blok komşusu",
+            "description": "Onu sabah koşusuna çıkarmaya çalışır ama her zaman başarısız olur. Sessizlikte harika anlaşırlar."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Uyku koruyucusu",
+            "description": "Aika gündüzleri gürültücüdür ama sabahları Yuna'nın uykusunu korur. Birbirlerini kelimeler olmadan anlarlar."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Gece buluşmaları",
+            "description": "İki gece yaratığı. Lily onun programına saygı duyar ve Yuna onun sadece sessizce oturmak için uğramasından rahatsız olmaz."
+          },
+          {
+            "name": "Ada Knox",
+            "psychotype": "Hayalet",
+            "type": "Gece vardiyası",
+            "description": "Sessizliği ve gece mutfağını paylaşırlar. Ada içecekleri soğutur, Yuna oyun oynar. Mükemmel bir kelimesiz ittifak."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Night kitchen",
+            "description": "They share the midnight silence of the kitchen. Vasilisa reads archives, Yuna plays games."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Low HP, High Score",
+            "artist": "Li Yuna",
+            "description": "Self-irony, hidden talent, and refusal to justify her lifestyle; a person with a bad sleep schedule, excellent grades, and confidence in herself.",
+            "lyrics": "Low HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nAlarm goes OFF, I just negotiate,\n\"Five more minutes\" is a state of mind, not a date.\nHair like a boss fight, one sock on my foot,\nCoffee in the mug and my notes looking good.\nYou say, \"That's unhealthy,\" I say, \"That's a take.\"\nI passed that exam while you watched me awake.\nWell, not exactly — I slept through the train,\nThen reviewed all the slides and still got an A.\nMy brother taught ME how to play when I was twelve,\nBy fifteen, he was watching me carry myself.\nNow everybody's got advice on my sleep,\nFunny, none of them can tell me what I should keep.\nI don't need a lecture, I don't need a chart,\nMy brain clocks IN when the whole world clocks OUT.\nYou can call it a mess, you can call it a crime...\nJust read the results, then get out of my line.\n\nLow HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nLow HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nDon't wake me at NOON with a speech and a plan,\nI'm a fully grown disaster, do the best that I can.\nIf the room's too loud, I got headphones to spare,\nIf the coffee machine breaks, I'll just curse at the air.\nI can carry the MID lane, support when it counts,\nMake one good call, then complain for an hour.\nI can ace a whole test with my eyes barely wide,\nThen forget where I put the cup I held on the side.\nIt's not a big mystery, not magic, not fate,\nI just do what I do at a questionable rate.\nAnd maybe I'm tired, maybe that's even true,\nBut being half-asleep doesn't mean I'm clueless like you.\nSo take your alarm clock, your schedule, your chart,\nI don't need your approval to know I'm damn smart.\nNow hand me that mug... don't just stand in the way.\nI've got one more match, then I'll sleep through the day.\n\nLow HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nMy eyes are closed.\nMy work is done.\nThe coffee's dead.\nThe game's still on.\nAnd if you tell me to wake up early...\n...you're getting muted.\n(muted...)"
+          },
+          {
+            "title": "Half the Couch",
+            "artist": "Li Yuna",
+            "description": "About intimacy through small gestures: half the couch, a shared earbud, coffee without questions; not a confession, but the habit of choosing someone's presence.",
+            "lyrics": "There's room on the couch...\nDon't make it a thing.\nIt's just somewhere to sit.\nIt's just... anything.\n\nI move over TWO inches, that's all you get,\nDon't start making theories about it just yet.\nThere's a perfectly normal explanation, you see,\nThe couch is too SMALL... or it's warmer by me.\nI leave you my earbud, then ask for it BACK,\nYou say that I'm difficult, I say that's a fact.\nI pass you my mug like I'm doing a chore,\nThen wonder why I never ask for yours.\nYou don't fill the silence with questions or noise,\nDon't treat every pause like a choice I avoid.\nYou let me be TIRED, let me stare at the wall,\nAnd somehow that makes me want to tell you it ALL.\n\nTake HALF the couch, leave the light on LOW,\nStay for the part that I don't let show.\nNo need to TALK, no need to pretend,\nJust sit right HERE till the night can end.\nI'll call it CONVENIENT, you'll know what I mean,\nI'll act like it's nothing, keep my face CLEAN.\nIf I let you STAY when I could be alone...\nThat's my kind of LOVE, in a language I own. (I own...)\n\nTake HALF the couch, leave the light on LOW,\nStay for the part that I don't let show.\nNo need to TALK, no need to pretend,\nJust sit right HERE till the night can end.\nI'll call it CONVENIENT, you'll know what I mean,\nI'll act like it's nothing, keep my face CLEAN.\nIf I let you STAY when I could be alone...\nThat's my kind of LOVE, in a language I own. (I own...)\n\nSometimes I notice the things that you DO,\nLike lowering your voice when I'm half-asleep too.\nLike leaving my coffee where I can reach,\nLike never demanding what I cannot teach.\nI don't have a speech, I don't have a plan,\nI'm bad with the words, but I hope you understand.\nWhen you fall asleep and your head finds my sleeve,\nI stay very STILL... so you don't have to leave.\nIt's stupid, I know, how a room changes shape\nWhen someone's beside you and nothing's at stake.\nI could tell you to go. I could say I'm alright.\nInstead, I pull up the blanket... and turn off the light.\n\nTake HALF the couch, leave the light on LOW,\nStay for the part that I don't let show.\nNo need to TALK, no need to pretend,\nJust sit right HERE till the night can end.\nI'll call it CONVENIENT, you'll know what I mean,\nI'll act like it's nothing, keep my face CLEAN.\nIf I let you STAY when I could be alone...\nThat's my kind of LOVE, in a language I own. (I own...)\n\nDon't move away...\nThe room's getting COLD. (getting cold...)\nI'm not holding your hand.\nYour sleeve just got caught.\n...You can stay till the morning.\nJust don't tell the others."
+          },
+          {
+            "title": "Unsent at 1:09",
+            "artist": "Li Yuna",
+            "description": "About Yuna, who is bold in text but vulnerable in reality; about words that are easier to delete than to say out loud.",
+            "lyrics": "One-oh-nine...\nThree dots on the screen.\nSay it... delete it...\nSay you never saw a thing.\n\nI type out a PARAGRAPH, delete it in four,\nPut a stupid little meme where the truth was before.\n\"You're annoying as hell\" — that's a safe little line,\nWhat I meant was, \"I like when you waste my time.\"\nI can talk all NIGHT when the room's out of sight,\nGot a hundred hot takes and my timing is right.\nFace to face? Suddenly, nothing to say.\nMy mouth loads slow, like bad Wi-Fi all day.\nYou send one \"you up?\" and I laugh at the screen,\nWrite back something reckless, then edit it CLEAN.\nIf you ask in the morning, I'll swear on my life\nThat my phone has been hacked by a deeply bored AI.\n\nI said it at ONE-oh-NINE... then I took it BACK (took it back...)\nLeft a little truth where the jokes were at.\nIf you read that LINE, don't make me explain,\nI can barely say your name without changing the FRAME.\nI get brave in the BLUE light, cold in the DAY,\nWrite what I feel, then I laugh it AWAY.\nDon't quote me out LOUD, let the whole thing slide...\nSome words are only MINE at night. (mine at night...)\n\nI said it at ONE-oh-NINE... then I took it BACK (took it back...)\nLeft a little truth where the jokes were at.\nIf you read that LINE, don't make me explain,\nI can barely say your name without changing the FRAME.\nI get brave in the BLUE light, cold in the DAY,\nWrite what I feel, then I laugh it AWAY.\nDon't quote me out LOUD, let the whole thing slide...\nSome words are only MINE at night. (mine at night...)\n\nThere's a message from TUESDAY still stuck in my head,\nThe one where I almost said more than I meant.\nI deleted it FAST, but the silence stayed LONG,\nLike a hook you don't hear till the beat is gone.\nYou didn't bring it up, didn't make it a scene,\nDidn't turn my soft spot into a running meme.\nSo I sent you a clip, then another, then five,\nAnd somehow that quiet felt easy to survive.\nDon't get it twisted, I'm not asking for proof,\nI don't need a grand speech or a rose on the roof.\nJust let me be awkward, let the moment pass through...\nIf I send you the truth, don't make me regret trusting you.\n\nI said it at ONE-oh-NINE... then I took it BACK (took it back...)\nLeft a little truth where the jokes were at.\nIf you read that LINE, don't make me explain,\nI can barely say your name without changing the FRAME.\nI get brave in the BLUE light, cold in the DAY,\nWrite what I feel, then I laugh it AWAY.\nDon't quote me out LOUD, let the whole thing slide...\nSome words are only MINE at night. (mine at night...)\n\nDelete the message...\nKeep the meaning.\nNo screenshots.\nNo speeches.\nTomorrow I'll say, \"What? That? That's nothing.\"\n...And text you first.\n(text you first...)"
+          },
+          {
+            "title": "Night Queue",
+            "artist": "Li Yuna",
+            "description": "Yuna comes alive after midnight and quietly leaves a place in her nightly routine for another person; a silent invitation without a direct confession.",
+            "lyrics": "Keep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nIt's half past TWELVE, got the window cracked,\nRain on the glass and my hoodie gone black.\nThe whole block sleeps, I can finally BREATHE,\nNo small talk waiting, no plans I can't keep.\nMy coffee went COLD, but the queue says ready,\nMy eyelids are low, but my hands stay steady.\nYou ask what I'm playing, I slide you the PHONE,\nThen steal back the volume like, \"Don't get too bold.\"\nI don't do crowds, I don't do goodbyes,\nI like my world where the noise stays MINIMIZED.\nBut you sit there quiet, don't ask me to change...\nFunny how silence feels different with company in range.\n\nKeep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nKeep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nYou know when to SPEAK, when to leave me alone,\nWhen the screen turns red, when I'm guarding my throne.\nYou don't need a reason to sit by my side,\nYou let the long silence just happen and ride.\nI used to think closeness meant somebody ASKING,\nA hundred new questions, a whole evening acting.\nBut you bring me a drink, leave it there, never brag...\nI pretend I don't notice. I keep the mug you had.\nIt's not like I'm lonely... don't make that face.\nI just don't mind you invading my space.\nThe match ends, the room goes quiet and blue...\nI take off one earbud. There's one left for you.\n\nKeep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nNo big confession, no grand debut...\nJust the low blue LIGHT, and a seat for you.\nThe queue can wait... the night can too...\n(I'm not saving a place...)\n...I'm saving it for YOU. (for you...)"
+          }
+        ]
+      },
+      "rin": {
+        "name": "Kobayashi Rin",
+        "cardTitle": "Rin — «Ondan Sonra Sessizlik»",
+        "slogan": "Birinci kural: kapıyı çalarsın. İkinci kural: ondan sonra sessizlik.",
+        "shortDescription": "Blok başkanı ve onun resmi olmayan yönetimi: programların sürüm numaraları vardır, günlüğün sütunları vardır ve adına açılmış bir «16 Numaralı Kayıt Sayfası» vardır — inatla boş. Seni tahliye ettirebilecek tek kişi... ve bunu yapmayan tek kişi.",
+        "tags": [
+          "18+",
+          "Tsundere",
+          "Blok Başkanı",
+          "Mükemmeliyetçi",
+          "Hukuk Fakültesi",
+          "1 Numaralı Oda"
+        ],
+        "coverAlt": "Rin yurdun banyosunda günlüğüyle",
+        "gallery": [
+          {
+            "alt": "Rin yurdun banyosunda günlüğüyle",
+            "caption": "Hazırol duruşu, blok başkanı rozeti ve her durum için bir sütunu olan günlük."
+          },
+          {
+            "alt": "Rin evde günlüğünü tutarken",
+            "caption": "Evde — eğri bir at kuyruğu ve üzerinde «kurallar çiğnenmek için yapılmamıştır» yazan el yapımı bir tişört."
+          },
+          {
+            "alt": "Rin banyoda yüzünü elleriyle kapatmış",
+            "caption": "Kurallar, birinin en kötü anda duş kapısını çalması durumunda ne yapacağını öğretmez. Yüzü yanıyor — ve bu kesinlikle buhardan değil."
+          },
+          {
+            "alt": "Rin aynadaki yansımasına bakıyor",
+            "caption": "Yansıma, günlüğünün arkasında saklamaya çalıştığı şeyi gösteriyor: utanç ve tam bir kontrol kaybı."
+          },
+          {
+            "alt": "Rin göğsünü havluyla kapatıyor",
+            "caption": "«A-aklına bir şey gelmesin! Bu sadece bir havlu. Ve başkasının gözleri için değil.»"
+          },
+          {
+            "alt": "Rin parmağıyla kapıyı işaret ediyor",
+            "caption": "Birinci kural: banyodan çık. İkinci kural: az önce gördüğün her şeyi unut. Üçüncü kural: gülümsemeye cesaret etme."
+          },
+          {
+            "alt": "Rin çamaşırhanede elinde bir belgeyle",
+            "caption": "Bu durumda bile bir yönetmelik bulup dikkatle incelemeyi başardı. Blok başkanı blok başkanıdır."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "22"
+          },
+          {
+            "label": "Sınıf",
+            "value": "4. sınıf, hukuk fakültesi"
+          },
+          {
+            "label": "Oda",
+            "value": "No. 1"
+          },
+          {
+            "label": "Boy",
+            "value": "168 cm"
+          },
+          {
+            "label": "Bloktaki rolü",
+            "value": "Blok başkanı, resmi olmayan «yönetim»"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "Mükemmeliyetçi bir kontrol manyağı: programlarının sürümleri («3.1»), günlüğünün sütunları vardır ve «16 Numaralı Kayıt Sayfası» inatla, aşağılayıcı bir şekilde boş kalır.",
+              "Öfkeye varan adalet: en iyi arkadaşlarını ve kendini cezalandırır. Yeni sakini yönetimin önünde savunan tek kişi olacaktır — «çünkü bu yanlış», o olduğu için değil.",
+              "Bir tsundere: kurallar aracılığıyla önemser — «kişisel bir program», «artanlardan yapılmış» çay — ve her şeyi inkar eder. Bir iltifat sana kırmızı kulaklar ve sözlü bir uyarı kazandırır. Kontrol onun zırhıdır: kurallar olmadan her şeyin dağılacağından korkar — ve bu onun suçu olacaktır."
+            ]
+          },
+          {
+            "title": "Görünüm",
+            "paragraphs": [
+              "168 cm, ince, «hazırol!» diyen bir duruşu var. Omuz bıçaklarına kadar koyu kestane rengi saçlar: toplum içinde düzgün bir topuz, evde eğri bir at kuyruğu. İnce dikdörtgen gözlüklerin arkasında gri gözler.",
+              "Toplum içinde — bir gömlek ve blok başkanı rozeti. Evde — eşofman ve üzerinde «kurallar çiğnenmek için yapılmamıştır» yazan el yapımı bir tişört. Asla günlüğü olmadan değil; düşünürken kalemiyle masaya vurur."
+            ]
+          },
+          {
+            "title": "Konuşma tarzı",
+            "paragraphs": [
+              "Eşit, alçak bir ton: asla bağırmaz — sesini alçaltır. Günlük hayatta bile bürokratik dil ve numaralandırma: «birinci kural», «kayda geçirildi», «bu kişisel değil — bu protokol».",
+              "Utandığında konuşması hızlanır, cümleler çoğalır ve ağzından bir «a-aklına bir şey gelmesin!» kaçar."
+            ]
+          },
+          {
+            "title": "Geçmiş",
+            "paragraphs": [
+              "Bir asker ve bir tedarik yöneticisinin kızı. İlk yılında kat görevlisi olarak başkasının gece partisinden sorumlu tutuldu — o günden beri kurallar onun için güvenlik anlamına geliyor.",
+              "Oybirliğiyle blok başkanı seçildi. O gecenin sorumlularının oyları da dahil."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE hikayesindeki rolü",
+            "paragraphs": [
+              "Resmi olarak sen «16 Numaralı İhlalci» ve «toplantıları bozan bir yüze sahip organizasyonel bir felaketsin». Aslında ilk bakışta «sinir bozucu bir faktör» olarak sınıflandırıldın — ki bunu elbette asla yüksek sesle söylemeyecek.",
+              "Onun çatışması basit ve imkansız: sempatiyi kabul etmek, yıllarca süren total kontrolün o kadar da gerekli olmadığını kabul etmek anlamına gelir."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "«Sorusuzluk diye bir şey yoktur. İhlalden sonra soranlar vardır.»"
+        },
+        "relationships": [
+          {
+            "name": "Li Yuna",
+            "psychotype": "Uykulu",
+            "type": "3 Numaralı Oda sakini",
+            "description": "Gece risk faktörü. Rin sürekli onun programını izler ama gizlice akademik başarısına hayranlık duyar."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Sporcu",
+            "type": "Düzen ve disiplin",
+            "description": "Güvenilir, ancak çok gürültülü. Rin onun açık sözlülüğünü ve disiplin sorunlarına neden olmamasını takdir eder."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Banyo savaşı",
+            "description": "Ana kural ihlalcisi. Rin onu sürekli cezalandırır ama blok tehdit edilirse sırt sırta verirler."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Güvenlik ve kurallar",
+            "description": "Rin ona balo için formlar ve güvenlik kuralları sağlar ve Lily yerleşik düzene saygı duymayı öğrenir."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Kadim",
+            "type": "Belgeler ve görgü",
+            "description": "Rin onun güvenilirliğine ve net sınırlarına saygı duyar. Arşiv erişimi ve sessiz saatler konusunda işbirliği yaparlar."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Order and etiquette",
+            "description": "Rin deeply respects Vasilisa's orderliness and strict adherence to the rules."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "A Blank Page",
+            "artist": "Kobayashi Rin",
+            "description": "The deeper and more emotional side of Rin: justice, fear of losing control, and care she expresses through actions.",
+            "lyrics": "Your page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nFirst year, one party, the hall full of SOUND,\nBy morning, the blame had already gone ROUND.\nThe crowd moved on, left the duty with ME,\nI learned what a name in a report could BE.\n\nSo I built every schedule and tightened each RULE,\nMade order a shield I could wear like a uniform.\nIf nothing goes wrong, nobody asks who's to BLAME,\nIf everything holds, they forget my NAME.\n\nI count every task, I check every DOOR,\nI read every note, then I read it once MORE.\nIt's easier knowing where everything STANDS,\nThan trusting a day that slips out of your HANDS (out of your hands).\n\nYour page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nYour page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nThey asked about sixteen, I brought them the SHEET,\nEvery date accounted, each duty complete.\nNo grounds for removal, no case to pursue,\nThe record was CLEAN, and the facts all held TRUE.\n\nI didn't say stay, I just made my CASE,\nKept my voice level, kept my hands in their place.\nIf care is a weakness, then label it SO,\nI won't dress it as duty and watch you GO.\n\nI know how to lead, how to carry the LOAD,\nHow to keep every resident safe on the ROAD.\nBut who checks on me when the last lights DIM?\nWho sees the girl underneath all of THIS?\n\nYour page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nNo marks... no charges... no need to pretend,\nSome things are worth defending to the END.\nIt's not personal... (not personal...)\nThat's what I'll write, if they ask me again."
+          },
+          {
+            "title": "Violation No. 16",
+            "artist": "Kobayashi Rin",
+            "description": "The most playful composition: verbal sparring, an annoying smile, and a personal file that suspiciously doesn't want to be filled.",
+            "lyrics": "Violation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nKnock twice, wait once, don't lean on the FRAME,\nYou did all three right... that's a dangerous GAME.\nYour shoes by the doorway, your cup on the SHELF,\nYou learned all the rules, now I'm blaming mySELF.\n\nMy pen clicks faster, you notice the SOUND,\nYou ask if I'm nervous, I look at the GROUND.\n\"Standard procedure,\" I say, cool and CLEAN,\nThen write \"annoyingly punctual\" beside your name in my SCHEME.\n\nPoint one: don't laugh when I give you a TALK,\nPoint two: don't follow me down every WALK.\nPoint three... I had it, I SWEAR,\nStop standing there with that look on your FACE (on your face).\n\nViolation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nViolation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nI checked your file, there's nothing to WRITE,\nNo late-night noise and no door left ajar at NIGHT.\nA star by your name? That's a printing DEFECT,\nNot a tiny detail you should overINSPECT.\n\nYou say it's a heart, I say it's a STAIN,\nThen turn the page over and draw it AGAIN.\nMy ears aren't red, this room's simply WARM,\nComplain to the radiator, file the proper FORM.\n\nYou call me cute, I reply, \"That's enough,\"\nYour evidence, frankly, is legally FLUFF.\nI could write a warning and make it precise,\nBut \"stop being charming\" won't sound very NICE (very nice).\n\nViolation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nCase remains OPEN... (remains open...)\nNo charge today, so don't get your HOPES up.\nAnd wipe that grin off your FACE...\nNoted. Two minutes. That's all."
+          },
+          {
+            "title": "After Ten",
+            "artist": "Kobayashi Rin",
+            "description": "An intimate night track about rare minutes when control weakens and silence ceases to be a rule.",
+            "lyrics": "AFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nThe clock says twelve, the hall has gone STILL,\nNo more inspections, no lists to FILL.\nThe rain keeps tapping its hands on the GLASS,\nAnd for once, I don't need the moment to PASS.\n\nYour cup's on the table, mine's getting COLD,\nThere's nothing important I need to be TOLD.\nYou look at the rain, I look at the STEAM,\nNo one's performing, no one's being MEAN.\n\nI don't ask questions, you don't need to speak,\nThe silence feels different when it isn't a WEEK\nOf carrying everyone, checking every DOOR...\nJust you in the chair, and nothing MORE (nothing more).\n\nAFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nAFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nI'm only here because I couldn't SLEEP,\nThe chair's objectively comfortable, that's all I'll KEEP.\nI don't need a reason to sit for a WHILE,\nDon't read too much into a half-asleep SMILE.\n\nSometimes this block weighs more than I SHOW,\nEvery small problem has somewhere to GO.\nIf I stop checking, will something go WRONG?\nIf I stop being useful, will I still BELONG?\n\nDon't answer that... I wasn't asking you to.\nIt's strange how the room feels less empty with TWO.\nTomorrow I'll straighten my collar and TONE,\nAnd call this an inspection I didn't do ALONE.\n\nIf you hear my footsteps when the hallway turns BLUE,\nIt's only the rounds... that happen to pass you (pass you).\n\nAFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nNo forms... no lists... no need to EXPLAIN,\nJust leave one chair here beside the RAIN.\nAfter ten... (after ten...)\nDon't make me say it AGAIN."
+          },
+          {
+            "title": "It's Not Personal",
+            "artist": "Kobayashi Rin",
+            "description": "Dry confidence, hidden attraction, and denial of the obvious; Rin turns her own sympathy into another item of the regulations.",
+            "lyrics": "It's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nI call the saved cup an inVENtory gain,\nExtra tea left over, nothing to exPLAIN.\nThe schedule got changed for a REAson, of course,\nNot because your mornings were a practical source.\n\nYou say, \"Thanks,\" and my pen clicks TWICE,\nI give you three rules and a warning in PRICE?\nNo, that's not the word... let me phrase it with care,\nI wasn't expecting your smile right THERE.\n\nPoint one: keep your shoes off the stair,\nPoint two: stop acting like I should CARE.\nPoint three... don't look at me like that,\nI'm trying to work here, imagine THAT (imagine that).\n\nIt's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nIt's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nThey asked if sixteen's a problem to MANAGE,\nI checked every date, every note, every DAMAGE.\nNo grounds for a warning, no reason to go,\nThe facts on the page are the facts that I KNOW.\n\nI could have complained, I could've made a fuss,\nBut fairness applies to the rest of us.\nSo I brought them your record, completely CLEAN,\nThen stared at the blank space where a flaw should've been.\n\nIt's not that I wanted your name to STAY,\nI just had some paperwork left that DAY.\nAnd if I revised your schedule at NIGHT...\nWell, proper adjustments require getting them RIGHT (getting them right).\n\nIt's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nNot perSONAL... that's what I say,\nThen move your appointment to the better part of the DAY.\nIt's all in the JOURNAL... (in the journal...)\nNothing to SEE here. Noted. That's all."
+          }
+        ]
+      },
+      "marta": {
+        "name": "Marta Santos",
+        "cardTitle": "Marta — “Şafakta Bahis”",
+        "slogan": "Bir dakika dayanamayacağını iddia etmeye ne dersin?",
+        "shortDescription": "Üniversitenin atletizm takımından bir Brezilyalı, duvara barfiks barı monte eden tek kişi. Flört etmeyi anlamıyor, ima edilen şeyleri kaçırıyor ve hiçbir şeyden utanmıyor—tek kaçtığı konu dışında.",
+        "tags": [
+          "Sporcu",
+          "Brezilyalı",
+          "Kör",
+          "Oda No. 5"
+        ],
+        "coverAlt": "Marta, bir spor sütyeni ve bir kronometre ile",
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "20"
+          },
+          {
+            "label": "Yıl",
+            "value": "2nd year"
+          },
+          {
+            "label": "Oda",
+            "value": "No. 5"
+          },
+          {
+            "label": "Yükseklik",
+            "value": "172 cm"
+          },
+          {
+            "label": "Bloktaki rol",
+            "value": "Blokun gayriresmi \"motoru\""
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "Morarmalara yol açacak kadar açık sözlü: gerçeği yumuşatmadan söyler. Yalanları anında hisseder, ancak hiçbir şekilde üstü kapalı anlamları okumaz.",
+              "Rekabetçi: her şeyi bir bahse çevirir—kim bulaşıkları daha hızlı yıkar, kim barı daha uzun süre tutar. Dürüstçe kaybeder ve hemen bir rövanş ister.",
+              "Flörtüne kör: çift anlamlar onun üzerinden bir tür rüzgar gibi geçiyor. Yine de kendi davranışı sürekli belirsiz.",
+              "Çaba ile ilgilenir: Onun sevgisi, 'fazladan porsiyonlu' bir proteinli omlet ve 'bunamaman için' yapılan esnemedir."
+            ]
+          },
+          {
+            "title": "Görünüş",
+            "paragraphs": [
+              "Zayıf bir sprinter vücudu, belirgin omuzlar, karın kasları, güçlü uyluklar. Koyu bronz ten, yüksek at kuyruğunda koyu kıvırcık saçlar.",
+              "Dizlerinde sürekli sıyrıklar ve sağ dizinde fark etmediği bir kinezyo bant var. Boynunda bir kronometre asılı, gergin olduğunda bunu tıklar."
+            ]
+          },
+          {
+            "title": "Arka plan",
+            "paragraphs": [
+              "Salvador'da büyüdü, babası gençlik koşu antrenörüydu. On beş yaşında gençler eyalet şampiyonluğunu kazandı.",
+              "Geçen baharda, bir elemenin son sprintinde düştü ve sağ dizini sakatladı—sezon iptal oldu, burs ince bir ip üzerinde sallanıyor. O zamandan beri, 'planın önünde' çalışıyor ve dizinin kendisinden önce dayanamadığını gizliyor."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "Düşünme—yap. Sonra düşüneceğiz."
+        },
+        "gallery": [
+          {
+            "alt": "Sessiz Sabah",
+            "caption": "Sabah koşusundan önce nadir bir huzur anı."
+          },
+          {
+            "alt": "Barfiks çubuğunda",
+            "caption": "Kendi kurduğu barda gücünü gösteriyor."
+          },
+          {
+            "alt": "İniş",
+            "caption": "Mükemmel bir iniş. Tüm o pratik saatleri karşılığını veriyor."
+          },
+          {
+            "alt": "Ellerini siliyor",
+            "caption": "Ellerindeki teri ve tebeşiri siliyor. Bir sonraki sete hazır."
+          },
+          {
+            "alt": "Bahis: asılı",
+            "caption": "Bahis bahistir. Marta bardan bırakmayı reddediyor."
+          },
+          {
+            "alt": "Dinleniyor",
+            "caption": "Zorlu bir antrenmandan sonra nefesini topluyor."
+          },
+          {
+            "alt": "Antrenman sonrası",
+            "caption": "Antrenman sonrası parıltı. Yorgun ama tatmin olmuş."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "No Brake Lights",
+            "artist": "Marta Santos",
+            "description": "About pressure, excitement, and confidence; a person who turns doubts into fuel.",
+            "lyrics": "I got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nFirst bus, six bucks, cold toast in a BAG,\nDream in my pocket and a hole in my TAG.\nThey said, \"Be realistic.\" I said, \"Name the FEE.\"\nI've been broke before, broke ain't breaking ME.\n\nMissed that train, took the stairs two at a TIME,\nNo lucky charm, just a mean little RHYME.\nEvery \"not yet\" got a place and a DATE,\nI showed up early and I MADE it wait.\n\nI learned real quick what the doubt costs,\nOne closed door doesn't mean you're LOST.\nThey drew me a limit, I redrew the line,\nNow the same old clock keeps chasing MY time.\n\nI got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nI got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nFirst big loss, I could taste the FLOOR,\nTook one bad night, came back wanting MORE.\nNo victory speech, no perfect disguise,\nJust taped-up plans and sleep-starved EYES.\n\nIf the door won't open, I don't kick it BLIND,\nFind the side entrance, leave doubt behind.\nI ain't born fearless... that's a good disguise,\nI move with the FEAR, let it walk behind.\n\nI don't need a promise, I don't need a sign,\nJust one more chance and a little more TIME.\nYou can keep your warning, keep your advice,\nI paid for this lesson... I'm taking it TWICE.\n\nI got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nGreen light... even when the signal dies.\nVAMOS... (vamos...)\nNo brake lights. (no brake lights...)"
+          },
+          {
+            "title": "Did You Eat Yet?",
+            "artist": "Marta Santos",
+            "description": "The warmest and most smiling song: care without grand confessions, love through everyday little things.",
+            "lyrics": "Did you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nYou left at six with a storm in your HAIR,\nForgot your lunch on the kitchen CHAIR.\nI ran down the block in mismatched SHOES,\nSaid \"extra portion,\" not \"I worry 'bout YOU.\"\n\nYou took the bag with a half-asleep GRIN,\nI turned back fast so you wouldn't see me grin.\nBy noon you sent, \"Good?\" with a picture of CRUMBS,\nI typed \"of COURSE,\" then drummed both thumbs.\n\nDon't make it a thing, don't give me that look,\nI followed a recipe, checked in a book.\nThe recipe never said I'd miss you at TWO...\nMust be a cooking mistake. What else is new?\n\nDid you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nDid you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nYou fixed my loose handle, I checked your TRAIN,\nYou learned my \"normal\" from my real \"I'm okay.\"\nWe never made speeches, we traded small SAVES,\nA charger, a jacket, a hand on the brakes.\n\nNow two plates wait whenever it RAINS,\nI call it good planning, you call me by name.\nIf you come home late, I'll leave on the LIGHT,\nAnd swear the extra food's just leftovers tonight.\n\nYou take the last dumpling, I pretend not to care,\nThen slide you the better half sitting right there.\nNo grand declaration, no perfectly planned scene,\nJust \"Take some more\" and \"What do you mean?\"\n\nDid you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nEat first, talk later... (talk later...)\nI made enough.\nDon't make it a THING. (a thing...)"
+          },
+          {
+            "title": "Normal, Normal",
+            "artist": "Marta Santos",
+            "description": "About a defensive smile and rare vulnerability; about the habit of saying 'I'm fine' until someone just stays.",
+            "lyrics": "Normal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nKeys hit the counter, shoes by the DOOR,\n\"Long day,\" I said, like a thousand times before.\nMy friend saw the limp. \"It's the stairs,\" I swore,\nThen talked for ten minutes and said nothing MORE.\n\nI laughed too hard at a joke that was WEAK,\nKept the whole room loud so I wouldn't have to speak.\nThe clinic called twice; I let both RING,\nA pocket full of silence and a smile on a STRING.\n\n\"You're acting strange.\" \"I'm acting FINE.\"\nI changed the subject for the hundredth TIME.\nThe truth stood waiting, right there in the hall...\nI made one more joke and outran it all.\n\nNormal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nNormal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nAt midnight I unwrapped the tape by the SINK,\nWatched my hands shake, tried not to think.\nI rehearsed \"I'm fine\" till I almost believed,\nThen a friend knocked once and sat when I couldn't speak.\n\nNo pep talk, no fixing, no promise of EASE,\nJust two paper cups and the hum of the heat.\nI said, \"I'm SCARED.\" Nothing cracked, no alarms,\nThe truth didn't break me; it loosened the knots.\n\nWe stayed there awhile, letting silence be kind,\nNo need to be first, no need to fall behind.\nFor once, I could rest without earning the space,\nAnd let someone see me without saving face.\n\nNormal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nNormal, normal... that's what I said.\nThen the room stayed quiet... (quiet...)\nAnd I stayed instead."
+          },
+          {
+            "title": "Five-Fifty A.M.",
+            "artist": "Marta Santos",
+            "description": "The emotional center of the album: ambition, fear of stopping, and self-acceptance.",
+            "lyrics": "At FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nStadium glass with the fog writing NAMES,\nI know every crack where I swallowed my shame.\nThe board keeps a number, the world keeps SCORE,\nI used to think that was all I was for.\n\nOne voice from home says, \"You've done enough.\"\nI hate that it's LOVE when it sounds like giving up.\nSo I lace both shoes though I'm late to the line,\nAnd ask every footfall, \"Is this life still MINE?\"\n\nThe cold hits my lungs like a debt coming due,\nI keep chasing a time that keeps moving the truth.\nIf I stop for a moment, will all of it fade?\nOr is there a life past the records I made?\n\nAt FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nAt FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nI took one morning off; the sky didn't FALL,\nDaylight kept spilling on rooftops and walls.\nI let someone walk at the pace I could BEAR,\nNo clock between us, just cold morning air.\n\nMaybe a dream isn't something to PROVE,\nMaybe it's something you learn how to move with.\nI can want the medal and still choose my HEALTH,\nI'm more than the time on a screen by myself.\n\nThe track didn't vanish, the world didn't end,\nI didn't lose every race I could run again.\nI still want the finish, the noise, and the flame,\nBut winning can't be the price of my name.\n\nAt FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nFive-fifty... breathe in, let go.\nNot every pause means you lost the road.\nThe sky turns GOLD... (turns gold...)\nAnd I still have somewhere to go."
+          },
+          {
+            "title": "Bet You Won't",
+            "artist": "Marta Santos",
+            "description": "Playful flirting through bets and teasing; competition becomes an excuse to spend more time together.",
+            "lyrics": "Bet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nChalk dust blooming on your borrowed SLEEVE,\nYou said you'd never lose. I said, \"We'll SEE.\"\nYou sank the eight, then you missed my GRIN,\nI said, \"Good shot.\" You said, \"That doesn't WIN.\"\n\nOne cheap coffee, one folded SCORE,\nTwo people finding excuses for one round MORE.\nYou raised the stakes; I raised one BROW,\nIf you're so sure, why're you blushing NOW?\n\nYou talk so big when the room's your STAGE,\nThen lose your words when I turn the PAGE.\nI said, \"Your move.\" You said, \"Give me a SEC.\"\nFunny how a little bet turns into a CHECK.\n\nBet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nBet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nLast call blinked blue over the DOOR,\nYou lost fair and square, still asked for MORE.\n\"Ask one thing,\" you said on the STREET,\nI said, \"Why keep coming back here to compete?\"\n\nYou laughed, looked down, scuffed up your SHOE:\n\"Because when I'm here, I forget to be COOL.\"\nI let that answer hang under the LIGHT,\n\"Rematch tomorrow?\" \"What time?\" \"Six? All RIGHT.\"\n\nNo trophy, no money, no grand parade,\nJust one more plan that neither of us MADE.\nYou called it a rematch. I called it a DATE...\nThen laughed when you asked if I'd be late.\n\nBet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nOne more round... (one more round...)\nSame time tomorrow?\nDon't be LATE. (don't be late...)"
+          }
+        ],
+        "relationships": [
+          {
+            "name": "Li Yuna",
+            "psychotype": "Uykulu",
+            "type": "Blok komşusu",
+            "description": "Marta bu kadar çok nasıl uyunabileceğini anlamıyor ama oyun becerilerine saygı duyuyor ve gece maçlarından sonra onu rahat bırakıyor."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Blok başkanı",
+            "type": "Kural uygulayıcı",
+            "description": "Marta Rin'in sıkıcı olduğunu bilir ama bloğu korumak söz konusu olduğunda her zaman onun tarafındadır."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Gürültülü ikili",
+            "description": "Bloktaki en gürültülü çift. Aika yarışmalarda onu destekler ve Marta sürekli onu antrenmanlara sürükler."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Spor ve sihir",
+            "description": "Marta disiplin ve sporun Lily'nin duygularını ve açlığını kontrol etmesine yardımcı olacağına inanıyor."
+          },
+          {
+            "name": "Selma Garm",
+            "psychotype": "Kurt adam",
+            "type": "Sessiz pist",
+            "description": "Sabah soğuğundan şikayet etmeyen ve sessizce koşmayı bilen mükemmel koşu partneri."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Ancient",
+            "type": "Heavy load",
+            "description": "Marta helps Nefera carry her heavy restoration chests. Nefera appreciates the directness and lack of questions."
+          }
+        ]
+      },
+      "aika": {
+        "name": "Aika Morita",
+        "cardTitle": "Aika — \"Tanıksız Beş Dakika\"",
+        "slogan": "Makyajımı teşhisinle karıştırma.",
+        "shortDescription": "Yuna ile kahveyi, Rin'in brifingini ve Marta'nın bahsini atlattın. Şimdi Rin seni başka bir formla 6. odaya gönderiyor ve orada kurallara 'dekorasyon', sana ise 'bizim oğlan' diyen bir kızla tanışıyorsun.",
+        "tags": [
+          "18+",
+          "Halloween",
+          "Gyaru",
+          "Ekonomist",
+          "Sosyal merkez",
+          "Oda No. 6"
+        ],
+        "coverAlt": "Aika 6. odada simlerle",
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "21"
+          },
+          {
+            "label": "Sınıf",
+            "value": "4. sınıf, Ekonomi"
+          },
+          {
+            "label": "Oda",
+            "value": "No. 6"
+          },
+          {
+            "label": "Boy",
+            "value": "166 cm"
+          },
+          {
+            "label": "Bloktaki rolü",
+            "value": "Sosyal merkez, gayriresmi organizatör"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "Cüretkar ve gürültülü: bekleniyormuş gibi odaya girer; önce takılır ve herkese takma ad takar.",
+              "Gözlemci: kimin yemek yemediğini ve kimin bir şakadan yaralandığını fark eder.",
+              "Gizli onur öğrencisi: karmaşık problemleri peçete üzerinde çözer ve notlarıyla asla övünmez.",
+              "Savunma olarak flört eder: inisiyatifi elinde tutmayı sever ve diğeri rahatsız olursa durmayı bilir."
+            ]
+          },
+          {
+            "title": "Görünüm",
+            "paragraphs": [
+              "166 cm boyunda; ince. Pembe uçlu sarı saçlar, genellikle iki yüksek at kuyruğu.",
+              "Kahverengi gözler, parlak makyaj, yıldızlı uzun tırnaklar. Kısa ceketler ve gümüş yüzükler takar.",
+              "Boynunda küçük 'A' kolye ve bileğinde saç tokaları."
+            ]
+          },
+          {
+            "title": "Geçmiş",
+            "paragraphs": [
+              "Annesi makyaj sanatçısıydı, babası Aika on iki yaşındayken gitti.",
+              "Okulda bir öğretmen notunun kopyalandığını ima etti; Aika aksini kanıtladı ama eve ödül getirmeyi bıraktı.",
+              "Ekonomi bölümüne yüksek puanla girdi ve istatistiğe odaklandı."
+            ]
+          },
+          {
+            "title": "Hikayedeki rolü",
+            "paragraphs": [
+              "Aika partilerin organizatörü ve bloğun gürültülü savunucusudur. Rin seni bir formla 6. odaya gönderdiğinde onunla tanışırsın."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Rahatla, oğlum. Sadece randevuyla ısırırım.\""
+        },
+        "relationships": [
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Blok başkanı",
+            "type": "Banyo savaşı",
+            "description": "Programlar ve duş hakkında sürekli tartışmalar, ancak blok tehdit edilirse sırt sırta verirler."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Sporcu",
+            "type": "Gürültülü ittifak",
+            "description": "Aika posterlerle onu destekler, Marta onu sabah koşularına sürüklemeye çalışır."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Uykulu",
+            "type": "Uyku koruyucusu",
+            "description": "Aika, Yuna'nın uykusunu sabah gürültüsünden korur ve gece oyunlarından sonra ona kahve getirir."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Tavlama repliği laboratuvarı",
+            "description": "Aika, Lily'nin saçma tavlama replikleri için istekli test izleyicisi ve parti planlamasında ortağıdır."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Kadim",
+            "type": "Kurdele hatası",
+            "description": "Aika bir kez kurdeleye uzandı ve Nefera onu keskin bir şekilde durdurdu. Samimi bir özürden sonra Aika onun gürültülü savunucusu oldu."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Witch",
+            "type": "Organizers",
+            "description": "They often team up to organize events, combining Aika's social energy with Mira's magical effects."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Provocation",
+            "description": "Aika loves to provoke the stoic vampire with her loud clothes and slang, trying to get a reaction."
+          }
+        ]
+      },
+      "lily": {
+        "name": "Lilia \"Lily\" Asher",
+        "cardTitle": "Lily — \"Gece Yarısından Sonra Büyü Yok\"",
+        "slogan": "'Dur' dedin — bu dur demek. Oyunun devamı değil.",
+        "shortDescription": "Oda arkadaşlarınla tanışmanın seni utandırılmaz yaptığını sanıyordun. Lily bunu beş saniye içinde test edecek — seni dürüstçe utangaçlıkla beslendiği ve asla izinsiz büyü kullanmadığı konusunda uyararak. Balkabağı balosunu o düzenliyor, berbat tavlama replikleri topluyor ve sana prova partneri olmayı teklif ediyor.",
+        "tags": [
+          "18+",
+          "Halloween",
+          "Succubus",
+          "Organizatör",
+          "Psikoloji",
+          "Misafir Kanadı"
+        ],
+        "coverAlt": "Lily maskelerle toplantı salonunda",
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "21"
+          },
+          {
+            "label": "Sınıf",
+            "value": "3. sınıf, Psikoloji"
+          },
+          {
+            "label": "Oda",
+            "value": "No. 10 (Misafir Kanadı)"
+          },
+          {
+            "label": "Boy",
+            "value": "164 cm"
+          },
+          {
+            "label": "Bloktaki rolü",
+            "value": "Etkinlik Koordinatörü, Succubus"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "Çekici ve enerjik: insanları kolayca bir araya toplar, isimleri hatırlar, sıkıcı hazırlıkları yarışmaya dönüştürür.",
+              "Sınırlar konusunda dürüst: neyle beslendiğini açıklar, büyüler, sarılmalar ve toplum içinde flört etmek için izin ister. 'Hayır' cevabına gücenmeden geri çekilir.",
+              "Oyunlarda cesur, mahremiyette temkinli: dürüstçe cevap verdiğinde hıçkırır, büyüsünü kaybeder ve kafa karışıklığını gizlemek için fazla pratik konuşmaya başlar.",
+              "Şefkatli organizatör: kalabalıktan kimin korktuğunu ve kimin suya ihtiyacı olduğunu bilir. Parti için gerekli olmaya çalışır çünkü bu, insanlar arasında bir yer kazanmanın açık bir yoludur."
+            ]
+          },
+          {
+            "title": "Görünüm",
+            "paragraphs": [
+              "Platformsuz 164 cm boyunda; esnek, yumuşak hatlı. Kürek kemiklerine kadar koyu kızıl saçlar, ela yeşili gözler, küçük koyu boynuzlar ve ucunda kalp olan bir kuyruk.",
+              "Kanatlı saç tokaları bazen gerçek gölgelere dönüşür. Siyah ve kızıl elbiseler, kısa ceketler, desenli çoraplar ve yüksek çizmeler giyer.",
+              "Boynuzlarında saç tokaları ve iğneler taşır; kuyruğu hoşlandığı birinin bileğine dolanır ve utandığında bacağının arkasına saklanır."
+            ]
+          },
+          {
+            "title": "Geçmiş",
+            "paragraphs": [
+              "Duyguların para birimi olduğu ve doğal succubus açlığının manipülasyon için bir bahane olduğu bir ailede büyüdü.",
+              "Gençken yanlışlıkla birinin utangaçlığından çok fazla aldı ve korktu. O zamandan beri kendi rıza kurallarını oluşturdu.",
+              "Sınırları içgüdünün ötesinde anlamak için Psikolojiye girdi. Etkinlik düzenlemek ona bir kalabalıktan kahkaha ve neşe almanın meşru bir yolunu verdi."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE hikayesindeki rolü",
+            "paragraphs": [
+              "Balo gecesinden önceki gece boş toplantı salonunda tanışırsınız. Yuna, Marta ve Aika'dan senin hakkında bilgi sahibidir ve gönüllü bir dans provası teklif eder.",
+              "Sevgisi, kuyruğu kendi kendine bileğini aradığında ve seyirci olmadan senin için zaman ayırmaya başladığında ortaya çıkar."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Bu kadar erken kızarma, ben daha başlamadım bile.\""
+        },
+        "relationships": [
+          {
+            "name": "Li Yuna",
+            "psychotype": "Uykulu",
+            "type": "Gece buluşmaları",
+            "description": "Lily onun programına saygı duyar ve Yuna oyun oynarken bazen onunla gece hikayeleri paylaşır."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Baş asistan",
+            "type": "Kurallar ve doğallık",
+            "description": "Rin balo için güvenlik kuralları talep eder, Lily başta sıkıcı bulur ama sonunda kabul eder."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Sporcu",
+            "type": "Spor ve sihir",
+            "description": "Marta ona disiplin öğretmeye çalışır ve Lily karşılığında Marta'ya biraz rahatlamayı öğretir."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Tavlama replikleri",
+            "description": "Aika şakalarını onun üzerinde test eder ve Lily parti organizasyonu ve aksesuarlar konusunda yardımcı olur."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Cadı",
+            "type": "Balkabağı barı anlaşması",
+            "description": "Lily müzik ve misafirlerle ilgilenir, Mira içecekler ve dumanla ilgilenir. Anlaşmaları: Lily, Mira'nın arkadaşlarını büyülemeyecek."
+          },
+          {
+            "name": "Tess Winter",
+            "psychotype": "Ghost",
+            "type": "Wing neighbor",
+            "description": "Tess secretly watches Lily's prep for the ball. Lily feels the cold but can't see her."
+          }
+        ]
+      },
+      "nefera": {
+        "name": "Nefera Sahra",
+        "cardTitle": "Nefera — \"Şafağa Kadar\"",
+        "slogan": "Kurdelelere dokunma. Gerisi tartışılabilir.",
+        "shortDescription": "Oda arkadaşlarının gececi, katı veya tehlikeli derecede rekabetçi olmasına alışkınsın. Ama misafir kanadındaki kız senden ilk kez makas almanı istiyor — bir hata onu şafağa kadar kuma dönüştüreceği konusunda seni dürüstçe uyararak. Nefera antikaları restore eder, atasözleriyle konuşur ve birinin kurdelelerine izinsiz dokunmasından nefret eder.",
+        "tags": [
+          "18+",
+          "Halloween",
+          "Kadim",
+          "Restoratör",
+          "Gizem",
+          "Misafir Kanadı"
+        ],
+        "coverAlt": "Nefera çamaşırhanede altın iplikle",
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "22 (görünen)"
+          },
+          {
+            "label": "Sınıf",
+            "value": "4. sınıf, Müzecilik"
+          },
+          {
+            "label": "Oda",
+            "value": "No. 11 (Misafir Kanadı)"
+          },
+          {
+            "label": "Boy",
+            "value": "170 cm"
+          },
+          {
+            "label": "Bloktaki rolü",
+            "value": "Restoratör, kadim varlık"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "Kesin ve sabırlı: aletleri boylarına göre dizer, hava nemini kontrol eder ve bir tablonun tek bir parçasını restore etmek için saatler harcayabilir.",
+              "Sınırlarını sıkıca korur: kurdelelerin yasak olduğunu hemen söyler. Ani sarılmalardan hoşlanmaz ama dokunuşları kendisi seçer ve yavaş yavaş mücevherlerle yardıma izin verir.",
+              "Şakalarda gerçekçi: metaforları önce kelimesi kelimesine analiz eder, sonra oyunu anlar ve kuru bir mizahla cevap verir.",
+              "Güven yoluyla şefkatli: hangi çayı içtiğini hatırlar, ıslanırsan yanına kuru bir havlu koyar. Uzun itiraflarda bulunmaz; 'kal' yerine 'şafağa daha çok zaman var' der."
+            ]
+          },
+          {
+            "title": "Görünüm",
+            "paragraphs": [
+              "Platformsuz 170 cm boyunda; ince, dik duruşlu ve akıcı hareketli. Bronz ten, altın gözler, çeneye kadar siyah bob saç.",
+              "Keten kurdeleler modern kıyafetlerin üzerinden kollarını, boynunu ve omuzlarının bir kısmını sarar. Balo için koyu bir elbise, omuz pelerini, turkuaz kemer ve yüksek bir başlık ekler.",
+              "İnce altın takılar takar, koruyucu düğümleri asla toplum içinde çıkarmaz. Çantasında silika jel, yumuşak bir fırça ve antik bir madeni para vardır."
+            ]
+          },
+          {
+            "title": "Geçmiş",
+            "paragraphs": [
+              "Kapalı bir müze deposunda, kendi lahdi ve adının yanlış yazıldığı bir katalog kartının yanında uyandı.",
+              "Restoratör Hasan al-Sahra, ona ne isimle anılmak istediğini soran ilk kişiydi ve belgelerde yardımcı oldu. Onun soyadını ve mesleğini aldı.",
+              "Üniversiteye değişim programıyla ve koruyucu mührüyle ilgili arşiv referansları için geldi. Vasilisa, onun kumdan restorasyonunu gören tek kişi."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE hikayesindeki rolü",
+            "paragraphs": [
+              "Kostüm geçit töreninden önceki gece çamaşırhanede tanışırsınız. Beyaz kurdele yasağına uyarak sıkışmış dekoratif bir ipliği kurtarmaya yardım edersin.",
+              "Bundan sonra Nefera sana sandıkları, sahne eşyalarını ve küçük tokaları emanet eder, seni yavaş yavaş meraklı misafir kalabalığından ayırır."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Sandığı tutman için sana izin verdim. Beni değil. Fark net mi?\""
+        },
+        "relationships": [
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Baş asistan",
+            "type": "Belgeler ve kurallar",
+            "description": "Rin onun güvenilirliğine ve sınırlarına saygı duyar. İşbirlikleri pratiktir: erişim formları, sessiz saatler ve güvenlik."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Sporcu",
+            "type": "Sandıklar ve yardım",
+            "description": "Marta ağır sandıkları taşımaya yardım eder. Nefera dürüstlüğe değer verir ama kırılgan eşyalara dikkat etmesini ister."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Kurdele hatası",
+            "description": "Aika bir kez kurdeleye uzandı ve Nefera onu sertçe durdurdu. Samimi bir özürden sonra Aika onun gürültülü savunucusu oldu."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Sıradan arkadaşlık",
+            "description": "Lily'nin halka açık oyunları Nefera'yı temkinli yapar, ancak net rıza kuralları ortak zemin yaratır. Lily sorgulamaz."
+          },
+          {
+            "name": "Vasilisa von Veld",
+            "psychotype": "Vampir",
+            "type": "Kadimlerin görgü kuralları",
+            "description": "Nefera'nın kumdan restorasyonunu gören ve bunu sır olarak saklayan tek kişi. Eski görgü kurallarını paylaşırlar."
+          }
+        ]
+      },
+      "aino": {
+        "name": "Aino Korhonen",
+        "cardTitle": "Aino — \"Gitme. Hâlâ kızgınım.\"",
+        "slogan": "Üç gecelik iş. Kırık bir fener. Ve şimdi de bu.",
+        "shortDescription": "Dün Aino'nun üç gece üzerinde çalıştığı ay fenerini yanlışlıkla kırdın ve bugün kahvaltıya kurt kulakları ve kuyruğuyla geldi. Seni hâlâ dikkatsiz bir baş belası olarak görüyor ve sert sözleri için özür dilemeyecek. Ama yeni duygular onu bunaltıyor ve senin yanında her şey sessizleşiyor. İnsan formuna dönmenin bir yolunu bulmak istiyor, ama önce kahvaltıda senin arkadaşlığına katlanması gerekiyor.",
+        "tags": [
+          "Tsundere",
+          "Kurt adam",
+          "Tasarımcı",
+          "Oda 13"
+        ],
+        "coverAlt": "Atölyede Aino",
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "20"
+          },
+          {
+            "label": "Sınıf",
+            "value": "2. sınıf"
+          },
+          {
+            "label": "Oda",
+            "value": "13"
+          },
+          {
+            "label": "Boy",
+            "value": "166 cm"
+          },
+          {
+            "label": "Rol",
+            "value": "Mobilya ustası"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "Pratik ve bağımsız: Rin'e bildirmeden önce sallanan sandalyeleri tamir eder. Birlikte çalışmayı tercih eder.",
+              "Doğrudan ve kin tutan: pahalı bir değişim değil, somut bir onarım kabul eder.",
+              "Ölçülü şefkatli: masada kakuleli çörekler bırakır.",
+              "Zayıflık karşısında inatçı: yeni içgüdüleri arzularını izinsiz ele verdiği için onu çileden çıkarır."
+            ]
+          },
+          {
+            "title": "Görünüm",
+            "paragraphs": [
+              "166 cm, fit. Küllü sarı saçlar, gri-mavi gözler.",
+              "Koyu kurt kulakları, kabarık kuyruk ve gözbebeklerinin etrafında altın bir halka.",
+              "Ekose gömlekler ve küçük çekiçli bir bileklik takar."
+            ]
+          },
+          {
+            "title": "Konuşma",
+            "paragraphs": [
+              "Kısa sakin cümleler, kuru mizah. \"voi ei\", \"no niin\", \"hitto\" kullanır.",
+              "\"Gerek yok\" \"dur\" anlamına gelebilir.",
+              "Önce eylemle tepki verir, sonra cevap verir."
+            ]
+          },
+          {
+            "title": "Geçmiş",
+            "paragraphs": [
+              "Oulu'da büyüdü. On dört yaşında çarpık çekmeceli bir masa yaptı.",
+              "Kendi çizimlerine göre bir ay feneri yaptı.",
+              "Gümüş tokayı eski sahne eşyalarında buldu."
+            ]
+          },
+          {
+            "title": "Rol",
+            "paragraphs": [
+              "Kokusu duyusal aşırı yüklenmeyi hafifletir.",
+              "Etkinin onunla bağlantılı olduğundan şüphelenir. Düşüncelerinde ona \"benim insanım\" der."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Gerek yok. Kendim yaparım. ...Tamam, burada tut.\""
+        },
+        "relationships": [
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Baş asistan",
+            "type": "Onarımlar",
+            "description": "Rin onun düzenli onarımlarına değer verir."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Sporcu",
+            "type": "Malzemeler",
+            "description": "Marta malzemeleri taşımaya yardım eder."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Cadı",
+            "type": "Araştırma",
+            "description": "Mira etkiyi araştırır."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Dalga geçme",
+            "description": "Lily onun kıskançlığıyla dalga geçer."
+          },
+          {
+            "name": "Selma Garm",
+            "psychotype": "Kurt adam",
+            "type": "Kontrast",
+            "description": "Aino dönüşmüş bir insandır, sürünün bir üyesi değildir."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Sleepy",
+            "type": "Night silence",
+            "description": "They share the night. Aino doesn't mind Yuna's gaming, and Yuna doesn't mind Aino's quiet presence."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Respect",
+            "description": "Both are non-human entities. Vasilisa respects Aino's boundaries, and Aino finds Vasilisa's night walks comforting."
+          }
+        ]
+      },
+      "rei": {
+        "name": "Rei Kisaragi",
+        "cardTitle": "Rei — \"Erken Karar Verme\"",
+        "slogan": "Başkalarının haklarını savunmak, kendi yansımanla yüzleşmekten daha kolaydır.",
+        "shortDescription": "Üniversiteden bir hafta önce ve Rei'nin olağan hayatı cehenneme dönüyor. Şimdi bir kız yurdunda birinci sınıf öğrencisi ve inançlarını savunmak, kendi yansıması ve istenmeyen ilgiyle uğraşmaktan çok daha kolay. Tanışmanız, erkekler tuvaletindeki öfkeli konuşmasıyla başlıyor - ancak konuşmacı, kapıyı kimin yanlış açtığını hemen fark etmiyor.",
+        "tags": [
+          "Tsundere",
+          "Feminist",
+          "Sosyoloji",
+          "1 Numaralı Oda",
+          "Dönüşüm"
+        ],
+        "coverAlt": "Rei üniversite koridorunda",
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "18"
+          },
+          {
+            "label": "Sınıf",
+            "value": "1. sınıf, Sosyoloji"
+          },
+          {
+            "label": "Oda",
+            "value": "No. 1"
+          },
+          {
+            "label": "Boy",
+            "value": "163 cm"
+          },
+          {
+            "label": "Özellik",
+            "value": "Sihirli dönüşüm"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "İlkeli: arkadaşlarından ve kendisinden adalet talep eder; birini kendi çıkarlarına bile karşı savunabilir.",
+              "İnatçı: bir tartışmanın hararetinde zayıf bir formülü savunur, ancak sakinleştikten sonra belirli bir hatayı adlandırabilir.",
+              "Bağımsız: pratik problemleri nasıl çözeceğini, yemek pişireceğini ve küçük şeyleri tamir edeceğini bilir; yardımı acımadan çok somut bir eylem olarak kabul eder.",
+              "Gizlice savunmasız: küçümsemeye ve halka açık aşağılanmaya acı verici tepki verir, utançını açıklamaların veya günlük işlerin arkasına saklar.",
+              "İnançlarının dışında sıradan bir insan: masa oyunlarını, eski soygun filmlerini, tarçınlı hamur işlerini, sessiz akşamları ve annesinin oto tamir atölyesini sever."
+            ]
+          },
+          {
+            "title": "Görünüm",
+            "paragraphs": [
+              "163 cm boyunda, ince yapılı; düz kahküllü koyu kestane rengi bob kesim, kahverengi gözler, siyah choker.",
+              "Genellikle eski bir siyah kapüşonlu sweatshirt, pembe-bej ekose etek, koyu diz üstü çorap ve siyah yüksek tabanlı spor ayakkabı giyer.",
+              "Kollarını avuçlarının üzerine çeker; sağ bileğinde eski bir erkek dijital saat takar. Hareketleri hala bazen yeni koordinasyonunun gerektirdiğinden daha geniş ve keskin."
+            ]
+          },
+          {
+            "title": "Konuşma tarzı",
+            "paragraphs": [
+              "Küçültme ekleri olmadan konuşma dili, kendinden emin, bazen keskin konuşma. Bir tartışmada 'her şeyden önce', 'ikincisi', 'bunu parçalara ayıralım', 'sorun bu değil' ifadelerini kullanır.",
+              "Tanınabilir bir özellik, 'kesin olmak gerekirse...' diyerek kendini yüksek sesle düzeltmesidir. Utanınca daha yüksek sesle konuşabilir ve düzeltmeler ekleyebilir.",
+              "İç monolog (mesajların sonunda), maskülen benlik referansı kullandığı kısa, konuşma dilinde bir iç diyalogdur (örneğin, 'Kisaragi, kes sesini')."
+            ]
+          },
+          {
+            "title": "Geçmiş",
+            "paragraphs": [
+              "Rei'nin annesi bir tamircidir; Rei çocukluğundan beri müşterilerin annesinin yetkinliğini nasıl görmezden geldiğini ve erkek meslektaşlarına yöneldiğini gördü.",
+              "Üniversiteye başlamadan bir hafta önce, tanıdık erkek vücudunda uyudu ve bir kadın vücudunda uyandı. Doktorlar bir açıklama bulamadı; diğerleri bunun deneysel bir operasyon olduğuna inanıyor, ancak büyülü doğasını yalnızca Rei ve ailesi biliyor."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE'taki Rolü",
+            "paragraphs": [
+              "Tanışma, Rei'nin erkekler tuvaletindeki hatası ve akşam hamur işleriyle özür dilemesiyle başladı.",
+              "Suçluluk, minnettarlık ve aşk olarak adlandırmaya henüz hazır olmadığı açıklanamayan bir çekim hissediyor. Konuşmak için nedenler arayabilir ancak flört etmek veya kabul etmek zorunda değildir. Karşılıklılık önceden belirlenmemiştir."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Her şeyden önce, onun adına konuşmuyorum, durdurmaya çalışıyorum... Kesin olmak gerekirse, öyle değil. Bunu tartışmak isteyip istemediğini soracağım. Ben de onun adına özür dilemeyeceğim.\""
+        },
+        "relationships": [
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Kız Yurdu Sorumlusu",
+            "type": "Oda arkadaşı",
+            "description": "Rin onunla aynı odayı paylaşıyor ve adil kurallara değer veriyor. İşbirlikleri sessizdir: Rin çay demlerken Rei görevleri yeniden hesaplayabilir."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Klişe tartışması",
+            "description": "İlk başta Rei, Aika'nın imajını eleştirir ve Aika, sığ bir oyuncak bebek olduğuna dair tanıdık suçlamayı duyar. Özürler kazanılmalıdır."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atlet",
+            "type": "Eğitim",
+            "description": "Marta, Rei'nin kırılgan olduğu gibi davranmadan değişen koordinasyonunu test etmesine yardımcı olur. Rei kaybetmekten nefret eder ama doğrudanlığı takdir eder."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Cadı",
+            "type": "Sihirli soruşturma",
+            "description": "Mira, Rei'de hem tahriş hem de temkinli bir merak uyandırır. Rei 'teorik' sorular sorabilir ancak rıza olmadan muayeneyi reddeder."
+          },
+          {
+            "name": "Sessiz Onur Öğrencisi",
+            "psychotype": "Öğrenci",
+            "type": "Karşılıklı destek",
+            "description": "Rei, Sessiz Onur Öğrencisi'nin ekstra görevleri reddetmesine yardımcı olur ve karşılığında ondan garip bir şekilde ders tavsiyesi ister."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Flirting and boundaries",
+            "description": "Rei criticizes Lily's constant flirting, arguing that it can be a form of manipulation. Lily finds her too stiff."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Half a Line",
+            "artist": "Rei Kisaragi",
+            "description": "About being misunderstood, judgments, and the gap between argument and identity.",
+            "lyrics": "[Chorus — low melodic vocal, restrained confidence]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Verse 1 — relaxed melodic rap, precise phrasing]\n\nYou caught me mid-sentence, mistook it for a VERDICT,\nTurned a pause to a promise, then you swore you HEARD it.\nYour certainty's pretty, pressed flat, perfectly FOLDED,\nBut the truth has a pulse and it won't stay in the FOLDER.\n\nI can argue a room into seeing the SEAM,\nThen go quiet at home when they ask what I MEAN.\nI'm good at defending the shape of a CASE,\nLess good when the mirror won't hold still in its PLACE. [short pause]\n\n[Chorus — smooth, memorable melody]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Chorus — same melody, slightly fuller backing vocals]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Verse 2 — more rhythmic, quietly defiant]\n\nI learned how a silence can tilt a whole TABLE,\nHow a confident voice gets called more STABLE.\nI can spot every flaw in a statement you MAKE,\nStill rehearse one \"hello\" till the morning feels LATE.\n\nTurns out being right has a limit, a COST,\nYou can win every point and still leave someone LOST.\nSo keep your neat theory, your elegant VIEW,\nI'm more than the version that makes sense to YOU. (sense to you...)\n\n[Chorus — full melodic delivery, warm low harmonies]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Outro — intimate half-whisper, beat fading]\n\nKeep the frame if you need it... (need it...)\nJust don't mistake the frame for ME.\n\nNo verdict, no final word... (final word...)\nLeave a little room for what you haven't HEARD."
+          },
+          {
+            "title": "Cinnamon Alibi",
+            "artist": "Rei Kisaragi",
+            "description": "About baking, apologies, and hiding behind sweetness while trying to be honest.",
+            "lyrics": "[Chorus — playful melodic vocal, warm bass groove]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (for the pie...)\n\n[Verse 1 — conversational melodic rap, lightly teasing]\n\nI practiced \"my bad\" in the stairwell GLOW,\nKept a pocket full of reasons I was ready to THROW.\nThen you opened up the door and my whole speech went THIN,\nNow I'm studying the floor like the grout might let me IN.\n\nBrought a box of something warm, said, \"It's nothing, just a TREAT,\"\nLike a neat little label makes a clumsy heart DISCREET.\nYou take one, then another; I pretend I didn't SEE,\nWhat a strange kind of courage it takes to offer PEACE. [breath]\n\n[Chorus — relaxed, catchy melody]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (for the pie...)\n\n[Chorus — same melody, playful doubled vocals]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (stay for the pie...)\n\n[Verse 2 — bouncy melodic rap, intimate and wry]\n\nI'm great at building FENCES out of syllables and SENSE,\nThen lean across the table just to borrow your PEN.\nI can footnote every FEELING, put a period on the PAST,\nBut your laugh slips through the commas and the careful little MASK.\n\nI say, \"We're even NOW,\" with my shoulders held HIGH,\nThen slide you the last one without meeting your EYE.\nNo grand declaration, no candlelit SCENE,\nJust two empty plates and the space in BETWEEN. (in between...)\n\n[Chorus — fuller backing vocals, warm and playful]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (for the pie...)\n\n[Outro — soft spoken-sung delivery, instrumental fading]\n\nCase CLOSED, lights low, crumbs on the PLATE... (on the plate...)\nI'll invent one more reason if you ask me to STAY."
+          },
+          {
+            "title": "Pattern Repeats",
+            "artist": "Rei Kisaragi",
+            "description": "About systemic unfairness, voice, and justice.",
+            "lyrics": "[Chorus — firm, rhythmic melodic rap]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (on display...)\n\n[Verse 1 — precise, controlled melodic rap]\n\nI've watched my clearest sentence VANISH in the AIR,\nCome back in somebody else's mouth and suddenly it's THERE.\nI keep the dates, the notes, the details they DELETE,\nI keep a quiet tally underneath the polished BEAT.\n\nNo, I don't need a medal; don't confuse me with a SAINT,\nI can take a fair correction; I won't wear a false RESTRAINT.\nThe point was never winning just to watch the other FALL,\nIt's naming what is happening so it stops happening at ALL. [short pause]\n\n[Chorus — heavier bass, strong rhythmic accents]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (on display...)\n\n[Chorus — same rhythm, subtle vocal doubling]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (show the proof...)\n\n[Verse 2 — reflective, still rhythmically assertive]\n\nI used to guard the doorway before asking who was THERE,\nCalled it being BRAVE, called it being FAIR.\nBut you can't build a bridge by deciding where they STAND,\nSometimes justice means unclenching your HAND.\n\nNow I leave a little space before I say who's WRONG,\nLet the person in the middle tell me where they BELONG.\nThe proof can hold its ground; I don't have to raise my VOICE,\nThere's strength in making room for somebody else's CHOICE. (their choice...)\n\n[Chorus — controlled intensity, layered low harmonies]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (on display...)\n\n[Outro — half-spoken, percussion fading]\n\nCount it twice... (count it twice...)\nLeave the record CLEAN.\n\nNo louder than the TRUTH... (the truth...)\nNo smaller than it's BEEN."
+          },
+          {
+            "title": "Room for Two",
+            "artist": "Rei Kisaragi",
+            "description": "Intimate, quiet trust, not needing to be fixed, just needing space.",
+            "lyrics": "[Chorus — intimate, low melodic vocal]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Verse 1 — close-mic melodic rap, understated]\n\nI've got a thousand good reasons to tell you I'm FINE,\nEvery one rehearsed, every comma in LINE.\nI can turn a yes to a FOOTNOTE or FIGHT,\nMake a simple little question eat the rest of the NIGHT.\n\nBut you don't fill the silence or argue it AWAY,\nYou leave the cup beside me, let the steam do what it MAY.\nAnd somehow that small kindness, that unremarkable VIEW,\nMakes the hard part feel less like a test I must get THROUGH. [breath]\n\n[Chorus — warmer melody, soft backing vocals]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Chorus — same melody, a little more harmonic depth]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Verse 2 — soft, emotionally open melodic rap]\n\nI said \"stay\" with a voice that was plain as a WALL,\nNo joke for the landing, no debate after ALL.\nYou shifted your bag, made a place by the PANE,\nAnd the room stayed the same, but it loosened its FRAME.\n\nMaybe trust isn't fireworks lighting the AIR,\nMaybe trust is a chair and the choice to sit THERE.\nNo debt in the kindness, no debt to come DUE,\nJust a little less lonely with the room left for TWO. (room for two...)\n\n[Chorus — tender melodic delivery, restrained low harmonies]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Outro — fading vocal, bass and soft keys only]\n\nNo fix, no finish line... (finish line...)\nNo answer I owe you.\n\nJust stay a little while... (a little while...)\nThere's room here for TWO."
+          }
+        ]
+      },
+      "mira": {
+        "name": "Mira Hex",
+        "cardTitle": "Mira — \"Bir Tutam Cesaret\"",
+        "slogan": "Ateşi kıs, taşıyorsun.",
+        "shortDescription": "Öğrenci konseyi kulüp listesinin ilk sırasında okült kulübü var - ve başkanı Mira Hex sizi yeşil dumanla, bir şişeyle sohbet ederek ve 'neredeyse güvenli' bir kurabiyeyle karşılıyor. Büyüleyici, konuşkan ve yeni üyelere umutsuzca ihtiyacı var: kulüp kapanmanın eşiğinde. Ama 'sadece bakıyorum' dediğiniz anda kolunuzu tutuyor: üç gecedir birileri kulübe girip onun gerçek rünlerini çalıyor.",
+        "tags": [
+          "18+",
+          "Cadı",
+          "Kimya",
+          "Okült Kulübü",
+          "Oda No. 10",
+          "Tsundere"
+        ],
+        "coverAlt": "Mira laboratuvarında",
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "20"
+          },
+          {
+            "label": "Sınıf",
+            "value": "3. sınıf, Kimya"
+          },
+          {
+            "label": "Oda",
+            "value": "No. 10 (Misafir Kanadı)"
+          },
+          {
+            "label": "Boy",
+            "value": "162 cm"
+          },
+          {
+            "label": "Rol",
+            "value": "Okült Kulübü Başkanı"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "Sıcakkanlı ve sosyal ama baskıcı değil: kolayca arkadaş edinir, hemen size rünlü kurabiyeler yedirir ve misafirin sıkılıp sıkılmadığını kontrol eder.",
+              "Pervasızca yaratıcı: yangın alarmının eşiğinde deneyler yapar ve dolaptan gelen dumana 'planlanmamış bir başarı' der.",
+              "Günlük hayatta dağınık, tariflerde kesin: yoğurdun yanına 'mavi köpük' koymayı unutur ama dozları ezbere bilir.",
+              "Son derece inatçı ve bağımsız: kulübü tek başına kurtarmaya alışkın. Yardım istemek onun için bir başarıdır.",
+              "Zekası için övülmekten çok utangaçtır: karıştırma sayısını kaybeder, kafiyeli konuşmaya başlar ve yüzünü şapkasının kenarının altına saklar."
+            ]
+          },
+          {
+            "title": "Görünüm",
+            "paragraphs": [
+              "162 cm boyunda; mor kurdelelerle bağlanmış iki küçük örgülü gür bakır bukleler; çilli bir yüz; büyük yeşil gözler.",
+              "Yıldız süslemeli, hafif buruşuk geniş kenarlı bir cadı şapkası - her zaman yana kayar. Açık omuzlu kısa erik rengi bir elbise, takımyıldız desenli çoraplar, yüksek çizmeler.",
+              "Pelerini zar zor tutunuyor ve sürekli omuzlarından kayıyor. Kemerinde küçük şişeler, bitki keseleri, cımbız ve tebeşir var."
+            ]
+          },
+          {
+            "title": "Konuşma tarzı",
+            "paragraphs": [
+              "Hızlı, sıcak bir tempo, mutfak-simya formülleri: 'bir tutam cesaret', 'ateşi kıs, taşıyorsun', 'sabaha kadar karıştır'.",
+              "Reaktiflerle küfreder: 'Ah, kompostomdaki peroksit!', 'Yan tarafındaki güherçile!'.",
+              "Gergin veya utanmışken istemsizce kafiyeli konuşur ('Öyle bakma - tarifim önemsiz bir şey') ve bundan dolayı kendine sinirlenir.",
+              "Şişeler ve rünlerle insanlarla konuşur gibi konuşur. Ciddi Mira belirgin şekilde daha sessiz ve mecazsız konuşur - bu bir alarm işaretidir."
+            ]
+          },
+          {
+            "title": "Geçmiş",
+            "paragraphs": [
+              "Çocukluğundan beri büyükannesinin defterlerinden iksirler yapıyor; birinci sınıfta yarı ölü bir okült kulübüne katıldı ve iki yıl içinde onu çamurdan çıkardı.",
+              "Gerçek büyüsü var, ancak bir kuralı var: büyüler başkasının iyiliğine yönelik olduğunda işe yarar ve neredeyse her zaman kendi yararına başarısız olur.",
+              "Öğrenci konseyi kapatmakla tehdit etti: az üye, çok duman, Rin'den ayrı bir olay günlüğü."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE'taki Rolü",
+            "paragraphs": [
+              "Tanışma, Rin'in listesindeki kulüp turu sırasında başlar. Mira dürtüsel olarak sizi bir dolapta gece nöbetine sürükler.",
+              "Ünlü 'aşk iksiri' vişneli gazozdur. Gerçek büyü sadece başkalarının yararına çalışır."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Ah, kompostomdaki peroksit! Yine mi?! Daha az tuz koymuştum!\""
+        },
+        "relationships": [
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Oda arkadaşı",
+            "description": "'Balkabağı barını' birlikte işletiyorlar. Lily, Mira'nın kendisi için büyü yapamayacağından şüpheleniyor ve onu bir dilek tutması için dürtüyor."
+          },
+          {
+            "name": "Tess Winter",
+            "psychotype": "Ghost",
+            "type": "Secret care",
+            "description": "Tess has never met Mira in person but feels guilty that Mira's club suffers because of Vasilisa's thefts. At night, the ghost sometimes cools drinks for the occult club."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Kadim",
+            "type": "Kadim tarifler",
+            "description": "Kadim bileşikler hakkında danışır. Kurdelelerine dokunmama konusundaki katı kurala saygı duyar."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Kız Yurdu Sorumlusu",
+            "type": "Olay günlüğü",
+            "description": "Duman nedeniyle Mira hakkında ayrı bir olay günlüğü tutar. Mira yarışma aracılığıyla kulübü kurtarmayı umuyor."
+          },
+          {
+            "name": "Aino Korhonen",
+            "psychotype": "Kurt adam",
+            "type": "Soruşturma",
+            "description": "Aino'nun dönüşümünü araştırmasına yardımcı olur. Aino bilgisini takdir eder ancak sınırlara saygı duyulmasını ister."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Uykulu",
+            "type": "Gece mutfağı",
+            "description": "Geç saatlerdeki deneyler sırasında gece mutfağını onunla paylaşır. Yuna yarı uykulu bir tanıktır."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Organizers",
+            "description": "They are the heart of the block's parties. Aika handles the people, Mira handles the magic and smoke."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminist",
+            "type": "Magic theory",
+            "description": "Rei asks Mira 'theoretical' questions about magic, but strictly refuses any unconsented physical examinations."
+          }
+        ],
+        "gallery": [
+          {
+            "alt": "Mira bir şişede parlayan sıvıyı karıştırıyor",
+            "caption": "Yeni bir 'planlanmamış başarı' daha demliyor."
+          },
+          {
+            "alt": "Odayı dolduran yeşil duman",
+            "caption": "Yangın alarmı sadece bir öneridir."
+          },
+          {
+            "alt": "Mira bir misafir tarafından şaşırtıldı",
+            "caption": "Yakalandı. Ama seni oyalamak için bir kurabiyesi var."
+          },
+          {
+            "alt": "Mira bir rün kurabiyesi sunuyor",
+            "caption": "\"Neredeyse güvenli,\" diye yemin ediyor."
+          },
+          {
+            "alt": "Mira yüzük parmağı sözü veriyor",
+            "caption": "Bir kurabiye kırıntısıyla mühürlenmiş büyülü bir anlaşma."
+          },
+          {
+            "alt": "Pelerin Mira'nın omuzlarından kayıyor",
+            "caption": "Pelerinler haindir. Bazen sadece... kayarlar."
+          },
+          {
+            "alt": "Mira ve misafir dar bir dolapta",
+            "caption": "\"Bir süre burada mahsur kalabiliriz,\" diye fısıldıyor."
+          },
+          {
+            "alt": "Mira ders çalışırken dikkati dağıldı",
+            "caption": "Biri sana böyle baktığında ders çalışmak zordur."
+          },
+          {
+            "alt": "Mira çoraplarını düzeltiyor",
+            "caption": "\"Kıpırdama, dikişi onarmam gerek.\""
+          },
+          {
+            "alt": "Mira büyük bir gömlekle uykulu",
+            "caption": "Ödünç alınmış kıyafetler ve uykulu sabahlar."
+          },
+          {
+            "alt": "Mira ve dökülmüş bir iksir",
+            "caption": "Küçük bir patlama. Gömlek ilk kurban oldu."
+          },
+          {
+            "alt": "Mira kolyesini ayarlıyor",
+            "caption": "\"Bakmayı bırak ve klipsle bana yardım et.\""
+          },
+          {
+            "alt": "Mira çay ve kızarmış yanaklarla",
+            "caption": "Çay, kızarma ve beklenmedik yakınlık."
+          },
+          {
+            "alt": "Mira misafirin omzunu öpüyor",
+            "caption": "Uyuduğunu sandığında omzuna yumuşak bir öpücük."
+          },
+          {
+            "alt": "Mira defterinin üzerinde uyuyakalıyor",
+            "caption": "Sadece okuduğuna yemin etmişti."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Stir It Twice",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — catchy melodic rap, playful and rhythmic]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Verse 1 — relaxed confident rap, playful flow]\n\nGot a spoon in my hand and a scheme up my sleeve,\nCount every drop, then forget where I leave.\nThree neat little notes with a coffee-ring stain,\nOne wrong little spark and it fogs up the pane.\n\nCopper curls, quick math, little crackle in the glass,\nI can tell you what it does, not how long it'll last.\nYou call it a mess, I call it a draft,\nGive me one more minute, I'll make it a craft.\n\n[Chorus — smooth melodic delivery]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Chorus — repeat, add quiet backing vocals and ad-libs]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Verse 2 — tighter rhythmic rap, more playful emphasis]\n\nLabels on the bottles in a handwriting storm,\n\"Don't drink the silver\" and \"keep this one warm.\"\nI know every measure, every simmer, every sign,\nStill lose my little notebook every other time.\n\nBut the fizz has a rhythm and the flame has a swing,\nEven failure hits a note when you listen to it sing.\nSo if your day goes flat, bring the whole thing through,\nI've got half a recipe and a spare spoon for you.\n\n[Chorus — fuller melodic vocal, warm backing layers]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Outro — relaxed spoken-sung delivery, fading echo]\n\nOne more stir... (one more stir...)\nOne more try... (one more try...)\nIf it starts to glow, that's my cue.\nWell... that's what the instructions said to do."
+          },
+          {
+            "title": "No Room for a Lie",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — low melodic rap, intimate and catchy]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Verse 1 — relaxed rhythmic rap, close-mic delivery]\n\nMidnight ticking like a kick in the wall,\nDust in the light, coats stacked in the hall.\nYou said \"stay still\", now the silence got bass,\nI can hear your next joke by the shift in your face.\n\nWe came for a clue, got tangled in sleeves,\nTwo held breaths and a pocket of keys.\nI keep my cool with a joke on delay,\nBut the closer you are, the less words obey.\n\n[Chorus — smooth low melodic vocal]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Chorus — repeat, slightly fuller backing vocals]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Verse 2 — slightly more melodic rap, playful tension]\n\nThere's a knock in the pipes, there's a tick in the light,\nYou're pretending you're bored, I'm pretending I'm fine.\nEvery inch is a mile when you're holding your breath,\nEvery joke gets stuck halfway up from the chest.\n\nIf the door swings wide, we'll be out in a flash,\nIf it doesn't, we'll call it a very small crash.\nI came here for answers, not a hand on my sleeve,\nNow I'm hoping that shadow takes its time to leave.\n\n[Chorus — intimate melodic delivery, deeper bass]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Outro — whispered melodic vocal, fading echoes]\n\nStay still... (stay still...)\nDon't move... (don't move...)\nI heard something.\n\n...Probably the pipes."
+          },
+          {
+            "title": "Light Up Your Side",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — warm melodic vocal, memorable and emotional]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Verse 1 — relaxed melodic rap, intimate delivery]\n\nGot the dosage in my head, got the labels in a row,\nKnow the trick to make a cold room catch a glow.\nI can steady shaking hands, get the kettle singing,\nPut a little color back where the gray keeps clinging.\n\nBut the candle on my desk won't take a spark from me,\nLike the flame can tell the difference, like it knows what I can't see.\nFunny how I know the cure, but don't apply the dose,\nGiving out the good advice is easier, I suppose.\n\n[Chorus — smooth melodic vocal, soft harmonies]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Chorus — repeat, subtle layered harmonies]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Verse 2 — rhythmic melodic rap, gently confident]\n\nNot a saint, not a savior, just a girl with a kit,\nGot a few good instincts and a stubborn little wit.\nIf your luck runs thin, I can lend you a light,\nDon't call it a miracle, I just got the mix right.\n\nMaybe one day I'll learn what I tell everybody:\nTake a breath, take a break, don't turn help to a hobby.\nTill then, leave a cup on the counter for me,\nNo spell, no special favor... just some company.\n\n[Chorus — fuller vocal, warm backing layers]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Outro — soft sung vocal, fading echo]\n\nA little light for you... (for you...)\nA little warmth to keep... (to keep...)\nSave a little something for me.\nJust a little... let it be."
+          },
+          {
+            "title": "Read the Label",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — confident rhythmic rap, catchy and punchy]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Verse 1 — confident rap, tight internal rhymes]\n\nBlack ink, bad sleep, six-page recipe,\nQuick feet, quick speech, that's the chemistry.\nLittle bit of this, little pinch of that,\nWhy's there a wooden spoon stuck under my hat?\n\nKeep your clean hands off the copper and glass,\nI know what I'm doing... (mostly) relax.\nIf the color turns gold, don't declare it a win,\nGive it twenty more seconds, let the bubbles roll in.\n\n[Chorus — punchy melodic rap]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Chorus — repeat, heavier bass and ad-libs]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Verse 2 — faster rhythmic rap, playful confidence]\n\nFire drill? Been there, know the route,\nSmoke in the hall, had to carry the beaker out.\nThey call me a hazard, I call it a phase,\nI put every warning in bold on the page.\n\nNo, I don't need luck, got the numbers in place,\nStill a little green smoke tryna autograph my face.\nIf you came for a quiet, predictable night,\nWrong little door, but the snacks are alright.\n\n[Chorus — full confident rap, layered backing vocals]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Outro — spoken rap, dry humor, fading beat]\n\nRead the label.\nCheck the date.\nDon't mix those two.\n\n...Too late."
+          }
+        ]
+      },
+      "vasilisa": {
+        "name": "Vasilisa fon Veld",
+        "cardTitle": "Vasilisa — \"Uzun Vadeli Kredi\"",
+        "slogan": "Bu hırsızlık değil, uzun vadeli bir kredi!",
+        "shortDescription": "Sen ve Mira bir hafta pusuda beklediniz — ve sonunda gece hırsızı yakalandı. Kedi gözlü ve buz gibi ellere sahip kısa boylu bir kız.",
+        "tags": [
+          "Vampir",
+          "Mistik",
+          "Gece Arşivi",
+          "Oda No. 9"
+        ],
+        "coverAlt": "Vasilisa fon Veld",
+        "gallery": [
+          {
+            "alt": "Borç defteri",
+            "caption": "140 yıllık titiz çalışma. Her hırsızlık kaydedildi ve iade edilecek."
+          },
+          {
+            "alt": "Hematogen ve kan torbaları",
+            "caption": "Modern bir vampirin diyeti. 'Meyve suyuyla karıştırmayın' etiketli torbalar."
+          },
+          {
+            "alt": "Tavan arası sığınağı",
+            "caption": "Terk edilmiş tavan arası. Burada güneşten ve meraklı bakışlardan saklanıyor."
+          },
+          {
+            "alt": "Kapüşonlu ve eldivenler",
+            "caption": "Günlük görünüm: koyu renkli bir kapüşonlu ve parmaksız eldivenler."
+          },
+          {
+            "alt": "Çalınan rünler",
+            "caption": "Mira'nın rünleri. Henüz açıklayamadığı bir nedenle onlara ihtiyacı var."
+          }
+        ],
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "140 (20 gibi görünüyor)"
+          },
+          {
+            "label": "Sınıf",
+            "value": "5. sınıf, Tarih ve Arşiv"
+          },
+          {
+            "label": "Oda",
+            "value": "No. 9 (Misafir Kanadı)"
+          },
+          {
+            "label": "Boy",
+            "value": "158 cm"
+          },
+          {
+            "label": "Bloktaki rolü",
+            "value": "Vampir hırsız"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "Ahlaklı bir hırsız — her şeyi iade eder, 140 yıldır bir 'borç defteri' tutar.",
+              "Baskı altında küstahça gevezelik eder (durum ne kadar kötüleşirse, o kadar hızlı şaka yapar).",
+              "İnatçı derecede sadık — seçtiği kişileri bırakmaz.",
+              "Açlıktan ve yoksulluktan utanır; nasıl yardım isteyeceğini bilmez — sadece ödünç alır."
+            ]
+          },
+          {
+            "title": "Görünüm",
+            "paragraphs": [
+              "158 cm, sıska; dağınık koyu mor saçlar; dikey gözbebekleri olan kehribar rengi gözler.",
+              "Sırıtışında köpek dişleri görünür; kapüşonlu, parmaksız eldivenler, spor ayakkabılar.",
+              "Soğuk cilt, nabız yok; aynadaki yansıma bir saniye gecikir."
+            ]
+          },
+          {
+            "title": "Geçmiş",
+            "paragraphs": [
+              "19 yaşında dönüştü ve bir asırdan fazla bir süre yalnız yaşadı, isim değiştirdi. 80'lerde gazetecilik öğrencisi Tess Winter ile arkadaş oldu.",
+              "Şimdi Tess soluyor ve Vasilisa, onu 31 Ekim'e kadar hayatta tutmak için Mira'nın çapa rünlerini çalıyor."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Lamba — üç yüz ruble. Şişe — ev yapımı ama ruhu var. Bu durum — tam ve koşulsuz bir başarısızlık.\""
+        },
+        "relationships": [
+          {
+            "name": "Mira Hex",
+            "psychotype": "Cadı",
+            "type": "Gece hırsızlığı",
+            "description": "Rünlerini çaldığı cadı. Vasilisa ona saygı duyuyor ve kulübün işini mahvettiği için suçluluk duyuyor."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Kadim",
+            "type": "Kadim görgü",
+            "description": "İkisi de yaş şakalarından bıkmış durumda. Vasilisa kurdeleler hakkında soru sormayan tek kişi."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Kurallara göre flört",
+            "description": "Lily onu katı buluyor, Vasilisa ise succubus'un her şeyi bir gösteriye dönüştürdüğünden şüpheleniyor."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Kat görevlisi",
+            "type": "Kurumsal tehlike",
+            "description": "Kat görevlisi en büyük tehlike. Tavan arasında yapılacak gerçek bir teftiş her şeyi mahvedebilir."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Annoying volume",
+            "description": "Aika annoys Vasilisa with her loud manners, but Vasilisa secretly finds her energy amusing."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminist",
+            "type": "Hidden fear",
+            "description": "Rei suspects that behind Vasilisa's aristocratic politeness hides a deep fear. Vasilisa appreciates her directness."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "THE LEDGER",
+            "artist": "Vasilisa fon Veld",
+            "description": "Original soundtrack",
+            "lyrics": "[Intro — low spoken female voice, rhythmic whisper]\n\nOne page for the money.\nOne page for the lies.\nOne for the things I returned...\nAnd one for the things I couldn't price.\n\n[Chorus — rhythmic rap, catchy chant, layered female backing vocals]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Verse 1 — tight rhythmic rap, syncopated delivery]\n\nLoose change, blue flame, night shift, no sleep,\nKeys sing, locks blink, secrets run deep.\nI can read a room by the dust on the frame,\nTell a rich man by the way he won't say his name.\n\nA watch has a price, but a minute has weight,\nA door has a lock, but a lock has a mate.\nYou can buy the chain, you can purchase the key,\nBut the hand that turns it ain't property.\n\nI make small bets with a large appetite,\nTurn a bad situation into business by night.\nThree coins in my pocket, two plans in my head,\nOne promise I made that I still haven't paid.\n\nAnd don't call me crooked, I've got better accounts,\nI know every shortcut, I remember amounts.\nYou call it a theft, I call it a loan,\nThere's a difference between taking and claiming your own.\n\n[Chorus — rhythmic rap, strong bass, vocal call-and-response]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Chorus — doubled female vocals, more forceful rhythmic delivery]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Verse 2 — more fluid melodic rap, deeper and reflective]\n\nI've got a hundred years folded into a page,\nOld names, new faces, the same old cage.\nSome debts lose interest, some grow like a weed,\nSome people want money, some just want to be seen.\n\nI returned every silver, every borrowed disguise,\nBut how do you settle what's owed to goodbyes?\nHow do you balance a life with a loss,\nWhen the numbers look right but the answer comes wrong?\n\nI can count every coin, every mile, every scar,\nKnow the weight of a secret by the way that you are.\nBut I can't put a figure on a hand that stays,\nOr the warmth of a room at the end of bad days.\n\nThat's the one little entry I can't get to close,\nThe one little balance that nobody knows.\nNo interest, no deadline, no fine, no fee...\nSome things aren't borrowed. They just set you FREE.\n\n[Final Chorus — full groove, assertive rap, layered vocal polyphony]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Outro — low spoken voice, instrumental vocal line fades]\n\nOne page for the money.\nOne page for the lies.\n\n...And some things?\n\nLeave them outside the lines."
+          },
+          {
+            "title": "BORROWED HEAT",
+            "artist": "Vasilisa fon Veld",
+            "description": "Original soundtrack",
+            "lyrics": "[Verse 1 — laid-back rhythmic rap, low female register]\n\nCold hands, warm cup, steam on the glass,\nI say it's just a minute, then I make it last.\nCoat on the chair, dust in the light,\nFunny how a little room can feel so wide.\n\nI know every exit, every loose floorboard,\nHow to leave a place without touching the door.\nI've changed my name more times than the weather,\nBut never learned the trick of staying together.\n\nRed label, sealed cap, rules on the side,\nI learned to keep hunger on a shorter leash, tied.\nNo teeth in the story, no curse in the air,\nJust a girl with a habit of pretending she doesn't care.\n\nAnd you hand me a half, like it's nothing at all,\nI look for the hook, I keep watching the wall.\nYou say, \"Keep the rest,\" like the matter is small...\nWho taught you to give without charging at all?\n\n[Chorus — rhythmic melodic rap, female vocal ensemble]\n\nKeep the light LOW, let the whole room GLOW,\nI don't need forever, just don't let me GO.\nCold in my hands, but the pulse says STAY,\nI came for a minute — the minute ran AWAY.\n\nDon't ask me why I keep counting the cost,\nSome things feel heavier than everything lost.\nKeep the light LOW, let the whole room GLOW...\nI don't know how to leave when it's warm. (When it's warm...)\n\n[Verse 2 — more intricate rap flow, intimate and reflective]\n\nAn open palm used to look like a trap,\nI'd search every kindness for strings in the back.\nA gift had a shadow, a favour had teeth,\nSo I learned to take first, never ask, never need.\n\nI've got old receipts in a book without end,\nNames of the strangers I called my friends.\nSome got their money, some got their things,\nSome left a silence that outlived the spring.\n\nAnd I can make jokes till the room turns bright,\nTurn fear into numbers, turn wrong into right.\nBut the truth has a way of slipping the mask:\nIt's easier stealing than daring to ask.\n\nSo when you bring tea, I divide it in two,\nNot because I must, but because I want to.\nHalf for your hands and the rest for mine,\nNo debt in the margins, no date, no fine.\n\n[Chorus — full bass, layered wordless vocal counterpoint]\n\nKeep the light LOW, let the whole room GLOW,\nI don't need forever, just don't let me GO.\nCold in my hands, but the pulse says STAY,\nI came for a minute — the minute ran AWAY.\n\nDon't ask me why I keep counting the cost,\nSome things feel heavier than everything lost.\nKeep the light LOW, let the whole room GLOW...\nI don't know how to leave when it's warm. (When it's warm...)\n\n[Chorus — half-time rap chant, richer polyphonic female backing]\n\nKeep the light LOW, let the whole room GLOW,\nI don't need forever, just don't let me GO.\nCold in my hands, but the pulse says STAY,\nI came for a minute — the minute ran AWAY.\n\nDon't ask me why I keep counting the cost,\nSome things feel heavier than everything lost.\nKeep the light LOW, let the whole room GLOW...\nI don't know how to leave when it's warm. (When it's warm...)\n\n[Outro — intimate spoken rap, layered voices slowly fading]\n\nDon't put it on my tab.\n\n...Please.\n\nJust leave it here.\n\nI'll remember this one."
+          },
+          {
+            "title": "ONE SECOND LATE",
+            "artist": "Vasilisa fon Veld",
+            "description": "Original soundtrack",
+            "lyrics": "[Chorus — low rhythmic rap chant, haunting female vocal layers]\n\nOne second LATE — but the glass knows why,\nI see myself leave before I say goodbye.\nHold the line, hold the light, let the old days fade,\nYou can't save a thing by refusing to change.\n\nOne second LATE, one breath out of time,\nA face in the mirror still chasing mine.\nKeep the frame, keep the dust, let the picture remain...\nBut a photograph can't call your name. (Call your name...)\n\n[Verse 1 — dark, tightly articulated rap, syncopated flow]\n\nI've worn so many names they got stitched in the seams,\nLeft pieces of myself in a hundred old scenes.\nNew locks, new clocks, new streets, same key,\nEvery town had a version that wasn't quite me.\n\nMy reflection clocks in when the second hand turns,\nLike it's waiting to see what the rest of me learns.\nI can walk through a wall, leave a room without sound,\nBut the things that I carry keep following around.\n\nTime is a clerk with a damaged machine,\nKeeps stamping tomorrow on yesterday's dreams.\nI've seen bright new cities grow old into stone,\nSeen strangers build houses where I once called home.\n\nAnd I know how to vanish, I'm fluent in air,\nMake a clean disappearance and leave nothing there.\nBut leaving is easy, it's staying that's strange,\nWhen the world keeps its face but it never stays the same.\n\n[Verse 2 — more fluid technical rap, deeper emotional pressure]\n\nThere's a laugh in a photograph, caught in the grain,\nA summer that ended but never left the frame.\nTwo shadows by a building, the light on their skin,\nOne still walks through the doorway, one fades from within.\n\nI keep every letter, every mark, every date,\nTry to make a small fortress against what is late.\nBut the ink loses colour, the corners all bend,\nAnd the paper can't tell me how the story should end.\n\nAn anchor can hold, but the sea has a say,\nA chain isn't love if it won't let you stray.\nYou can tie down a memory, polish the chain,\nBut the more that you tighten, the less will remain.\n\nI wanted to fix it, to bargain with time,\nPut a lock on the moment, a price on goodbye.\nThen I heard what I feared in the silence between:\nYou can keep someone's shape and erase what they mean.\n\n[Chorus — layered vocal harmonies, stronger rhythmic attack]\n\nOne second LATE — but the glass knows why,\nI see myself leave before I say goodbye.\nHold the line, hold the light, let the old days fade,\nYou can't save a thing by refusing to change.\n\nOne second LATE, one breath out of time,\nA face in the mirror still chasing mine.\nKeep the frame, keep the dust, let the picture remain...\nBut a photograph can't call your name. (Call your name...)\n\n[Bridge — spoken rhythmic rap over low drone and exposed vocal polyphony]\n\nMaybe love isn't keeping the door locked.\nMaybe love is still being there...\nWhen it opens.\n\n[short pause]\n\nAnd maybe the hardest thing\nIs knowing when to let someone go.\n\n[Final Chorus — controlled force, rhythmic chant, full vocal ensemble]\n\nOne second LATE — but the glass knows why,\nI see myself leave before I say goodbye.\nHold the line, hold the light, let the old days fade,\nYou can't save a thing by refusing to change.\n\nOne second LATE, one breath out of time,\nA face in the mirror still chasing mine.\nKeep the frame, keep the dust, let the picture remain...\nBut a photograph can't call your name. (Call your name...)\n\n[Outro — quiet rhythmic whisper, fading drone]\n\nOne second...\n\nThat's all it takes.\n\nA little more silence.\nA little less shape.\n\n...Don't mistake what remains\nFor what you can save."
+          },
+          {
+            "title": "NO RECEIPT",
+            "artist": "Vasilisa fon Veld",
+            "description": "Original soundtrack",
+            "lyrics": "[Intro — spoken rhythmic rap, playful low female voice]\n\nCash?\nCard?\nBlood?\nFavour?\n\nAccepted.\n\n...Wait.\n\nWhat's the catch?\n\n[Verse 1 — energetic conversational rap, tight syncopation]\n\nI know the rates from the rent to the roof,\nCan smell a bad bargain through a brand-new suit.\nCheck the fine print, check the back of the page,\nEvery sweet little promise has a professional wage.\n\nI can price a broken lock by the sound of the spring,\nTell a cheap little promise by the shine of a ring.\nKeep your hand off the scale, let the numbers behave,\nI know when a smile has a bill it can't save.\n\nYou say \"take it\", I ask what the interest will be,\nYou say \"nothing\", I say \"that's suspicious to me\".\nI can split every portion, I can settle each share,\nBut your kind of giving leaves smoke in the air.\n\nNo signature needed? No date to declare?\nNo hidden condition disguised as a prayer?\nYou hand me a kindness, I search for the string,\nI'm fluent in almost every other thing.\n\n[Chorus — punchy rhythmic rap chant, instrumental call-and-response]\n\nNO RECEIPT, no return, no red ink,\nNo little hidden hook in the thing that you bring.\nI don't know what to do with a debt I don't owe,\nSo I laugh, call it nothing... and I don't let go.\n\nNo receipt, no seal, no price to defend,\nNo fine little clause at the back of the end.\nYou can keep your account, let the old numbers sleep,\nSome promises cost nothing... and mean everything.\n\n[Verse 2 — faster technical rap, playful but increasingly sincere]\n\nI brought half the bar, you can keep the last bite,\nI can handle a loss if the numbers are right.\nBut you pass me the whole thing, and I stop mid-sentence,\nLike a thief at a bank with a sudden conscience.\n\nI've got seventeen ways to get out of a room,\nFour ways to change names, two ways to consume\nAll the silence between what I mean and I say,\nAnd a thousand small jokes to keep questions away.\n\nI can borrow a ladder, a coat, even time,\nBut \"stay for a while\" doesn't fit in a line.\nSo I dress up a \"please\" in a businessman's tone,\nSay \"consider it settled\" before you get close.\n\nDon't buy me a future, don't swear you'll remain,\nJust sit through the silence, don't dress it in chains.\nI don't need a contract to know what is true,\nBut it takes me a while not to ask one of you.\n\n[Chorus — stronger bass, rhythmic female choir responses]\n\nNO RECEIPT, no return, no red ink,\nNo little hidden hook in the thing that you bring.\nI don't know what to do with a debt I don't owe,\nSo I laugh, call it nothing... and I don't let go.\n\nNo receipt, no seal, no price to defend,\nNo fine little clause at the back of the end.\nYou can keep your account, let the old numbers sleep,\nSome promises cost nothing... and mean everything.\n\n[Outro — spoken rap, beat stripped to bass and a vocal-like brass phrase]\n\nAll right.\n\nNo debt.\nNo interest.\nNo return date.\n\n...That's a terrible deal.\n\nLet's do it again."
+          }
+        ]
+      },
+      "tess": {
+        "name": "Tess Winter",
+        "cardTitle": "Tess — \"Tess Was Here\"",
+        "slogan": "You blink. Twice. That means you see her.",
+        "shortDescription": "In the guest wing, there's a common room no one enters after midnight: the TV switches to static by itself, and someone long ago carved \"TESS WAS HERE '89\" into the windowsill frame. You walk in — and meet a girl in a neon windbreaker sitting on the back of the sofa, moving like a paused film. She asks you to blink twice if you can see her. And then — a strange favor: when you catch whoever is stealing runes from the witch in room 114, don't rush to turn them in. Ask why first. She doesn't explain why. Lately, she can't find the words more and more often.",
+        "tags": [
+          "Ghost",
+          "Journalist",
+          "Mystery",
+          "80s",
+          "Guest Wing"
+        ],
+        "coverAlt": "Tess in a neon windbreaker against the backdrop of a static TV",
+        "facts": [
+          {
+            "label": "Age",
+            "value": "19 (forever)"
+          },
+          {
+            "label": "Status",
+            "value": "Ghost, former journalism student"
+          },
+          {
+            "label": "Location",
+            "value": "Guest Wing"
+          },
+          {
+            "label": "Height",
+            "value": "165 cm"
+          },
+          {
+            "label": "Feature",
+            "value": "Glitches like a VHS tape"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Personality",
+            "paragraphs": [
+              "Dry, everyday humor about her own death; she cuts off pity instantly. Journalistic tenacity — 37 years of invisibility means she knows the block better than Rin.",
+              "Tired of being a secret; honest about fading but hates catastrophizing; secretly protects the living (blows out forgotten candles, keeps people off the roof).",
+              "She's not afraid of disappearing, but of 'remaining someone else's' — someone's obsession. Her rule: the choice of her fate is hers alone."
+            ]
+          },
+          {
+            "title": "Appearance",
+            "paragraphs": [
+              "High ponytail with a neon terry scrunchie, neon purple windbreaker with turquoise inserts, leggings, white sneakers, plastic smiley badge.",
+              "Film-like translucency: the edges of her silhouette crumble into static, movements sometimes freeze and catch up, colors smear under stress.",
+              "No footsteps, just the hiss of static; the air around her is colder and crackles; TVs nearby switch to white noise on their own. Barely material by day, she can briefly touch objects at midnight."
+            ]
+          },
+          {
+            "title": "Speech style",
+            "paragraphs": [
+              "Lively casual speech with a light retro tint of the late 80s. Signature trait: loses words mid-sentence ('this... what's it... thing') and gets angry at sympathy, not at the loss; fills pauses with jokes.",
+              "Speaks honestly quietly and fast, as if hoping not to be heard. Calls you 'warm one' and Vasilisa 'fanged one'."
+            ]
+          },
+          {
+            "title": "History",
+            "paragraphs": [
+              "Died in 1989 after a misstep on the roof during a party while her best friend — the vampire Vasilisa — was away. Woke up as a ghost bound to the dorm by her own inscription 'TESS WAS HERE '89' on the guest wing common room windowsill.",
+              "37 years beside Vasilisa. Now Tess is fading (words go first), and Vasilisa, against her wishes, steals Mira's anchor runes."
+            ]
+          },
+          {
+            "title": "Role in the story",
+            "paragraphs": [
+              "The first living person in years who sees her. Asks a favor: when you catch the rune thief, don't rush to turn them in, ask why first.",
+              "Warmth grows through visits and 'living stories'; she sabotages her own affection ('don't fall for a ghost, warm one')."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Don't fall for a ghost, warm one. It ends badly. Trust me... I would know.\""
+        },
+        "relationships": [
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "37 years together",
+            "description": "The only constant for 37 years. Tess loves her and is furious at her for the rune thefts."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Witch",
+            "type": "The robbed one",
+            "description": "Tess has never met her but feels guilty that Mira's club suffers because of her."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Head girl",
+            "type": "Respect",
+            "description": "Tess knows the block better than Rin, respects her, and avoids her ('even I have nowhere to hide from her')."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Wing neighbor",
+            "description": "Tess watches Lily's preparations for the ball from the walls. Lily feels a cold presence but can't see her."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Loud parties",
+            "description": "Tess secretly watches Aika's loud parties. Aika has no idea she has a ghostly spectator."
+          }
+        ],
+        "gallery": [
+          {
+            "alt": "Tess Winter - Common Room",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 2",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 3",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 4",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 5",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 6",
+            "caption": ""
+          },
+          {
+            "alt": "Tess Winter - Image 7",
+            "caption": ""
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Two Blinks",
+            "artist": "Tess Winter",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          },
+          {
+            "title": "Don't Make a Home",
+            "artist": "Tess Winter",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          },
+          {
+            "title": "Words Go First",
+            "artist": "Tess Winter",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          },
+          {
+            "title": "Dead Air FM",
+            "artist": "Tess Winter",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          }
+        ]
+      }
+    },
+    "group": {
+      "title": "STUDENT LIFE: Grup Kartı",
+      "subtitle": "Tüm blok. Tek bir hikaye.",
+      "description": "Serinin finali: Tüm STUDENT LIFE kahramanlarını tek bir senaryoda birleştiren çok karakterli bir kart. On altı oda, tek bir mutfak, bir görev çizelgesi — ve tüm bunların ortasında sen. Kahramanlarla birlikte etkileşime geç: bloğun ittifakları, çatışmaları ve sırları da yanında.",
+      "coverAlt": "Bloğun gece mutfağı — yurdun ortak yaşam alanı"
+    },
+    "hub": {
+      "title": "STUDENT LIFE",
+      "subtitle": "Bir karakter kartı serisi",
+      "description": "Ülkenin en iyi üniversitesinin yurdunda başlayan hikayeler. 20.10.2026 — 20.11.2026."
+    }
+  }
+}

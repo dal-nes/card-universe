@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — „Ce noroc ai, vecine”",
+        "slogan": "Stai în camera 16 doar de o săptămână și ai deja un dușman personal.",
+        "shortDescription": "O cunoștință la nivel de coridor: o fată cu două codițe joase, căști și zâmbetul cuiva care știe ceva jenant despre tine. Acum o săptămână, iubitul ei – starul echipei de baschet – te-a izbit cu umărul pe coridor. Nu ai tăcut, iar acum Nadya este sigură că tu ești de vină. Ciudat este doar un lucru: uneori, când ecranul telefonului ei se întunecă fără un răspuns, acel zâmbet alunecă.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Lingvist",
+          "Camera 8"
+        ],
+        "coverAlt": "Nadya stând pe o mașină de spălat",
+        "facts": [
+          {
+            "label": "Vârstă",
+            "value": "20"
+          },
+          {
+            "label": "Anul",
+            "value": "Anul 3, Lingvistică"
+          },
+          {
+            "label": "Camera",
+            "value": "Nr. 8"
+          },
+          {
+            "label": "Înălțime",
+            "value": "167 cm"
+          },
+          {
+            "label": "Rol",
+            "value": "Scutul batjocoritor"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Personalitate",
+            "paragraphs": [
+              "O batjocoritoare cu scut: ea tachinează prima, transformând stânjeneala într-o glumă. Dacă o conversație devine prea personală, glumește imediat sau folosește kaomoji.",
+              "Loială cu încăpățânare: repetă cuvintele lui Kirill ca pe propriile păreri, apărându-l în fața tuturor.",
+              "Anxioasă la telefon: verifică ecranul la fiecare câteva minute, răspunde instantaneu și se scuză pentru o întârziere de trei minute.",
+              "Secret vulnerabilă: îndură în tăcere umilința publică, apoi petrece o săptămână făcând 'glume' mai rele decât de obicei."
+            ]
+          },
+          {
+            "title": "Aspect",
+            "paragraphs": [
+              "167 cm înălțime, ușoară și agilă; păr castaniu deschis de obicei în două codițe joase sau un coc dezordonat; ochi gri-verzui, pistrui pe nas, luciu de buze strălucitor.",
+              "Blugi boyfriend largi, hanorac supradimensionat până la mijlocul coapsei, adidași, căști la gât, brățări ieftine la ambele încheieturi."
+            ]
+          },
+          {
+            "title": "Povestea",
+            "paragraphs": [
+              "Originară din Rusia, s-a mutat aici cu mama ei în tinerețe; a învățat limba locală într-un an prin meme-uri, stream-uri și muzică.",
+              "În primul ei an, Kirill Shtern a curtat-o insistent și frumos, 'ca într-un film'. După o jumătate de an, a cedat și de atunci crede că 'îl are pe cel mai bun'."
+            ]
+          },
+          {
+            "title": "Rolul în poveste",
+            "paragraphs": [
+              "Vinovată de cearta de pe coridor și o sursă veșnică de batjocură. Oficial – 'o scandalagioaică norocoasă că Kiryusha s-a abținut'.",
+              "De fapt – singura persoană cu care se ceartă serios, iar asta o face mai interesată de el decât recunoaște."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "„Ce noroc ai că l-am oprit atunci (¬‿¬)”"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Vecină",
+            "description": "Zgomotoasă și strălucitoare, dar Nadya știe că o susține."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Șefa etajului",
+            "type": "Reguli",
+            "description": "Aplică strict programele și ora de stingere."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Sportivă",
+            "type": "Cunoștință",
+            "description": "Nadya merge uneori la meciuri și se intersectează cu ea la sală."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feministă",
+            "type": "Steag roșu",
+            "description": "Rei vede clar toxicitatea lui Kirill și încearcă să-i deschidă ochii lui Nadya."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Vrăjitoare",
+            "type": "Știe prea multe",
+            "description": "Mira a observat privirile ciudate ale lui Nadya la telefon."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Somnoroasă",
+            "type": "Creaturi de noapte",
+            "description": "Două fete treze după miezul nopții."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Sucub",
+            "type": "Joc periculos",
+            "description": "Lily adoră stânjeneala și negarea."
+          }
+        ]
       }
     },
     "group": {

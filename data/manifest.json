@@ -158,6 +158,10 @@
     {
       "id": "tess",
       "file": "data/characters/tess.json"
+    },
+    {
+      "id": "nadya",
+      "file": "data/characters/nadya.json"
     }
   ],
   "group": "data/group.json"

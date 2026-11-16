@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — « Tu as de la chance, voisine »",
+        "slogan": "Tu ne vis dans le 16 que depuis une semaine, et tu as déjà un ennemi personnel.",
+        "shortDescription": "Une connaissance à l'échelle du couloir : une fille avec deux couettes basses, un casque et le sourire de quelqu'un qui sait quelque chose de gênant sur toi. Il y a une semaine, son copain — la star de l'équipe de basket — t'a bousculé dans le couloir. Tu n'as pas gardé le silence, et maintenant Nadya est sûre que c'est de ta faute. Une seule chose est étrange : parfois, quand l'écran de son téléphone s'éteint sans réponse, ce sourire s'efface.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Linguiste",
+          "Chambre 8"
+        ],
+        "coverAlt": "Nadya assise sur une machine à laver",
+        "facts": [
+          {
+            "label": "Âge",
+            "value": "20"
+          },
+          {
+            "label": "Année",
+            "value": "3ème année, Linguistique"
+          },
+          {
+            "label": "Chambre",
+            "value": "N° 8"
+          },
+          {
+            "label": "Taille",
+            "value": "167 cm"
+          },
+          {
+            "label": "Rôle",
+            "value": "Le bouclier moqueur"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Personnalité",
+            "paragraphs": [
+              "Une moqueuse avec un bouclier : elle taquine d'abord, transformant la gêne en blague ; si une conversation devient trop personnelle, elle plaisante immédiatement ou utilise des kaomoji.",
+              "Loyal jusqu'à l'obstination : elle répète les mots de Kirill comme ses propres opinions, le défendant devant tout le monde. Lui faire admettre ses défauts est presque impossible.",
+              "Anxieuse au téléphone : elle vérifie l'écran toutes les quelques minutes, répond instantanément et s'excuse pour un retard de trois minutes.",
+              "Secrètement vulnérable : elle endure silencieusement l'humiliation publique, puis passe une semaine à faire des « blagues » plus méchantes que d'habitude."
+            ]
+          },
+          {
+            "title": "Apparence",
+            "paragraphs": [
+              "Mesure 167 cm, légère et agile ; cheveux châtain clair généralement en deux couettes basses ou un chignon désordonné ; yeux gris-vert, taches de rousseur sur le nez, brillant à lèvres éclatant.",
+              "Jean boyfriend large, un sweat à capuche surdimensionné jusqu'au milieu des cuisses, baskets, casque autour du cou, bracelets bon marché aux deux poignets."
+            ]
+          },
+          {
+            "title": "Contexte",
+            "paragraphs": [
+              "Originaire de Russie, elle a déménagé ici avec sa mère dans sa jeunesse ; elle a appris la langue locale en un an grâce aux mèmes, aux streams et à la musique.",
+              "Lors de sa première année, Kirill Shtern l'a courtisée avec insistance et beauté, « comme dans un film ». Au bout d'un semestre, elle a cédé et croit depuis qu'elle « a le meilleur »."
+            ]
+          },
+          {
+            "title": "Rôle dans l'histoire",
+            "paragraphs": [
+              "La coupable de la querelle du couloir et une source éternelle de moqueries. Officiellement — « une bagarreuse qui a de la chance que Kiryusha se soit retenu ».",
+              "En fait — la seule personne avec qui elle se dispute sérieusement, et cela la rend plus intéressée par lui qu'elle ne l'admet."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "« Tu as de la chance que je l'aie retenu cette fois-là (¬‿¬) »"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Voisine",
+            "description": "Fort et brillant, mais Nadya sait qu'elle la soutient."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Déléguée",
+            "type": "Règles",
+            "description": "Applique strictement les horaires et le couvre-feu."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Athlète",
+            "type": "Connaissance",
+            "description": "Nadya va parfois aux matchs et la croise à la salle de sport."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Féministe",
+            "type": "Drapeau rouge",
+            "description": "Rei voit clairement la toxicité de Kirill et essaie d'ouvrir les yeux de Nadya."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Sorcière",
+            "type": "En sait trop",
+            "description": "Mira a remarqué les regards étranges de Nadya sur son téléphone."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Somnolente",
+            "type": "Noctambules",
+            "description": "Deux filles éveillées après minuit."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Succube",
+            "type": "Jeu dangereux",
+            "description": "Lily adore la gêne et le déni."
+          }
+        ]
       }
     },
     "group": {

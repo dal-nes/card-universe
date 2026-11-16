@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — 'Boft jij even, buurvrouw'",
+        "slogan": "Je woont nog maar een week in kamer 16 en je hebt al een persoonlijke vijand.",
+        "shortDescription": "Een kennis op gangniveau: een meisje met twee lage staartjes, een koptelefoon en de glimlach van iemand die iets gênants over je weet. Een week geleden beukte haar vriend—de ster van het basketbalteam—je in de gang. Je bleef niet stil, en nu is Nadya er zeker van dat jij de schuldige bent. Vreemd is maar één ding: soms, als het scherm van haar telefoon zonder antwoord donker wordt, glijdt die glimlach weg.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Linguïst",
+          "Kamer 8"
+        ],
+        "coverAlt": "Nadya zittend op een wasmachine",
+        "facts": [
+          {
+            "label": "Leeftijd",
+            "value": "20"
+          },
+          {
+            "label": "Jaar",
+            "value": "3e jaar, Taalkunde"
+          },
+          {
+            "label": "Kamer",
+            "value": "Nr. 8"
+          },
+          {
+            "label": "Lengte",
+            "value": "167 cm"
+          },
+          {
+            "label": "Rol",
+            "value": "Het spottende schild"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonlijkheid",
+            "paragraphs": [
+              "Een spotter met een schild: ze plaagt als eerste en verandert ongemakkelijkheid in een grap. Als een gesprek te persoonlijk wordt, maakt ze meteen een grap of gebruikt ze kaomoji.",
+              "Koppig loyaal: ze herhaalt Kirills woorden als haar eigen mening en verdedigt hem tegenover iedereen.",
+              "Angstig bij de telefoon: ze controleert het scherm om de paar minuten, antwoordt onmiddellijk en verontschuldigt zich voor een vertraging van drie minuten.",
+              "Heimelijk kwetsbaar: ze ondergaat publieke vernedering in stilte en maakt dan een week lang 'grappen' die gemener zijn dan normaal."
+            ]
+          },
+          {
+            "title": "Uiterlijk",
+            "paragraphs": [
+              "167 cm lang, licht en lenig; lichtbruin haar meestal in twee lage staartjes of een rommelig knotje; grijsgroene ogen, sproetjes op haar neus, glanzende lippenglans.",
+              "Wijde boyfriend-jeans, een oversized hoodie tot halverwege haar dij, sneakers, koptelefoon om haar nek, goedkope armbandjes om beide polsen."
+            ]
+          },
+          {
+            "title": "Achtergrond",
+            "paragraphs": [
+              "Oorspronkelijk uit Rusland, ze verhuisde op jonge leeftijd met haar moeder hierheen; ze leerde de lokale taal in een jaar via memes, streams en muziek.",
+              "In haar eerste jaar werd ze vasthoudend en mooi achtervolgd door Kirill Shtern, 'zoals in een film'. Na een half jaar gaf ze toe en sindsdien gelooft ze dat ze 'de beste heeft'."
+            ]
+          },
+          {
+            "title": "Rol in het verhaal",
+            "paragraphs": [
+              "De schuldige van de ruzie in de gang en een eeuwige bron van spot. Officieel—'een vechtersbaas die geluk heeft dat Kiryusha zich inhield'.",
+              "In feite—de enige persoon met wie ze serieus discussieert, en dat maakt hem interessanter voor haar dan ze toegeeft."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "'Boft jij even, dat ik hem toen tegenhield (¬‿¬)'"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Buurvrouw",
+            "description": "Luid en vrolijk, maar Nadya weet dat ze achter haar staat."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Hoofdmeisje",
+            "type": "Regels",
+            "description": "Handhaaft strikt schema's en avondklok."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atleet",
+            "type": "Kennis",
+            "description": "Nadya gaat soms naar wedstrijden en komt haar tegen in de sportschool."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminist",
+            "type": "Rode vlag",
+            "description": "Rei ziet Kirills toxiciteit duidelijk en probeert Nadya's ogen te openen."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Heks",
+            "type": "Weet te veel",
+            "description": "Mira merkte Nadya's vreemde blikken op haar telefoon op."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Slaperig",
+            "type": "Nachtwezens",
+            "description": "Twee meisjes die na middernacht wakker zijn."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Succubus",
+            "type": "Gevaarlijk spel",
+            "description": "Lily houdt van verlegenheid en ontkenning."
+          }
+        ]
       }
     },
     "group": {

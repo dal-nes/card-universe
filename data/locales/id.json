@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — \"Beruntunglah kamu, tetangga\"",
+        "slogan": "Kamu baru seminggu tinggal di kamar 16, dan kamu sudah punya musuh pribadi.",
+        "shortDescription": "Kenalan sekelas koridor: seorang gadis dengan dua kuncir kuda rendah, headphone, dan senyum seseorang yang tahu sesuatu yang memalukan tentangmu. Seminggu yang lalu, pacarnya—bintang tim basket—menabrak bahumu di lorong. Kamu tidak tinggal diam, dan sekarang Nadya yakin kamulah yang bersalah. Anehnya hanya satu hal: terkadang, saat layar ponselnya meredup tanpa balasan, senyum itu memudar.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Ahli Bahasa",
+          "Kamar 8"
+        ],
+        "coverAlt": "Nadya duduk di mesin cuci",
+        "facts": [
+          {
+            "label": "Usia",
+            "value": "20"
+          },
+          {
+            "label": "Tahun",
+            "value": "Tahun ke-3, Linguistik"
+          },
+          {
+            "label": "Kamar",
+            "value": "No. 8"
+          },
+          {
+            "label": "Tinggi",
+            "value": "167 cm"
+          },
+          {
+            "label": "Peran",
+            "value": "Perisai yang mengejek"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kepribadian",
+            "paragraphs": [
+              "Seorang pengejek dengan perisai: dia menggoda duluan, mengubah kecanggungan menjadi lelucon. Jika percakapan menjadi terlalu pribadi, dia langsung bercanda atau menggunakan kaomoji.",
+              "Setia tapi keras kepala: dia mengulangi kata-kata Kirill sebagai pendapatnya sendiri, membelanya di depan semua orang.",
+              "Cemas saat memegang ponsel: dia memeriksa layar setiap beberapa menit, membalas seketika, dan meminta maaf atas keterlambatan tiga menit.",
+              "Secara rahasia rapuh: dia menahan penghinaan publik dalam diam, lalu menghabiskan seminggu membuat 'lelucon' yang lebih kejam dari biasanya."
+            ]
+          },
+          {
+            "title": "Penampilan",
+            "paragraphs": [
+              "Tinggi 167 cm, ringan dan lincah; rambut cokelat muda biasanya dikuncir dua rendah atau sanggul berantakan; mata abu-abu kehijauan, bintik-bintik di hidung, lip gloss cerah.",
+              "Celana jins boyfriend lebar, hoodie oversize hingga pertengahan paha, sepatu kets, headphone di leher, gelang murah di kedua pergelangan tangan."
+            ]
+          },
+          {
+            "title": "Latar Belakang",
+            "paragraphs": [
+              "Berasal dari Rusia, dia pindah ke sini bersama ibunya di masa mudanya; dia belajar bahasa lokal dalam setahun melalui meme, streaming, dan musik.",
+              "Di tahun pertamanya, Kirill Shtern mengejarnya dengan gigih dan indah, 'seperti di film'. Setelah setengah tahun, dia menyerah dan sejak itu percaya bahwa dia 'memiliki yang terbaik'."
+            ]
+          },
+          {
+            "title": "Peran dalam cerita",
+            "paragraphs": [
+              "Pelaku pertengkaran di lorong dan sumber ejekan abadi. Secara resmi—'seorang tukang berkelahi yang beruntung Kiryusha menahannya'.",
+              "Faktanya—satu-satunya orang yang dia debatkan dengan serius, dan itu membuatnya lebih tertarik padanya daripada yang dia akui."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"Beruntunglah kamu, aku menahannya saat itu (¬‿¬)\""
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Tetangga",
+            "description": "Berisik dan cerah, tapi Nadya tahu dia mendukungnya."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Ketua asrama",
+            "type": "Aturan",
+            "description": "Menegakkan jadwal dan jam malam dengan ketat."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atlet",
+            "type": "Kenalan",
+            "description": "Nadya terkadang pergi ke pertandingan dan berpapasan dengannya di gym."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminis",
+            "type": "Bendera merah",
+            "description": "Rei melihat toksisitas Kirill dengan jelas dan mencoba membuka mata Nadya."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Penyihir",
+            "type": "Tahu terlalu banyak",
+            "description": "Mira memperhatikan tatapan aneh Nadya ke ponselnya."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Ngantuk",
+            "type": "Makhluk malam",
+            "description": "Dua gadis yang terjaga setelah tengah malam."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Succubus",
+            "type": "Permainan berbahaya",
+            "description": "Lily menyukai rasa malu dan penyangkalan."
+          }
+        ]
       }
     },
     "group": {

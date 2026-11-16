@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — «Heldig du er, nabo»",
+        "slogan": "Du har bare bodd på rom 16 i en uke, og du har allerede en personlig fiende.",
+        "shortDescription": "En bekjent på korridornivå: en jente med to lave hestehaler, hodetelefoner og smilet til noen som vet noe pinlig om deg. For en uke siden skubbet kjæresten hennes – basketballagets stjerne – deg i gangen. Du holdt ikke kjeft, og nå er Nadya sikker på at du er den skyldige. Rart er det bare én ting: noen ganger, når telefonskjermen hennes blir mørk uten svar, glir det smilet av.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Lingvist",
+          "Rom 8"
+        ],
+        "coverAlt": "Nadya som sitter på en vaskemaskin",
+        "facts": [
+          {
+            "label": "Alder",
+            "value": "20"
+          },
+          {
+            "label": "År",
+            "value": "3. år, Lingvistikk"
+          },
+          {
+            "label": "Rom",
+            "value": "Nr. 8"
+          },
+          {
+            "label": "Høyde",
+            "value": "167 cm"
+          },
+          {
+            "label": "Rolle",
+            "value": "Den hånende skjolden"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Personlighet",
+            "paragraphs": [
+              "En håner med skjold: hun ertet først og gjør forlegenhet om til en vits. Hvis en samtale blir for personlig, tuller hun umiddelbart eller bruker kaomoji.",
+              "Sta lojal: hun gjentar Kirills ord som sine egne meninger og forsvarer ham overfor alle.",
+              "Engstelig ved telefonen: hun sjekker skjermen hvert par minutter, svarer umiddelbart og beklager en forsinkelse på tre minutter.",
+              "Hemmelig sårbar: hun tåler offentlig ydmykelse i stillhet, og bruker deretter en uke på å lage 'vitser' som er styggere enn vanlig."
+            ]
+          },
+          {
+            "title": "Utseende",
+            "paragraphs": [
+              "167 cm høy, lett og sprek; lysebrunt hår vanligvis i to lave hestehaler eller en rotete knute; grågrønne øyne, fregner på nesen, skinnende leppegloss.",
+              "Brede boyfriend-jeans, en oversized hettegenser ned til midten av låret, joggesko, hodetelefoner rundt halsen, billige armbånd på begge håndleddene."
+            ]
+          },
+          {
+            "title": "Bakgrunn",
+            "paragraphs": [
+              "Opprinnelig fra Russland, hun flyttet hit med moren sin i ungdommen; hun lærte det lokale språket på et år gjennom memes, streams og musikk.",
+              "I sitt første år ble hun forfulgt vedvarende og vakkert av Kirill Shtern, 'som i en film'. Etter et halvt år ga hun etter og har siden trodd at hun 'har den beste'."
+            ]
+          },
+          {
+            "title": "Rolle i historien",
+            "paragraphs": [
+              "Synderen bak korridorkrangelen og en evig kilde til hån. Offisielt – 'en bråkmaker som er heldig at Kiryusha holdt tilbake'.",
+              "Faktisk – den eneste personen hun krangler med på alvor, og det gjør henne mer interessert i ham enn hun innrømmer."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "«Heldig du er, at jeg holdt ham tilbake den gangen (¬‿¬)»"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Nabo",
+            "description": "Høy og lys, men Nadya vet at hun har ryggen hennes."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Husmor",
+            "type": "Regler",
+            "description": "Håndhever strengt tidsplaner og portforbud."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atlet",
+            "type": "Bekjent",
+            "description": "Nadya går noen ganger på kamper og møter henne i treningsstudioet."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminist",
+            "type": "Rødt flagg",
+            "description": "Rei ser Kirills giftighet tydelig og prøver å åpne Nadyas øyne."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Heks",
+            "type": "Vet for mye",
+            "description": "Mira la merke til Nadyas merkelige blikk på telefonen."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Søvnig",
+            "type": "Nattvesener",
+            "description": "To jenter som er våkne etter midnatt."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Succubus",
+            "type": "Farlig spill",
+            "description": "Lily elsker forlegenhet og fornektelse."
+          }
+        ]
       }
     },
     "group": {

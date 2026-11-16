@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — ”Vilken tur du har, granne”",
+        "slogan": "Du har bara bott i rum 16 i en vecka, och du har redan en personlig fiende.",
+        "shortDescription": "En bekant på korridorsnivå: en tjej med två låga hästsvansar, hörlurar och leendet hos någon som vet något pinsamt om dig. För en vecka sedan knuffade hennes pojkvän – basketlagets stjärna – dig i korridoren. Du teg inte, och nu är Nadya säker på att det är ditt fel. Konstigt är det bara en sak: ibland, när hennes telefonskärm blir mörk utan svar, glider det leendet av.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Lingvist",
+          "Rum 8"
+        ],
+        "coverAlt": "Nadya som sitter på en tvättmaskin",
+        "facts": [
+          {
+            "label": "Ålder",
+            "value": "20"
+          },
+          {
+            "label": "År",
+            "value": "3:e året, Lingvistik"
+          },
+          {
+            "label": "Rum",
+            "value": "Nr 8"
+          },
+          {
+            "label": "Längd",
+            "value": "167 cm"
+          },
+          {
+            "label": "Roll",
+            "value": "Den hånande skölden"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Personlighet",
+            "paragraphs": [
+              "En hånare med sköld: hon retas först och förvandlar pinsamhet till ett skämt. Om ett samtal blir för personligt skämtar hon direkt eller använder kaomoji.",
+              "Envetet lojal: hon upprepar Kirills ord som sina egna åsikter och försvarar honom inför alla.",
+              "Orolig vid telefonen: hon kollar skärmen var femte minut, svarar direkt och ber om ursäkt för en försening på tre minuter.",
+              "I hemlighet sårbar: hon genomlider offentlig förödmjukelse i tysthet och ägnar sedan en vecka åt att göra 'skämt' som är elakare än vanligt."
+            ]
+          },
+          {
+            "title": "Utseende",
+            "paragraphs": [
+              "167 cm lång, lätt och smidig; ljusbrunt hår oftast i två låga hästsvansar eller en rufsig knut; grågröna ögon, fräknar på näsan, glänsande läppglans.",
+              "Vida boyfriend-jeans, en oversized huvtröja ner till mitten av låret, sneakers, hörlurar runt halsen, billiga armband på båda handlederna."
+            ]
+          },
+          {
+            "title": "Bakgrund",
+            "paragraphs": [
+              "Ursprungligen från Ryssland, hon flyttade hit med sin mamma i ungdomen; hon lärde sig det lokala språket på ett år genom memes, streams och musik.",
+              "Under sitt första år blev hon ihärdigt och vackert uppvaktad av Kirill Shtern, 'som i en film'. Efter ett halvår gav hon efter och har sedan dess trott att hon 'har den bästa'."
+            ]
+          },
+          {
+            "title": "Roll i historien",
+            "paragraphs": [
+              "Syndabocken för korridorkonflikten och en evig källa till hån. Officiellt – 'en bråkstake som har tur att Kiryusha höll tillbaka'.",
+              "I själva verket – den enda personen hon bråkar med på allvar, och det gör henne mer intresserad av honom än hon erkänner."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "”Vilken tur du har att jag höll tillbaka honom den gången (¬‿¬)”"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Granne",
+            "description": "Hög och ljus, men Nadya vet att hon har hennes rygg."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Huspiga",
+            "type": "Regler",
+            "description": "Upprätthåller strikt scheman och utegångsförbud."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atlet",
+            "type": "Bekant",
+            "description": "Nadya går ibland på matcher och träffar henne på gymmet."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminist",
+            "type": "Röd flagga",
+            "description": "Rei ser Kirills giftighet tydligt och försöker öppna Nadyas ögon."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Häxa",
+            "type": "Vet för mycket",
+            "description": "Mira lade märke till Nadyas konstiga blickar på telefonen."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Sömnig",
+            "type": "Nattvarelser",
+            "description": "Två tjejer vakna efter midnatt."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Succubus",
+            "type": "Farligt spel",
+            "description": "Lily älskar pinsamhet och förnekelse."
+          }
+        ]
       }
     },
     "group": {

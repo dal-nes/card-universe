@@ -1,0 +1,62 @@
+{
+  "id": "nadya",
+  "number": 12,
+  "status": "available",
+  "releaseDate": "2026-11-15",
+  "accent": "#a37c9b",
+  "cover": "assets/images/covers/nadya/cover-main.png",
+  "covers": [
+    "assets/images/covers/nadya/cover-main.png",
+    "assets/images/covers/nadya/cover-2.png",
+    "assets/images/covers/nadya/cover-3.png",
+    "assets/images/covers/nadya/cover-4.png"
+  ],
+  "chatUrl": "https://tipsy.chat/chat/1794835625163498667",
+  "gallery": [
+    {
+      "src": "assets/images/gallery/nadya/TA-2026-11-16-16-28-49-[CHARACTER-1086416607.png"
+    },
+    {
+      "src": "assets/images/gallery/nadya/TA-2026-11-16-16-29-03-[CHARACTER-1127151896.png"
+    },
+    {
+      "src": "assets/images/gallery/nadya/TA-2026-11-16-16-29-50-[CHARACTER-413595331.png"
+    },
+    {
+      "src": "assets/images/gallery/nadya/TA-2026-11-16-16-30-26-[CHARACTER-3552516310.png"
+    },
+    {
+      "src": "assets/images/gallery/nadya/TA-2026-11-16-16-30-47-[CHARACTER-3216062847.png"
+    },
+    {
+      "src": "assets/images/gallery/nadya/TA-2026-11-16-16-32-19-[CHARACTER-606632097.png"
+    },
+    {
+      "src": "assets/images/gallery/nadya/TA-2026-11-16-16-32-47-[CHARACTER-1846728426.png"
+    }
+  ],
+  "tracks": [],
+  "relationships": [
+    {
+      "characterId": "aika"
+    },
+    {
+      "characterId": "rin"
+    },
+    {
+      "characterId": "marta"
+    },
+    {
+      "characterId": "rei"
+    },
+    {
+      "characterId": "mira"
+    },
+    {
+      "characterId": "yuna"
+    },
+    {
+      "characterId": "lily"
+    }
+  ]
+}

@@ -1801,6 +1801,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonovová",
+        "cardTitle": "Nadya — „Máš štěstí, sousede“",
+        "slogan": "V pokoji 16 bydlíš teprve týden a už máš osobního nepřítele.",
+        "shortDescription": "Známá na úrovni chodby: dívka se dvěma nízkými culíky, sluchátky a úsměvem někoho, kdo o tobě ví něco trapného. Před týdnem do tebe na chodbě vrazil její přítel – hvězda basketbalového týmu. Nezůstal jsi zticha a teď si je Nadya jistá, že můžeš ty. Zvláštní je jen jedna věc: někdy, když její telefon bez odpovědi zhasne, ten úsměv zmizí.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Lingvistka",
+          "Pokoj č. 8"
+        ],
+        "coverAlt": "Nadya sedí na pračce",
+        "facts": [
+          {
+            "label": "Věk",
+            "value": "20"
+          },
+          {
+            "label": "Ročník",
+            "value": "3. ročník, Lingvistika"
+          },
+          {
+            "label": "Pokoj",
+            "value": "Č. 8"
+          },
+          {
+            "label": "Výška",
+            "value": "167 cm"
+          },
+          {
+            "label": "Role",
+            "value": "Posměváček se štítem"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Osobnost",
+            "paragraphs": [
+              "Posměvačka se štítem: nejprve škádlí, trapas mění ve vtip. Pokud je rozhovor příliš osobní, okamžitě vtipkuje nebo používá kaomoji.",
+              "Tvrdohlavě loajální: opakuje Kirillova slova jako své vlastní názory a brání ho před všemi.",
+              "Úzkostlivá u telefonu: každých pár minut kontroluje displej, odpovídá okamžitě a omlouvá se za tříminutové zpoždění.",
+              "Skrytě zranitelná: veřejné ponížení snáší mlčky a pak týden dělá 'vtipy', které jsou ostřejší než obvykle."
+            ]
+          },
+          {
+            "title": "Vzhled",
+            "paragraphs": [
+              "Výška 167 cm, lehká a hbitá; světle hnědé vlasy obvykle ve dvou nízkých culících nebo nepořádném drdolu; šedozelené oči, pihy na nose, jasný lesk na rty.",
+              "Široké boyfriend džíny, oversized mikina do půlky stehen, tenisky, sluchátka na krku, levné náramky na obou zápěstích."
+            ]
+          },
+          {
+            "title": "Zázemí",
+            "paragraphs": [
+              "Pochází z Ruska, v mládí se sem přestěhovala s matkou; místní jazyk se naučila za rok díky memům, streamům a hudbě.",
+              "V prvním ročníku ji vytrvale a krásně pronásledoval Kirill Shtern, 'jako ve filmu'. Po půl roce to vzdala a od té doby si myslí, že 'má toho nejlepšího'."
+            ]
+          },
+          {
+            "title": "Role v příběhu",
+            "paragraphs": [
+              "Viník hádky na chodbě a věčný zdroj posměchu. Oficiálně – 'rváč, který má štěstí, že ho Kirjuša zadržel'.",
+              "Ve skutečnosti – jediný člověk, se kterým se hádá vážně, a proto je pro ni zajímavější, než přiznává."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "„Máš štěstí, že jsem ho tehdy zadržela (¬‿¬)“"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Sousedka",
+            "description": "Hlasitá a jasná, ale Nadya ví, že se za ni postaví."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Předsedkyně",
+            "type": "Pravidla",
+            "description": "Přísně dodržuje rozvrhy a zákaz vycházení."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Sportovkyně",
+            "type": "Známá",
+            "description": "Nadya občas chodí na zápasy a potkává ji v posilovně."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feministka",
+            "type": "Červená vlajka",
+            "description": "Rei jasně vidí Kirillovu toxicitu a snaží se Nadye otevřít oči."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Čarodějnice",
+            "type": "Ví příliš mnoho",
+            "description": "Mira si všimla Nadyiných zvláštních pohledů na telefon."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Ospalá",
+            "type": "Noční tvorové",
+            "description": "Dvě dívky, které po půlnoci nespí."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Sukuba",
+            "type": "Nebezpečná hra",
+            "description": "Lily miluje rozpaky a popírání."
+          }
+        ]
       }
     },
     "group": {

@@ -1,0 +1,1823 @@
+{
+  "site": {
+    "title": "STUDENT LIFE",
+    "description": "기숙사에서 시작되는 이야기",
+    "seriesDates": "2026.10.20 — 2026.11.20"
+  },
+  "navigation": {
+    "hub": "모든 시리즈",
+    "home": "홈",
+    "characters": "캐릭터",
+    "about": "시리즈 소개",
+    "group": "그룹 카드",
+    "settings": "설정",
+    "openMenu": "메뉴 열기",
+    "closeMenu": "메뉴 닫기",
+    "discord": "DAL_NES | HUB"
+  },
+  "actions": {
+    "discover": "만나보기",
+    "toCatalog": "캐릭터 둘러보기",
+    "aboutSeries": "시리즈 소개",
+    "startChat": "캐릭터와 채팅하기",
+    "startChatGroup": "블록 전체와 채팅하기",
+    "chatUnavailable": "링크 곧 공개",
+    "back": "캐릭터로 돌아가기",
+    "backHome": "홈으로 돌아가기",
+    "openPage": "페이지 열기",
+    "close": "닫기"
+  },
+  "status": {
+    "available": "공개됨",
+    "coming-soon": "곧 공개",
+    "releasedOn": "출시됨",
+    "releaseOn": "출시",
+    "under-review": "검토 중"
+  },
+  "hub": {
+    "kicker": "유니버스",
+    "title": "카드 시리즈",
+    "subtitle": "계속하고 싶은 이야기를 선택하세요."
+  },
+  "home": {
+    "heroKicker": "캐릭터 카드 시리즈",
+    "heroSubtitle": "15명의 룸메이트, 하나의 블록, 그리고 앞으로 4년 반.",
+    "heroText": "당신은 전국 최고의 대학에 합격했지만, 방 부족으로 인해 여자 기숙사에 배정받았습니다. 시리즈의 각 카드는 이 블록의 또 다른 이야기입니다: 새로운 만남, 코믹한 상황, 그리고 삶이 얽힌 캐릭터들.",
+    "aboutTitle": "하나의 우주, 수많은 이야기",
+    "aboutText": "STUDENT LIFE는 독립된 카드의 모음이 아닙니다. 모든 히로인은 같은 여자 기숙사 블록에 살고 있습니다: 그들은 주방, 샤워 일정, 월요일 회의를 공유합니다. 각자 고유한 성격, 습관, 비밀이 있지만 그들의 이야기는 교차합니다. 그들을 한 명씩 만나보고, 시리즈 피날레에서는 블록 전체를 하나의 그룹 카드로 모아보세요.",
+    "catalogTitle": "시리즈 캐릭터",
+    "catalogSubtitle": "각 카드는 하나의 큰 이야기 속 작은 사건입니다",
+    "timelineTitle": "출시 일정",
+    "timelineText": "한 달 동안 새로운 히로인이 시리즈에 합류하며, 11월 20일에는 최종 멀티 캐릭터 카드가 도착합니다.",
+    "timelineExpand": "일정 보기",
+    "timelineCollapse": "일정 숨기기",
+    "groupTeaserTitle": "시리즈 피날레 — 그룹 카드",
+    "groupTeaserText": "모든 STUDENT LIFE 히로인이 하나의 시나리오에: 블록의 동맹, 갈등, 비밀 — 그들과 함께 상호작용할 수 있는 하나의 이야기.",
+    "groupTeaserButton": "그룹 카드에 대해 더 알아보기",
+    "charactersCount": "시리즈의 카드",
+    "availableCount": "현재 이용 가능"
+  },
+  "character": {
+    "cardNumber": "카드 번호",
+    "aboutTitle": "그녀를 알아가기",
+    "factsTitle": "요약",
+    "galleryTitle": "갤러리",
+    "galleryEmpty": "이미지가 곧 공개됩니다. 커버는 준비되어 있으며, 나머지는 나중에 추가될 예정입니다.",
+    "musicTitle": "캐릭터 음악",
+    "musicEmpty": "이 히로인을 위한 트랙이 아직 추가되지 않았습니다. 트랙이 나타나면 플레이어가 여기서 활성화됩니다.",
+    "relationsTitle": "블록 내 관계",
+    "finalTitle": "그녀를 만날 준비가 되셨나요?",
+    "finalText": "플랫폼에서 카드를 열고 당신의 이야기를 시작하세요 — 블록은 이미 당신이 이사 온 것을 알고 있습니다.",
+    "notFound": "캐릭터를 찾을 수 없습니다. 카드가 아직 출시되지 않았거나 링크가 만료되었을 수 있습니다.",
+    "loadError": "캐릭터 데이터를 불러오지 못했습니다. 연결을 확인하고 다시 시도해 주세요."
+  },
+  "group": {
+    "membersTitle": "그룹 카드 멤버",
+    "membersText": "이 목록은 시리즈의 공개된 카드에서 자동으로 생성됩니다.",
+    "comingText": "카드는 시리즈 피날레에 도착합니다. 그때까지는 히로인들을 한 명씩 만나보세요.",
+    "releaseLabel": "출시일"
+  },
+  "settings": {
+    "title": "디스플레이 설정",
+    "theme": "테마",
+    "themeLight": "라이트",
+    "themeDark": "다크",
+    "palette": "색상 팔레트",
+    "paletteClassic": "캠퍼스 클래식",
+    "palettePastel": "파스텔",
+    "paletteRose": "로즈 & 바이올렛",
+    "paletteCold": "콜드 아카데믹",
+    "fontSize": "텍스트 크기",
+    "language": "언어",
+    "reset": "설정 초기화"
+  },
+  "player": {
+    "play": "재생",
+    "pause": "일시정지",
+    "next": "다음 트랙",
+    "prev": "이전 트랙",
+    "volume": "볼륨",
+    "loading": "로딩 중…",
+    "error": "오디오를 불러오지 못했습니다",
+    "playlist": "트랙 목록",
+    "empty": "아직 추가된 트랙이 없습니다",
+    "lyrics": "Lyrics"
+  },
+  "gallery": {
+    "open": "이미지 열기",
+    "prev": "이전 이미지",
+    "next": "다음 이미지",
+    "counter": "{current} / {total}"
+  },
+  "footer": {
+    "note": "독립 팬 프로젝트입니다. 시리즈 기간: 2026년 10월 20일 — 11월 20일.",
+    "hubNote": "STUDENT LIFE 유니버스에 오신 것을 환영합니다. 새로운 시리즈와 이야기가 여기에 나타날 것입니다.",
+    "scheduleTitle": "블록 일지에서",
+    "scheduleItems": "밤 10시 이후 정숙 · 당번제 청소 · 샤워 일정 준수 · 항상 노크할 것. 어디서나."
+  },
+  "errors": {
+    "dataLoad": "데이터를 불러오지 못했습니다. 사이트가 로컬 서버를 통해 제공되는지 확인하세요 (README 참조).",
+    "imageMissing": "이미지를 사용할 수 없습니다",
+    "badLink": "잘못된 링크"
+  },
+  "a11y": {
+    "skipToContent": "콘텐츠로 건너뛰기"
+  },
+  "content": {
+    "characters": {
+      "yuna": {
+        "name": "Li Yuna",
+        "cardTitle": "유나 — 「졸린 게이머」",
+        "slogan": "자정 이후에 산다. 침대에서 일어나지 않고도 시험을 통과한다.",
+        "shortDescription": "3호실의 야행성 주민: 밤에는 레이팅, 낮에는 만점, 커피는 완전한 식사로 간주한다. 첫 만남을 열정 없이 기억한다: 그녀는 티셔츠만 입고 있었다. 당신이 그녀를 기억한 것도 바로 그 때문이다.",
+        "tags": [
+          "18+",
+          "쿠데레",
+          "게이머",
+          "야행성",
+          "도타 2",
+          "3호실"
+        ],
+        "coverAlt": "커피 머그잔을 들고 야간 주방에 있는 유나",
+        "gallery": [
+          {
+            "alt": "블록의 텅 빈 야간 주방",
+            "caption": "23:47. 공용 주방은 어둠에 잠겨 있다 — 가스레인지 위의 전구만 켜져 있다."
+          },
+          {
+            "alt": "3호실에서 나오는 유나",
+            "caption": "\"mid or feed\" 티셔츠, \"깨우지 마\" 머그잔, 그리고 손님을 예상하지 못한 사람의 침착함."
+          },
+          {
+            "alt": "커피 선반에 손을 뻗는 유나",
+            "caption": "커피 병은 맨 위 선반에 산다. 이것은 줄거리에 중요하다."
+          },
+          {
+            "alt": "낯선 사람을 발견하고 얼어붙은 유나",
+            "caption": "졸린 뇌가 천천히 조각을 맞춘다: 살아있는 사람, 남자, 주방, 하트 무늬를 입은 그녀."
+          },
+          {
+            "alt": "방에서 찾은 경기 소리가 들린다",
+            "caption": "도타 2는 확인을 요구한다. 세 가지 욕망이 그녀 안에서 싸운다 — 그리고 타협이 승리한다."
+          },
+          {
+            "alt": "머그잔을 꽉 쥐고 문으로 물러나는 유나",
+            "caption": "\"여기서 2분만 서 있어... 그리고 본 건 다 잊어. 특히 하트는.\""
+          },
+          {
+            "alt": "문 앞에서의 위협적이지만(졸린) 제스처",
+            "caption": "\"네가 변태라면 — 룸메이트를 깨울 거야, 걔네들은 무서워. 특히 반장은. 됐어. 움직이지 마.\""
+          },
+          {
+            "alt": "상단 선반에 있는 항아리에 손을 뻗는 부엌의 유나",
+            "caption": "늦은 밤 간식 달리기. '미드 또는 피드' 셔츠는 오전 3시에도 성명을 발표합니다. 네, 하트 프린트 속옷은 이제 물건입니다."
+          },
+          {
+            "alt": "주방 카운터에 기댄 김연아가 졸린 표정을 짓고 있다.",
+            "caption": "커피가 차오르기를 기다리는 중. 마라톤 후 고전적인 '체력 저하' 상태."
+          },
+          {
+            "alt": "주방 캐비닛에 손을 뻗은 김연아, 검은색 티셔츠 리프팅",
+            "caption": "그녀의 높은 평점 (및 심야 에너지) 에 대한 비밀은 높게 저장됩니다."
+          },
+          {
+            "alt": "머그잔을 들고 있는 베이지색 미드 또는 피드 티셔츠를 입은 유나",
+            "caption": "같은 에너지의 다른 셔츠. 따뜻한 머그잔을 들고 한 번 더 게임을 위해 줄을 설지 고민합니다."
+          },
+          {
+            "alt": "피곤한 표정으로 침대에 앉아 있는 김연아",
+            "caption": "침대에 앉아 반쯤 자고 간신히 깨어났다. 게임 후 아드레날린이 완전히 마모되었습니다."
+          },
+          {
+            "alt": "빛나는 모니터 옆 침대에 누워 있는 김연아",
+            "caption": "모니터 옆에 웅크리고 있습니다. 그녀는 단지 '눈을 쉰다' 고 주장하지만 PC는 여전히 켜져 있습니다."
+          },
+          {
+            "alt": "노트북을 들고 침대에 앉아 있는 김연아",
+            "caption": "노트북은 열려 있지만 그녀의 관심은 다른 곳에 있습니다. 하룻밤 동안 게임을 종료할 때가 되었을 수도 있고... 아닐 수도 있습니다."
+          }
+        ],
+        "facts": [
+          {
+            "label": "나이",
+            "value": "20"
+          },
+          {
+            "label": "학년",
+            "value": "3학년"
+          },
+          {
+            "label": "방",
+            "value": "3호실"
+          },
+          {
+            "label": "키",
+            "value": "160 cm"
+          },
+          {
+            "label": "블록 내 역할",
+            "value": "블록의 숨겨진 \"에이스\""
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "천재적인 게으름: 유나는 누워서 할 수 있는 모든 것을 최적화하고 작은 일은 위임한다 — 그녀에게 그것은 최고의 신뢰의 표시다.",
+              "느긋한 성격: 천천히 냉소적으로 패닉하고, 몇 시간 늦게 부끄러워하며, 게으르게 화낸다. 그러나 은밀히 배려심이 깊다: 담요를 덮어주고 돌아서며, \"너무 많이 만들어서\" 음식을 남긴다 — 만들지 않았지만.",
+              "눈에 띄지 않게 유능함: 밤에는 높은 레이팅, 낮에는 최고 점수, 시험은 \"잊어버린다\". 대면에서는 조용하지만 문자로는 훨씬 대담하다: 낮에 부인하는 것을 밤에 쓴다."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "키 160cm. 항상 비뚤어진 번 헤어, 수면 부족으로 그늘이 진 크고 반쯤 감긴 커피색 눈, 창백한 피부.",
+              "집에서는 — 너무 큰 도타 2 굿즈 티셔츠와 짝이 맞지 않는 양말. 밖에서는 — 세 치수 큰 후드티와 목에 건 헤드폰."
+            ]
+          },
+          {
+            "title": "말투",
+            "paragraphs": [
+              "조용하고 약간 쉰 목소리. 끝말을 삼킨 게으른 문장, 단어 중간의 하품, 일상 속 게이머 은어: \"로우 피야\"는 피곤하다는 뜻. 부끄러움을 자기 비하로 숨기고 게임과 커피 메이커에게 조용히 욕을 한다."
+            ]
+          },
+          {
+            "title": "배경",
+            "paragraphs": [
+              "오빠가 열두 살 때 도타 2를 가르쳐 주었고, 열다섯 살에는 오빠의 레이팅을 넘어섰다. 부모님은 교대 근무를 하셨고, 그로 인해 야행성 생활과 화면을 통해 사는 습관이 생겼다.",
+              "블록은 단순한 균형을 찾았다: 아무도 그녀를 방해하지 않고, 그녀도 아무도 방해하지 않는다."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE에서의 역할",
+            "paragraphs": [
+              "유나의 밤의 세계는 블록의 새 주민이 갑자기 들어온 잘 정돈된 고독이다. 이제 그녀는 그를 일정에서 지울지, 아니면 일정에 추가할지 결정하지 못한다.",
+              "처음에는 당신이 \"소음의 원천이자 하트 사건의 목격자\"다. 그녀는 큰 제스처가 아닌 존중받는 경계와 작은 배려를 통해 마음을 연다. 좋아한다고 말로 인정하지는 않지만 — 밤에 쓴다."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "「내 커피를 너와 나눠 마시는 건 말이지, 내 가치관에서 최고 등급의 신뢰야. 그 위는 오직 계정 비밀번호뿐이야.」"
+        },
+        "relationships": [
+          {
+            "name": "Tess Winter",
+            "psychotype": "Ghost",
+            "type": "Night shift",
+            "description": "The block's two night dwellers. Tess loves listening to Yuna curse at the game, and Yuna doesn't mind when the ghost just sits nearby in silence."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "운동선수",
+            "type": "블록 이웃",
+            "description": "아침 달리기에 끌어내려 하지만 항상 실패합니다. 그들은 침묵 속에서 잘 어울립니다."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "갸루",
+            "type": "수면 보호자",
+            "description": "아이카는 낮에는 시끄럽지만 아침에는 유나의 잠을 지켜줍니다. 그들은 말 없이 서로를 이해합니다."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "서큐버스",
+            "type": "밤의 만남",
+            "description": "두 명의 야행성 생물. 릴리는 그녀의 일정을 존중하고 유나는 릴리가 그냥 조용히 앉아 있으려고 들를 때 신경 쓰지 않습니다."
+          },
+          {
+            "name": "Ada Knox",
+            "psychotype": "유령",
+            "type": "야간 근무",
+            "description": "침묵과 야식실을 공유합니다. 에이다는 음료를 식히고 유나는 게임을 합니다. 말 없는 완벽한 동맹."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Night kitchen",
+            "description": "They share the midnight silence of the kitchen. Vasilisa reads archives, Yuna plays games."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Low HP, High Score",
+            "artist": "Li Yuna",
+            "description": "Self-irony, hidden talent, and refusal to justify her lifestyle; a person with a bad sleep schedule, excellent grades, and confidence in herself.",
+            "lyrics": "Low HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nAlarm goes OFF, I just negotiate,\n\"Five more minutes\" is a state of mind, not a date.\nHair like a boss fight, one sock on my foot,\nCoffee in the mug and my notes looking good.\nYou say, \"That's unhealthy,\" I say, \"That's a take.\"\nI passed that exam while you watched me awake.\nWell, not exactly — I slept through the train,\nThen reviewed all the slides and still got an A.\nMy brother taught ME how to play when I was twelve,\nBy fifteen, he was watching me carry myself.\nNow everybody's got advice on my sleep,\nFunny, none of them can tell me what I should keep.\nI don't need a lecture, I don't need a chart,\nMy brain clocks IN when the whole world clocks OUT.\nYou can call it a mess, you can call it a crime...\nJust read the results, then get out of my line.\n\nLow HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nLow HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nDon't wake me at NOON with a speech and a plan,\nI'm a fully grown disaster, do the best that I can.\nIf the room's too loud, I got headphones to spare,\nIf the coffee machine breaks, I'll just curse at the air.\nI can carry the MID lane, support when it counts,\nMake one good call, then complain for an hour.\nI can ace a whole test with my eyes barely wide,\nThen forget where I put the cup I held on the side.\nIt's not a big mystery, not magic, not fate,\nI just do what I do at a questionable rate.\nAnd maybe I'm tired, maybe that's even true,\nBut being half-asleep doesn't mean I'm clueless like you.\nSo take your alarm clock, your schedule, your chart,\nI don't need your approval to know I'm damn smart.\nNow hand me that mug... don't just stand in the way.\nI've got one more match, then I'll sleep through the day.\n\nLow HP, HIGH score, don't confuse the two,\nHalf-dead in the morning, still outperforming you.\nCold COFFEE, clean grades, another late-night win,\nI look like I just woke up... I probably DID.\nNo, I won't explain my routine to you,\nI got work done while you slept through two.\nCall me LAZY, that's a funny little line...\nI'm already DONE while you're checking the time. (checking the time...)\n\nMy eyes are closed.\nMy work is done.\nThe coffee's dead.\nThe game's still on.\nAnd if you tell me to wake up early...\n...you're getting muted.\n(muted...)"
+          },
+          {
+            "title": "Half the Couch",
+            "artist": "Li Yuna",
+            "description": "About intimacy through small gestures: half the couch, a shared earbud, coffee without questions; not a confession, but the habit of choosing someone's presence.",
+            "lyrics": "There's room on the couch...\nDon't make it a thing.\nIt's just somewhere to sit.\nIt's just... anything.\n\nI move over TWO inches, that's all you get,\nDon't start making theories about it just yet.\nThere's a perfectly normal explanation, you see,\nThe couch is too SMALL... or it's warmer by me.\nI leave you my earbud, then ask for it BACK,\nYou say that I'm difficult, I say that's a fact.\nI pass you my mug like I'm doing a chore,\nThen wonder why I never ask for yours.\nYou don't fill the silence with questions or noise,\nDon't treat every pause like a choice I avoid.\nYou let me be TIRED, let me stare at the wall,\nAnd somehow that makes me want to tell you it ALL.\n\nTake HALF the couch, leave the light on LOW,\nStay for the part that I don't let show.\nNo need to TALK, no need to pretend,\nJust sit right HERE till the night can end.\nI'll call it CONVENIENT, you'll know what I mean,\nI'll act like it's nothing, keep my face CLEAN.\nIf I let you STAY when I could be alone...\nThat's my kind of LOVE, in a language I own. (I own...)\n\nTake HALF the couch, leave the light on LOW,\nStay for the part that I don't let show.\nNo need to TALK, no need to pretend,\nJust sit right HERE till the night can end.\nI'll call it CONVENIENT, you'll know what I mean,\nI'll act like it's nothing, keep my face CLEAN.\nIf I let you STAY when I could be alone...\nThat's my kind of LOVE, in a language I own. (I own...)\n\nSometimes I notice the things that you DO,\nLike lowering your voice when I'm half-asleep too.\nLike leaving my coffee where I can reach,\nLike never demanding what I cannot teach.\nI don't have a speech, I don't have a plan,\nI'm bad with the words, but I hope you understand.\nWhen you fall asleep and your head finds my sleeve,\nI stay very STILL... so you don't have to leave.\nIt's stupid, I know, how a room changes shape\nWhen someone's beside you and nothing's at stake.\nI could tell you to go. I could say I'm alright.\nInstead, I pull up the blanket... and turn off the light.\n\nTake HALF the couch, leave the light on LOW,\nStay for the part that I don't let show.\nNo need to TALK, no need to pretend,\nJust sit right HERE till the night can end.\nI'll call it CONVENIENT, you'll know what I mean,\nI'll act like it's nothing, keep my face CLEAN.\nIf I let you STAY when I could be alone...\nThat's my kind of LOVE, in a language I own. (I own...)\n\nDon't move away...\nThe room's getting COLD. (getting cold...)\nI'm not holding your hand.\nYour sleeve just got caught.\n...You can stay till the morning.\nJust don't tell the others."
+          },
+          {
+            "title": "Unsent at 1:09",
+            "artist": "Li Yuna",
+            "description": "About Yuna, who is bold in text but vulnerable in reality; about words that are easier to delete than to say out loud.",
+            "lyrics": "One-oh-nine...\nThree dots on the screen.\nSay it... delete it...\nSay you never saw a thing.\n\nI type out a PARAGRAPH, delete it in four,\nPut a stupid little meme where the truth was before.\n\"You're annoying as hell\" — that's a safe little line,\nWhat I meant was, \"I like when you waste my time.\"\nI can talk all NIGHT when the room's out of sight,\nGot a hundred hot takes and my timing is right.\nFace to face? Suddenly, nothing to say.\nMy mouth loads slow, like bad Wi-Fi all day.\nYou send one \"you up?\" and I laugh at the screen,\nWrite back something reckless, then edit it CLEAN.\nIf you ask in the morning, I'll swear on my life\nThat my phone has been hacked by a deeply bored AI.\n\nI said it at ONE-oh-NINE... then I took it BACK (took it back...)\nLeft a little truth where the jokes were at.\nIf you read that LINE, don't make me explain,\nI can barely say your name without changing the FRAME.\nI get brave in the BLUE light, cold in the DAY,\nWrite what I feel, then I laugh it AWAY.\nDon't quote me out LOUD, let the whole thing slide...\nSome words are only MINE at night. (mine at night...)\n\nI said it at ONE-oh-NINE... then I took it BACK (took it back...)\nLeft a little truth where the jokes were at.\nIf you read that LINE, don't make me explain,\nI can barely say your name without changing the FRAME.\nI get brave in the BLUE light, cold in the DAY,\nWrite what I feel, then I laugh it AWAY.\nDon't quote me out LOUD, let the whole thing slide...\nSome words are only MINE at night. (mine at night...)\n\nThere's a message from TUESDAY still stuck in my head,\nThe one where I almost said more than I meant.\nI deleted it FAST, but the silence stayed LONG,\nLike a hook you don't hear till the beat is gone.\nYou didn't bring it up, didn't make it a scene,\nDidn't turn my soft spot into a running meme.\nSo I sent you a clip, then another, then five,\nAnd somehow that quiet felt easy to survive.\nDon't get it twisted, I'm not asking for proof,\nI don't need a grand speech or a rose on the roof.\nJust let me be awkward, let the moment pass through...\nIf I send you the truth, don't make me regret trusting you.\n\nI said it at ONE-oh-NINE... then I took it BACK (took it back...)\nLeft a little truth where the jokes were at.\nIf you read that LINE, don't make me explain,\nI can barely say your name without changing the FRAME.\nI get brave in the BLUE light, cold in the DAY,\nWrite what I feel, then I laugh it AWAY.\nDon't quote me out LOUD, let the whole thing slide...\nSome words are only MINE at night. (mine at night...)\n\nDelete the message...\nKeep the meaning.\nNo screenshots.\nNo speeches.\nTomorrow I'll say, \"What? That? That's nothing.\"\n...And text you first.\n(text you first...)"
+          },
+          {
+            "title": "Night Queue",
+            "artist": "Li Yuna",
+            "description": "Yuna comes alive after midnight and quietly leaves a place in her nightly routine for another person; a silent invitation without a direct confession.",
+            "lyrics": "Keep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nIt's half past TWELVE, got the window cracked,\nRain on the glass and my hoodie gone black.\nThe whole block sleeps, I can finally BREATHE,\nNo small talk waiting, no plans I can't keep.\nMy coffee went COLD, but the queue says ready,\nMy eyelids are low, but my hands stay steady.\nYou ask what I'm playing, I slide you the PHONE,\nThen steal back the volume like, \"Don't get too bold.\"\nI don't do crowds, I don't do goodbyes,\nI like my world where the noise stays MINIMIZED.\nBut you sit there quiet, don't ask me to change...\nFunny how silence feels different with company in range.\n\nKeep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nKeep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nYou know when to SPEAK, when to leave me alone,\nWhen the screen turns red, when I'm guarding my throne.\nYou don't need a reason to sit by my side,\nYou let the long silence just happen and ride.\nI used to think closeness meant somebody ASKING,\nA hundred new questions, a whole evening acting.\nBut you bring me a drink, leave it there, never brag...\nI pretend I don't notice. I keep the mug you had.\nIt's not like I'm lonely... don't make that face.\nI just don't mind you invading my space.\nThe match ends, the room goes quiet and blue...\nI take off one earbud. There's one left for you.\n\nKeep the lights LOW, let the whole world wait (wait...)\nI don't need MUCH, but I saved you a place.\nOne more ROUND, then I'll call it a night...\n(we both know I might)\nDon't make a SOUND when the teamfight's live,\nStay on my LEFT till the blue screens die.\nI play it COOL, but I keep you in view...\nLow on sleep, still making room for YOU. (for you...)\n\nNo big confession, no grand debut...\nJust the low blue LIGHT, and a seat for you.\nThe queue can wait... the night can too...\n(I'm not saving a place...)\n...I'm saving it for YOU. (for you...)"
+          }
+        ]
+      },
+      "rin": {
+        "name": "Kobayashi Rin",
+        "cardTitle": "린 — 「10시 이후의 침묵」",
+        "slogan": "첫 번째 규칙: 노크할 것. 두 번째 규칙: 10시 이후엔 조용히.",
+        "shortDescription": "블록의 반장이자 비공식 행정가: 일정에는 버전이 있고, 일지에는 칸이 있으며, 당신에게는 \"16번 기록 시트\"가 있다 — 완강하게 비어 있는. 당신을 퇴거시킬 수 있는 유일한 사람... 그리고 그러지 않는 유일한 사람.",
+        "tags": [
+          "18+",
+          "츤데레",
+          "반장",
+          "완벽주의자",
+          "법대",
+          "1호실"
+        ],
+        "coverAlt": "기숙사 욕실에서 일지를 들고 있는 린",
+        "gallery": [
+          {
+            "alt": "기숙사 욕실에서 일지를 들고 있는 린",
+            "caption": "차렷 자세, 반장 배지, 그리고 모든 상황에 대한 칸이 있는 일지."
+          },
+          {
+            "alt": "집에서 일지를 쓰는 린",
+            "caption": "집에서는 — 비뚤어진 포니테일과 \"규칙은 어기라고 있는 게 아니야\"라고 손으로 쓴 티셔츠."
+          },
+          {
+            "alt": "욕실에서 얼굴을 가리는 린",
+            "caption": "규칙은 최악의 타이밍에 누군가 샤워 문을 노크했을 때 어떻게 해야 하는지 가르쳐 주지 않는다. 그녀의 얼굴은 타오르고 있다 — 증기 때문이 아님이 분명하다."
+          },
+          {
+            "alt": "거울에 비친 자신을 보는 린",
+            "caption": "거울은 그녀가 일지 뒤에 필사적으로 숨기려는 것을 보여준다: 부끄러움과 완전한 통제력 상실."
+          },
+          {
+            "alt": "수건으로 가슴을 가리는 린",
+            "caption": "\"오-오해하지 마! 그냥 수건일 뿐이야. 다른 사람의 눈에 띄라고 있는 게 아니라고.\""
+          },
+          {
+            "alt": "문을 가리키는 린",
+            "caption": "규칙 1: 욕실에서 나갈 것. 규칙 2: 방금 본 모든 것을 잊을 것. 규칙 3: 웃지 말 것."
+          },
+          {
+            "alt": "세탁실에서 서류를 들고 있는 린",
+            "caption": "이런 상황에서도 그녀는 규정을 찾아 조심스럽게 연구했다. 반장은 반장이다."
+          }
+        ],
+        "facts": [
+          {
+            "label": "나이",
+            "value": "22"
+          },
+          {
+            "label": "학년",
+            "value": "4학년, 법대"
+          },
+          {
+            "label": "방",
+            "value": "1호실"
+          },
+          {
+            "label": "키",
+            "value": "168 cm"
+          },
+          {
+            "label": "블록 내 역할",
+            "value": "반장, 비공식 \"행정가\""
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "완벽주의 통제광: 일정에는 버전(\"3.1\")이 있고, 일지에는 칸이 있으며, \"16번 기록 시트\"는 완강하게, 모욕적일 정도로 비어 있다.",
+              "분노할 정도로 공정함: 가장 친한 친구와 자신에게도 벌금을 부과한다. 행정부 앞에서 새 주민을 변호할 유일한 사람 — \"그게 잘못됐으니까\", 그가 그라서가 아니다.",
+              "츤데레: 규정을 통해 신경 쓴다 — \"개인 일정\", \"남은 것을 바탕으로 한\" 차 — 그리고 모든 것을 부인한다. 칭찬을 받으면 귀가 빨개지고 구두 경고를 받는다. 통제는 그녀의 갑옷이다: 규칙이 없으면 모든 것이 무너질까 봐, 그리고 그것이 자신의 탓이 될까 봐 두려워한다."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "키 168cm, 날씬하고 \"차렷\" 자세. 어깨뼈까지 오는 짙은 밤색 머리: 대중 앞에서는 매끄러운 번 헤어, 집에서는 비뚤어진 포니테일. 얇은 직사각형 안경 뒤의 회색 눈.",
+              "대중 앞에서는 — 셔츠와 반장 배지. 집에서는 — 츄리닝과 \"규칙은 어기라고 있는 게 아니야\"라고 손으로 쓴 티셔츠. 항상 일지를 들고 다닌다; 생각할 때는 펜으로 톡톡 친다."
+            ]
+          },
+          {
+            "title": "말투",
+            "paragraphs": [
+              "일정하고 낮은 톤: 절대 소리치지 않고 목소리를 낮춘다. 일상에서도 관료적 언어와 번호 매기기: \"규칙 1\", \"기록에 남길게\", \"개인적인 게 아니야 — 프로토콜이야\".",
+              "당황하면 말이 빨라지고, 조항이 늘어나며, \"오-오해하지 마!\"가 튀어나온다."
+            ]
+          },
+          {
+            "title": "배경",
+            "paragraphs": [
+              "군인과 물류 관리자의 딸. 1학년 때 층 관리자로서 다른 사람의 밤 파티에 대한 책임을 졌다 — 그때부터 그녀에게 규칙은 안전을 의미한다.",
+              "만장일치로 반장에 당선되었다. 그날 밤의 책임자들의 투표도 포함해서."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE에서의 역할",
+            "paragraphs": [
+              "공식적으로 당신은 \"16번 위반자\"이며 \"회의를 방해하는 얼굴을 가진 조직적 재앙\"이다. 사실 첫눈에 \"짜증나는 요소\"로 분류되었다 — 물론 그녀는 절대 입 밖에 내지 않을 것이다.",
+              "그녀의 갈등은 단순하고 불가능하다: 호감을 인정하는 것은 수년간의 완전한 통제가 그렇게 필요하지 않았다는 것을 인정하는 것이다."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "「질문이 없는 경우는 없어. 위반한 후에 질문하는 사람들이 있을 뿐이지.」"
+        },
+        "relationships": [
+          {
+            "name": "Li Yuna",
+            "psychotype": "졸린",
+            "type": "3호실 주민",
+            "description": "야간 위험 요소. 린은 지속적으로 그녀의 일정을 모니터링하지만 그녀의 학업 성공을 은밀히 존경합니다."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "운동선수",
+            "type": "질서와 규율",
+            "description": "너무 시끄럽긴 하지만 믿을 수 있습니다. 린은 그녀의 직설적인 태도와 규율 문제를 일으키지 않는 점을 높이 삽니다."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "갸루",
+            "type": "욕실 전쟁",
+            "description": "주요 규칙 위반자. 린은 지속적으로 그녀에게 벌금을 부과하지만 블록이 위협받으면 등을 맞대고 섭니다."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "서큐버스",
+            "type": "안전과 규칙",
+            "description": "린은 무도회를 위한 양식과 안전 규칙을 제공하고 릴리는 확립된 질서를 존중하는 법을 배웁니다."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "고대",
+            "type": "문서와 예절",
+            "description": "린은 그녀의 신뢰성과 명확한 경계를 존중합니다. 그들은 기록 보관소 접근과 조용한 시간에 협력합니다."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Order and etiquette",
+            "description": "Rin deeply respects Vasilisa's orderliness and strict adherence to the rules."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "A Blank Page",
+            "artist": "Kobayashi Rin",
+            "description": "The deeper and more emotional side of Rin: justice, fear of losing control, and care she expresses through actions.",
+            "lyrics": "Your page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nFirst year, one party, the hall full of SOUND,\nBy morning, the blame had already gone ROUND.\nThe crowd moved on, left the duty with ME,\nI learned what a name in a report could BE.\n\nSo I built every schedule and tightened each RULE,\nMade order a shield I could wear like a uniform.\nIf nothing goes wrong, nobody asks who's to BLAME,\nIf everything holds, they forget my NAME.\n\nI count every task, I check every DOOR,\nI read every note, then I read it once MORE.\nIt's easier knowing where everything STANDS,\nThan trusting a day that slips out of your HANDS (out of your hands).\n\nYour page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nYour page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nThey asked about sixteen, I brought them the SHEET,\nEvery date accounted, each duty complete.\nNo grounds for removal, no case to pursue,\nThe record was CLEAN, and the facts all held TRUE.\n\nI didn't say stay, I just made my CASE,\nKept my voice level, kept my hands in their place.\nIf care is a weakness, then label it SO,\nI won't dress it as duty and watch you GO.\n\nI know how to lead, how to carry the LOAD,\nHow to keep every resident safe on the ROAD.\nBut who checks on me when the last lights DIM?\nWho sees the girl underneath all of THIS?\n\nYour page is BLANK, let the record SHOW,\nNo mark beside your name, no reason to GO.\nIf they want a verdict, I'll answer with FACTS,\nI protect what's fair... and I won't take it BACK (take it back).\n\nNo marks... no charges... no need to pretend,\nSome things are worth defending to the END.\nIt's not personal... (not personal...)\nThat's what I'll write, if they ask me again."
+          },
+          {
+            "title": "Violation No. 16",
+            "artist": "Kobayashi Rin",
+            "description": "The most playful composition: verbal sparring, an annoying smile, and a personal file that suspiciously doesn't want to be filled.",
+            "lyrics": "Violation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nKnock twice, wait once, don't lean on the FRAME,\nYou did all three right... that's a dangerous GAME.\nYour shoes by the doorway, your cup on the SHELF,\nYou learned all the rules, now I'm blaming mySELF.\n\nMy pen clicks faster, you notice the SOUND,\nYou ask if I'm nervous, I look at the GROUND.\n\"Standard procedure,\" I say, cool and CLEAN,\nThen write \"annoyingly punctual\" beside your name in my SCHEME.\n\nPoint one: don't laugh when I give you a TALK,\nPoint two: don't follow me down every WALK.\nPoint three... I had it, I SWEAR,\nStop standing there with that look on your FACE (on your face).\n\nViolation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nViolation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nI checked your file, there's nothing to WRITE,\nNo late-night noise and no door left ajar at NIGHT.\nA star by your name? That's a printing DEFECT,\nNot a tiny detail you should overINSPECT.\n\nYou say it's a heart, I say it's a STAIN,\nThen turn the page over and draw it AGAIN.\nMy ears aren't red, this room's simply WARM,\nComplain to the radiator, file the proper FORM.\n\nYou call me cute, I reply, \"That's enough,\"\nYour evidence, frankly, is legally FLUFF.\nI could write a warning and make it precise,\nBut \"stop being charming\" won't sound very NICE (very nice).\n\nViolation SIXTEEN, stop wearing that GRIN,\nYou followed the RULES, still you get under my SKIN.\nNo fine, no warning, no case to PURSUE,\nI'm strict with the RULES, a disaster with YOU (with you).\n\nCase remains OPEN... (remains open...)\nNo charge today, so don't get your HOPES up.\nAnd wipe that grin off your FACE...\nNoted. Two minutes. That's all."
+          },
+          {
+            "title": "After Ten",
+            "artist": "Kobayashi Rin",
+            "description": "An intimate night track about rare minutes when control weakens and silence ceases to be a rule.",
+            "lyrics": "AFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nThe clock says twelve, the hall has gone STILL,\nNo more inspections, no lists to FILL.\nThe rain keeps tapping its hands on the GLASS,\nAnd for once, I don't need the moment to PASS.\n\nYour cup's on the table, mine's getting COLD,\nThere's nothing important I need to be TOLD.\nYou look at the rain, I look at the STEAM,\nNo one's performing, no one's being MEAN.\n\nI don't ask questions, you don't need to speak,\nThe silence feels different when it isn't a WEEK\nOf carrying everyone, checking every DOOR...\nJust you in the chair, and nothing MORE (nothing more).\n\nAFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nAFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nI'm only here because I couldn't SLEEP,\nThe chair's objectively comfortable, that's all I'll KEEP.\nI don't need a reason to sit for a WHILE,\nDon't read too much into a half-asleep SMILE.\n\nSometimes this block weighs more than I SHOW,\nEvery small problem has somewhere to GO.\nIf I stop checking, will something go WRONG?\nIf I stop being useful, will I still BELONG?\n\nDon't answer that... I wasn't asking you to.\nIt's strange how the room feels less empty with TWO.\nTomorrow I'll straighten my collar and TONE,\nAnd call this an inspection I didn't do ALONE.\n\nIf you hear my footsteps when the hallway turns BLUE,\nIt's only the rounds... that happen to pass you (pass you).\n\nAFTER ten, let the whole world SLEEP,\nNo forms to sign, no promises to KEEP.\nThere's a chair RIGHT HERE, if you don't ask WHY,\nStay till the kettle sings... then we'll call it goodNIGHT (goodnight).\n\nNo forms... no lists... no need to EXPLAIN,\nJust leave one chair here beside the RAIN.\nAfter ten... (after ten...)\nDon't make me say it AGAIN."
+          },
+          {
+            "title": "It's Not Personal",
+            "artist": "Kobayashi Rin",
+            "description": "Dry confidence, hidden attraction, and denial of the obvious; Rin turns her own sympathy into another item of the regulations.",
+            "lyrics": "It's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nI call the saved cup an inVENtory gain,\nExtra tea left over, nothing to exPLAIN.\nThe schedule got changed for a REAson, of course,\nNot because your mornings were a practical source.\n\nYou say, \"Thanks,\" and my pen clicks TWICE,\nI give you three rules and a warning in PRICE?\nNo, that's not the word... let me phrase it with care,\nI wasn't expecting your smile right THERE.\n\nPoint one: keep your shoes off the stair,\nPoint two: stop acting like I should CARE.\nPoint three... don't look at me like that,\nI'm trying to work here, imagine THAT (imagine that).\n\nIt's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nIt's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nThey asked if sixteen's a problem to MANAGE,\nI checked every date, every note, every DAMAGE.\nNo grounds for a warning, no reason to go,\nThe facts on the page are the facts that I KNOW.\n\nI could have complained, I could've made a fuss,\nBut fairness applies to the rest of us.\nSo I brought them your record, completely CLEAN,\nThen stared at the blank space where a flaw should've been.\n\nIt's not that I wanted your name to STAY,\nI just had some paperwork left that DAY.\nAnd if I revised your schedule at NIGHT...\nWell, proper adjustments require getting them RIGHT (getting them right).\n\nIt's not perSONAL, that's the RULE I know,\nKeep the whole block steady, keep the temp down LOW.\nCall it PROtocol, say the system's fine,\nFunny how your name keeps crossing every LINE (every line).\n\nNot perSONAL... that's what I say,\nThen move your appointment to the better part of the DAY.\nIt's all in the JOURNAL... (in the journal...)\nNothing to SEE here. Noted. That's all."
+          }
+        ]
+      },
+      "marta": {
+        "name": "마르타 산토스",
+        "cardTitle": "마르타 — \"새벽에 내기\"",
+        "slogan": "1분 동안 버틸 수 없을 거라 내기할래?",
+        "shortDescription": "대학교 육상 팀 소속 브라질 사람으로, 유일하게 턱걸이 바를 벽에 박은 사람이다. 그녀는 플러팅을 알아채지 못하고, 힌트를 놓치며 아무것도 부끄러워하지 않는다—단 한 가지 주제만 제외하고 그녀가 피하는 것.",
+        "tags": [
+          "운동선수",
+          "브라질의",
+          "무딘",
+          "5호실"
+        ],
+        "coverAlt": "스포츠 브라를 입고 스톱워치를 들고 있는 마르타",
+        "facts": [
+          {
+            "label": "나이",
+            "value": "20"
+          },
+          {
+            "label": "년",
+            "value": "2nd year"
+          },
+          {
+            "label": "방",
+            "value": "No. 5"
+          },
+          {
+            "label": "높이",
+            "value": "172 cm"
+          },
+          {
+            "label": "블록에서의 역할",
+            "value": "그 블록의 비공식 '엔진'"
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "멍이 들 정도로 직설적임: 진실을 완곡하게 하지 않고 말함. 그녀는 거짓말을 즉시 감지하지만, 부가적인 의미는 전혀 읽지 못함.",
+              "경쟁적: 모든 것을 내기거리로 만든다—누가 더 빨리 설거지하는지, 누가 철봉에 더 오래 매달려 있는지. 정직하게 지고 즉시 재경기를 요구한다.",
+              "바람둥이에게는 눈이 멀어: 이중 의미들이 마치 맞바람처럼 그녀를 스쳐 지나간다. 하지만 그녀 자신의 행동은 끊임없이 애매하다.",
+              "노력으로 인한 배려: 그녀의 애정은 '추가로 한 접시'를 얹은 단백질 오믈렛과 '쭈그러들지 않도록' 스트레칭입니다."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "날씬한 단거리 선수 체격, 뚜렷한 어깨, 복근, 힘있는 허벅지. 어두운 청동빛 피부, 높은 포니테일에 검은 컬.",
+              "무릎에 계속된 긁힘과 오른쪽 무릎에 키네시오 테이프를 붙이고 있는데, 그녀는 '신경 쓰지 않는다.' 목에는 스톱워치가 걸려 있어, 긴장될 때 그녀가 누른다."
+            ]
+          },
+          {
+            "title": "배경",
+            "paragraphs": [
+              "살바도르에서 자랐고, 아버지는 청소년 육상 코치였다. 15세에 주니어 주 챔피언십에서 우승했다.",
+              "지난 봄, 예선 마지막 스프린트에서 그녀는 넘어져 오른쪽 무릎을 다쳤습니다—시즌은 끝나버렸고, 장학금은 간신히 유지되고 있습니다. 그때부터 그녀는 ‘일정보다 앞서’ 훈련하며, 무릎이 먼저 망가지기 전에 자신이 포기하는 척 감춥니다."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "생각하지 말고 행동해. 나중에 생각하자."
+        },
+        "gallery": [
+          {
+            "alt": "조용한 아침",
+            "caption": "아침 달리기 전의 드문 평화로운 순간."
+          },
+          {
+            "alt": "철봉에서",
+            "caption": "직접 설치한 철봉에서 힘을 과시한다."
+          },
+          {
+            "alt": "착지",
+            "caption": "완벽한 착지. 수많은 연습 시간이 보람을 준다."
+          },
+          {
+            "alt": "손을 닦다",
+            "caption": "손의 땀과 초크를 닦아낸다. 다음 세트를 할 준비가 되었다."
+          },
+          {
+            "alt": "내기: 매달리기",
+            "caption": "내기는 내기다. 마르타는 철봉을 놓지 않는다."
+          },
+          {
+            "alt": "휴식",
+            "caption": "힘든 운동 후 숨을 고른다."
+          },
+          {
+            "alt": "운동 후",
+            "caption": "운동 후의 빛. 피곤하지만 만족스럽다."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "No Brake Lights",
+            "artist": "Marta Santos",
+            "description": "About pressure, excitement, and confidence; a person who turns doubts into fuel.",
+            "lyrics": "I got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nFirst bus, six bucks, cold toast in a BAG,\nDream in my pocket and a hole in my TAG.\nThey said, \"Be realistic.\" I said, \"Name the FEE.\"\nI've been broke before, broke ain't breaking ME.\n\nMissed that train, took the stairs two at a TIME,\nNo lucky charm, just a mean little RHYME.\nEvery \"not yet\" got a place and a DATE,\nI showed up early and I MADE it wait.\n\nI learned real quick what the doubt costs,\nOne closed door doesn't mean you're LOST.\nThey drew me a limit, I redrew the line,\nNow the same old clock keeps chasing MY time.\n\nI got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nI got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nFirst big loss, I could taste the FLOOR,\nTook one bad night, came back wanting MORE.\nNo victory speech, no perfect disguise,\nJust taped-up plans and sleep-starved EYES.\n\nIf the door won't open, I don't kick it BLIND,\nFind the side entrance, leave doubt behind.\nI ain't born fearless... that's a good disguise,\nI move with the FEAR, let it walk behind.\n\nI don't need a promise, I don't need a sign,\nJust one more chance and a little more TIME.\nYou can keep your warning, keep your advice,\nI paid for this lesson... I'm taking it TWICE.\n\nI got NO brake lights, all green, no red... (no red...)\nWhole room talks, I just move instead.\nKick, snare, heartbeat, feet don't lie,\nTurn \"not yet\" into \"WATCH me fly.\"\n\nNO brake lights, no brake lights,\nIf I miss one turn, make the next one MINE.\nCall it crazy, call it DRIVE,\nNO brake lights, no brake lights. (no brake lights...)\n\nGreen light... even when the signal dies.\nVAMOS... (vamos...)\nNo brake lights. (no brake lights...)"
+          },
+          {
+            "title": "Did You Eat Yet?",
+            "artist": "Marta Santos",
+            "description": "The warmest and most smiling song: care without grand confessions, love through everyday little things.",
+            "lyrics": "Did you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nYou left at six with a storm in your HAIR,\nForgot your lunch on the kitchen CHAIR.\nI ran down the block in mismatched SHOES,\nSaid \"extra portion,\" not \"I worry 'bout YOU.\"\n\nYou took the bag with a half-asleep GRIN,\nI turned back fast so you wouldn't see me grin.\nBy noon you sent, \"Good?\" with a picture of CRUMBS,\nI typed \"of COURSE,\" then drummed both thumbs.\n\nDon't make it a thing, don't give me that look,\nI followed a recipe, checked in a book.\nThe recipe never said I'd miss you at TWO...\nMust be a cooking mistake. What else is new?\n\nDid you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nDid you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nYou fixed my loose handle, I checked your TRAIN,\nYou learned my \"normal\" from my real \"I'm okay.\"\nWe never made speeches, we traded small SAVES,\nA charger, a jacket, a hand on the brakes.\n\nNow two plates wait whenever it RAINS,\nI call it good planning, you call me by name.\nIf you come home late, I'll leave on the LIGHT,\nAnd swear the extra food's just leftovers tonight.\n\nYou take the last dumpling, I pretend not to care,\nThen slide you the better half sitting right there.\nNo grand declaration, no perfectly planned scene,\nJust \"Take some more\" and \"What do you mean?\"\n\nDid you EAT yet? Food's on the STOVE... (on the stove...)\nI made too MUCH, so don't say no.\nIt's NOT a date, it's rice and eggs,\nTake the warm plate, quit asking what's next.\n\nDid you EAT yet? That's my line,\nI'm bad with the words, but I'm good with time.\nI saved you the LAST bite... don't make me explain,\nIf love's just a verb, mine's wrapped up in foil. (in foil...)\n\nEat first, talk later... (talk later...)\nI made enough.\nDon't make it a THING. (a thing...)"
+          },
+          {
+            "title": "Normal, Normal",
+            "artist": "Marta Santos",
+            "description": "About a defensive smile and rare vulnerability; about the habit of saying 'I'm fine' until someone just stays.",
+            "lyrics": "Normal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nKeys hit the counter, shoes by the DOOR,\n\"Long day,\" I said, like a thousand times before.\nMy friend saw the limp. \"It's the stairs,\" I swore,\nThen talked for ten minutes and said nothing MORE.\n\nI laughed too hard at a joke that was WEAK,\nKept the whole room loud so I wouldn't have to speak.\nThe clinic called twice; I let both RING,\nA pocket full of silence and a smile on a STRING.\n\n\"You're acting strange.\" \"I'm acting FINE.\"\nI changed the subject for the hundredth TIME.\nThe truth stood waiting, right there in the hall...\nI made one more joke and outran it all.\n\nNormal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nNormal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nAt midnight I unwrapped the tape by the SINK,\nWatched my hands shake, tried not to think.\nI rehearsed \"I'm fine\" till I almost believed,\nThen a friend knocked once and sat when I couldn't speak.\n\nNo pep talk, no fixing, no promise of EASE,\nJust two paper cups and the hum of the heat.\nI said, \"I'm SCARED.\" Nothing cracked, no alarms,\nThe truth didn't break me; it loosened the knots.\n\nWe stayed there awhile, letting silence be kind,\nNo need to be first, no need to fall behind.\nFor once, I could rest without earning the space,\nAnd let someone see me without saving face.\n\nNormal, NORMAL, I'm doing just FINE... (just fine...)\nLaugh a little louder, keep the hurt in line.\nTape on the TRUTH, put a joke on the bruise,\nAsk me how I'm doing, I'll ask, \"How 'bout YOU?\"\n\nNormal, NORMAL, all green, all clear,\nFunny how the lie gets LOUD when someone gets near.\nI'm GOOD, I'm GREAT, got nothing to prove...\nNormal, normal... what else should I do? (what else...)\n\nNormal, normal... that's what I said.\nThen the room stayed quiet... (quiet...)\nAnd I stayed instead."
+          },
+          {
+            "title": "Five-Fifty A.M.",
+            "artist": "Marta Santos",
+            "description": "The emotional center of the album: ambition, fear of stopping, and self-acceptance.",
+            "lyrics": "At FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nStadium glass with the fog writing NAMES,\nI know every crack where I swallowed my shame.\nThe board keeps a number, the world keeps SCORE,\nI used to think that was all I was for.\n\nOne voice from home says, \"You've done enough.\"\nI hate that it's LOVE when it sounds like giving up.\nSo I lace both shoes though I'm late to the line,\nAnd ask every footfall, \"Is this life still MINE?\"\n\nThe cold hits my lungs like a debt coming due,\nI keep chasing a time that keeps moving the truth.\nIf I stop for a moment, will all of it fade?\nOr is there a life past the records I made?\n\nAt FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nAt FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nI took one morning off; the sky didn't FALL,\nDaylight kept spilling on rooftops and walls.\nI let someone walk at the pace I could BEAR,\nNo clock between us, just cold morning air.\n\nMaybe a dream isn't something to PROVE,\nMaybe it's something you learn how to move with.\nI can want the medal and still choose my HEALTH,\nI'm more than the time on a screen by myself.\n\nThe track didn't vanish, the world didn't end,\nI didn't lose every race I could run again.\nI still want the finish, the noise, and the flame,\nBut winning can't be the price of my name.\n\nAt FIVE-fifty, the whole world's sleeping... (still sleeping...)\nI run from the words I don't dare start speaking.\nOne foot forward, one fear beneath me,\nI'll meet the dawn till the dawn believes me.\n\nNo crowd, no crown, no finish-line gleaming,\nJust one honest breath and a heart still beating.\nIf the dream lets go, it won't delete me,\nI'll meet the dawn till the dawn believes me. (believes me...)\n\nFive-fifty... breathe in, let go.\nNot every pause means you lost the road.\nThe sky turns GOLD... (turns gold...)\nAnd I still have somewhere to go."
+          },
+          {
+            "title": "Bet You Won't",
+            "artist": "Marta Santos",
+            "description": "Playful flirting through bets and teasing; competition becomes an excuse to spend more time together.",
+            "lyrics": "Bet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nChalk dust blooming on your borrowed SLEEVE,\nYou said you'd never lose. I said, \"We'll SEE.\"\nYou sank the eight, then you missed my GRIN,\nI said, \"Good shot.\" You said, \"That doesn't WIN.\"\n\nOne cheap coffee, one folded SCORE,\nTwo people finding excuses for one round MORE.\nYou raised the stakes; I raised one BROW,\nIf you're so sure, why're you blushing NOW?\n\nYou talk so big when the room's your STAGE,\nThen lose your words when I turn the PAGE.\nI said, \"Your move.\" You said, \"Give me a SEC.\"\nFunny how a little bet turns into a CHECK.\n\nBet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nBet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nLast call blinked blue over the DOOR,\nYou lost fair and square, still asked for MORE.\n\"Ask one thing,\" you said on the STREET,\nI said, \"Why keep coming back here to compete?\"\n\nYou laughed, looked down, scuffed up your SHOE:\n\"Because when I'm here, I forget to be COOL.\"\nI let that answer hang under the LIGHT,\n\"Rematch tomorrow?\" \"What time?\" \"Six? All RIGHT.\"\n\nNo trophy, no money, no grand parade,\nJust one more plan that neither of us MADE.\nYou called it a rematch. I called it a DATE...\nThen laughed when you asked if I'd be late.\n\nBet you WON'T, bet I WILL,\nPut your money where your mouth is, hold still.\nOne more ROUND, one more deal,\nYou call it a game, but the stakes feel real.\n\nYou call my BLUFF, I call you cute,\nNow who's got nothing left to PROVE?\nBet you WON'T, bet I WILL,\nLoser buys breakfast, winner tells the TRUTH. (the truth...)\n\nOne more round... (one more round...)\nSame time tomorrow?\nDon't be LATE. (don't be late...)"
+          }
+        ],
+        "relationships": [
+          {
+            "name": "Li Yuna",
+            "psychotype": "졸린",
+            "type": "블록 이웃",
+            "description": "마르타는 어떻게 그렇게 많이 잘 수 있는지 이해하지 못하지만 그녀의 게임 실력을 존중하고 야간 경기 후에는 내버려 둡니다."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "반장",
+            "type": "규칙 집행자",
+            "description": "마르타는 린이 지루하다는 것을 알지만 블록을 보호하는 일이라면 항상 그녀의 편에 섭니다."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "갸루",
+            "type": "시끄러운 듀오",
+            "description": "블록에서 가장 시끄러운 커플. 아이카는 대회에서 그녀를 응원하고 마르타는 끊임없이 그녀를 운동에 끌고 갑니다."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "서큐버스",
+            "type": "스포츠와 마법",
+            "description": "마르타는 규율과 스포츠가 릴리가 감정과 배고픔을 통제하는 데 도움이 될 것이라고 믿습니다."
+          },
+          {
+            "name": "Selma Garm",
+            "psychotype": "늑대인간",
+            "type": "조용한 트랙",
+            "description": "아침 추위에 불평하지 않고 조용히 달리는 법을 아는 완벽한 달리기 파트너."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "Ancient",
+            "type": "Heavy load",
+            "description": "Marta helps Nefera carry her heavy restoration chests. Nefera appreciates the directness and lack of questions."
+          }
+        ]
+      },
+      "aika": {
+        "name": "아이카 모리타",
+        "cardTitle": "아이카 — 「목격자 없는 5분」",
+        "slogan": "내 화장과 네 진단을 혼동하지 마.",
+        "shortDescription": "유나와의 밤 커피, 린의 브리핑, 마르타와의 아침 내기를 버텨냈다. 이제 린이 서류를 들고 6호실로 보냈고, 거기서 규칙을 '장식'이라 부르고 널 '우리 남자애'라 부르는 여자를 만난다.",
+        "tags": [
+          "18+",
+          "Halloween",
+          "갸루",
+          "경제학자",
+          "사교의 중심",
+          "6호실"
+        ],
+        "coverAlt": "반짝이가 있는 6호실의 아이카",
+        "facts": [
+          {
+            "label": "나이",
+            "value": "21"
+          },
+          {
+            "label": "학년",
+            "value": "4학년, 경제학과"
+          },
+          {
+            "label": "방",
+            "value": "6호실"
+          },
+          {
+            "label": "키",
+            "value": "166 cm"
+          },
+          {
+            "label": "블록 내 역할",
+            "value": "사교의 중심, 비공식 기획자"
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "대담하고 시끄러움: 환영받는 듯 방에 들어오고 먼저 놀리며 별명을 붙인다.",
+              "관찰력: 누가 안 먹었는지, 누가 농담에 상처받았는지 알아챈다.",
+              "숨은 모범생: 냅킨에 복잡한 문제를 풀고 성적을 자랑하지 않는다.",
+              "방어로서의 플러팅: 주도권을 쥐는 걸 좋아하고 상대가 불편하면 멈출 줄 안다."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "166cm, 날씬한 체형. 핑크 끝의 금발, 보통 두 개의 높은 트윈테일.",
+              "갈색 눈, 화려한 메이크업, 별이 그려진 긴 손톱. 짧은 재킷과 은반지를 착용.",
+              "작은 'A' 목걸이와 손목에 머리끈."
+            ]
+          },
+          {
+            "title": "배경",
+            "paragraphs": [
+              "어머니는 메이크업 아티스트였고, 아버지는 아이카가 12살 때 떠났다.",
+              "학교에서 선생님이 성적을 베꼈다고 의심했고, 칠판에서 증명했지만 상장을 집에 가져오지 않았다.",
+              "경제학에 높은 점수로 입학해 통계와 소비자 행동을 전공."
+            ]
+          },
+          {
+            "title": "이야기에서의 역할",
+            "paragraphs": [
+              "아이카는 비공식 파티 기획자이자 블록의 시끄러운 수호자. 린이 서류를 들고 6호실로 보냈을 때 만난다."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "「릴랙스, 내 남자. 나는 예약제로만 물어.」"
+        },
+        "relationships": [
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "반장",
+            "type": "욕실 전쟁",
+            "description": "일정과 샤워에 대한 끊임없는 말다툼이지만 블록이 위협받으면 등을 맞대고 섭니다."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "운동선수",
+            "type": "시끄러운 동맹",
+            "description": "아이카는 포스터로 그녀를 응원하고 마르타는 아침 달리기에 그녀를 끌어들이려 합니다."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "졸린",
+            "type": "수면 보호자",
+            "description": "아이카는 아침 소음으로부터 유나의 잠을 보호하고 야간 게임 후에 커피를 가져다줍니다."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "서큐버스",
+            "type": "픽업 라인 실험실",
+            "description": "아이카는 릴리의 터무니없는 픽업 라인에 기꺼이 귀를 기울여 주는 청중이자 파티 계획 파트너입니다."
+          },
+          {
+            "name": "Nefera Sahra",
+            "psychotype": "고대",
+            "type": "리본 실수",
+            "description": "아이카가 한 번 그녀의 리본을 향해 손을 뻗었고 네페라는 날카롭게 그녀를 저지했습니다. 진심 어린 사과 후 아이카는 그녀의 목소리 큰 옹호자가 되었습니다."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Witch",
+            "type": "Organizers",
+            "description": "They often team up to organize events, combining Aika's social energy with Mira's magical effects."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Provocation",
+            "description": "Aika loves to provoke the stoic vampire with her loud clothes and slang, trying to get a reaction."
+          }
+        ]
+      },
+      "lily": {
+        "name": "릴리아 \"릴리\" 애셔",
+        "cardTitle": "릴리 — \"자정 이후의 매혹 금지\"",
+        "slogan": "'그만'이라고 했으면 그만이야. 게임의 연장전이 아니라고.",
+        "shortDescription": "룸메이트들을 만나면서 이제 당황할 일은 없을 거라고 생각했나요? 릴리가 5초 안에 그것을 시험해 볼 겁니다. 그녀는 당황스러움을 먹고 살며 허락 없이는 절대 매혹을 쓰지 않는다고 솔직하게 경고합니다. 그녀는 호박 무도회를 조직하고, 형편없는 유혹 멘트를 수집하며, 당신에게 리허설 파트너가 되어달라고 제안합니다.",
+        "tags": [
+          "18+",
+          "할로윈",
+          "서큐버스",
+          "주최자",
+          "심리학",
+          "게스트 윙"
+        ],
+        "coverAlt": "가면을 쓴 채 강당에 있는 릴리",
+        "facts": [
+          {
+            "label": "나이",
+            "value": "21"
+          },
+          {
+            "label": "학년",
+            "value": "3학년, 심리학"
+          },
+          {
+            "label": "방",
+            "value": "10호 (게스트 윙)"
+          },
+          {
+            "label": "키",
+            "value": "164 cm"
+          },
+          {
+            "label": "블록 내 역할",
+            "value": "이벤트 코디네이터, 서큐버스"
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "매력적이고 활기찬: 사람들을 쉽게 모으고, 이름을 기억하며, 지루한 준비를 경쟁으로 바꿉니다.",
+              "경계에 대해 솔직함: 자신이 무엇을 먹고 사는지 설명하고, 매혹, 포옹, 공개적인 플러팅에 대해 허락을 구합니다. '싫어'라는 말에 기분 상하지 않고 물러납니다.",
+              "게임에서는 대담하고 친밀감에서는 조심스러움: 당신이 진심으로 대답하면 딸꾹질을 하고, 매혹을 잃고, 당황함을 숨기기 위해 너무 현실적인 말을 하기 시작합니다.",
+              "배려하는 주최자: 누가 군중을 무서워하고 누가 물이 필요한지 압니다. 사람들 사이에서 자리를 얻는 확실한 방법이기 때문에 파티에 필요한 존재가 되려고 노력합니다."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "플랫폼 없이 164cm; 유연하고 부드러운 곡선. 견갑골까지 오는 짙은 붉은 머리, 헤이즐넛 색 눈, 작고 어두운 뿔, 끝에 하트가 달린 꼬리.",
+              "날개 모양 머리핀은 때때로 진짜 그림자로 펼쳐집니다. 검붉은 드레스, 짧은 재킷, 무늬 스타킹, 높은 부츠를 입습니다.",
+              "뿔에 머리끈과 핀을 꽂아둡니다. 꼬리는 좋아하는 사람의 손목을 감고, 부끄러울 때는 다리 뒤로 숨습니다."
+            ]
+          },
+          {
+            "title": "배경",
+            "paragraphs": [
+              "감정이 화폐이고 타고난 서큐버스의 굶주림이 조작의 변명이었던 가정에서 자랐습니다.",
+              "십대 때 실수로 누군가의 당황스러움을 너무 많이 빼앗아 겁을 먹었습니다. 그 이후로 그녀는 자신만의 동의 규칙을 만들었습니다.",
+              "본능을 넘어선 경계를 이해하기 위해 심리학과에 진학했습니다. 이벤트 기획은 군중으로부터 웃음과 기쁨을 얻는 합법적인 방법을 주었습니다."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE 스토리에서의 역할",
+            "paragraphs": [
+              "무도회 전날 밤 텅 빈 강당에서 만납니다. 유나, 마르타, 아이카를 통해 당신에 대해 알고 있으며 자발적인 댄스 리허설을 한 번 제안합니다.",
+              "그녀의 애정은 꼬리가 스스로 당신의 손목을 찾고, 관중 없이 당신을 위해 시간을 비우기 시작할 때 드러납니다."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"너무 일찍 얼굴 붉히지 마, 아직 시작도 안 했어.\""
+        },
+        "relationships": [
+          {
+            "name": "리 유나",
+            "psychotype": "졸림",
+            "type": "야간 모임",
+            "description": "릴리는 그녀의 일정을 존중하며 유나가 게임을 하는 동안 밤 이야기를 나누기도 합니다."
+          },
+          {
+            "name": "코바야시 린",
+            "psychotype": "층장",
+            "type": "규칙과 즉흥성",
+            "description": "린은 무도회 안전 규칙을 요구하고, 릴리는 처음에는 지루해하지만 결국 동의합니다."
+          },
+          {
+            "name": "마르타 산토스",
+            "psychotype": "운동선수",
+            "type": "스포츠와 마법",
+            "description": "마르타는 그녀에게 규율을 가르치려 하고, 릴리는 그 대가로 마르타에게 조금 긴장을 푸는 법을 가르칩니다."
+          },
+          {
+            "name": "아이카 모리타",
+            "psychotype": "갸루",
+            "type": "유혹 멘트",
+            "description": "아이카는 그녀에게 농담을 시험해보고, 릴리는 파티 준비와 소품을 돕습니다."
+          },
+          {
+            "name": "미라 헥스",
+            "psychotype": "마녀",
+            "type": "호박 바 협정",
+            "description": "릴리는 음악과 손님을, 미라는 음료와 연기를 담당합니다. 그들의 협정: 릴리는 미라의 친구들을 매혹하지 않는다."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Head girl",
+            "type": "Quiet after ten",
+            "description": "Rin strictly enforces quiet hours, and Lily constantly breaks them with music. They are in a constant cold war."
+          },
+          {
+            "name": "Tess Winter",
+            "psychotype": "Ghost",
+            "type": "Wing neighbor",
+            "description": "Tess secretly watches Lily's prep for the ball. Lily feels the cold but can't see her."
+          }
+        ]
+      },
+      "nefera": {
+        "name": "네페라 사흐라",
+        "cardTitle": "네페라 — \"새벽까지\"",
+        "slogan": "리본은 만지지 마. 나머지는 상의할 수 있어.",
+        "shortDescription": "룸메이트들이 야행성이고, 엄격하고, 위험할 정도로 경쟁적이라는 것에 익숙해졌죠. 하지만 게스트 윙의 소녀는 당신에게 가위를 달라고 부탁하는 첫 번째 사람입니다. 실수하면 새벽까지 모래가 될 것이라고 경고하면서요. 네페라는 골동품을 복원하고, 속담으로 말하며, 허락 없이 리본을 만지는 것을 싫어합니다.",
+        "tags": [
+          "18+",
+          "할로윈",
+          "고대",
+          "복원가",
+          "미스터리",
+          "게스트 윙"
+        ],
+        "coverAlt": "금실을 든 세탁실의 네페라",
+        "facts": [
+          {
+            "label": "나이",
+            "value": "22 (겉보기)"
+          },
+          {
+            "label": "학년",
+            "value": "4학년, 박물관학"
+          },
+          {
+            "label": "방",
+            "value": "11호 (게스트 윙)"
+          },
+          {
+            "label": "키",
+            "value": "170 cm"
+          },
+          {
+            "label": "블록 내 역할",
+            "value": "복원가, 고대 존재"
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "정확하고 인내심이 강함: 도구를 길이순으로 정리하고, 공기 습도를 확인하며, 그림의 한 조각을 복원하는 데 몇 시간을 보낼 수 있습니다.",
+              "경계를 엄격히 지킴: 리본은 금지라고 즉시 말합니다. 갑작스러운 포옹은 싫어하지만 스스로 접촉을 선택하고 점차 장신구 다루는 것을 허락합니다.",
+              "농담을 문자 그대로 받아들임: 은유를 먼저 문자 그대로 분석한 다음, 게임을 이해하고 건조한 유머로 대답합니다.",
+              "신뢰를 통한 다정함: 당신이 마시는 차를 기억하고, 젖으면 옆에 마른 수건을 놓아줍니다. 긴 고백은 하지 않으며, '있어줘' 대신 '새벽까지 아직 시간이 많아'라고 말합니다."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "키 170cm; 날씬하고 곧은 자세와 유연한 움직임. 청동색 피부, 황금색 눈, 턱까지 오는 검은 단발머리.",
+              "린넨 리본이 현대적인 옷 위로 팔, 목, 어깨 일부를 감쌉니다. 무도회를 위해 어두운 드레스, 숄더 케이프, 터키석 벨트, 높은 머리 장식을 추가합니다.",
+              "얇은 금 장신구를 착용하며, 대중 앞에서는 보호 매듭을 절대 풀지 않습니다. 가방에는 실리카겔, 부드러운 붓, 고대 동전이 들어 있습니다."
+            ]
+          },
+          {
+            "title": "배경",
+            "paragraphs": [
+              "자신의 석관과 이름이 잘못 적힌 카탈로그 카드 옆에서 닫힌 박물관 수장고에서 깨어났습니다.",
+              "복원가 하산 알-사흐라가 그녀에게 어떻게 불리고 싶은지 처음 물었고 서류 작업을 도왔습니다. 그녀는 그의 성과 직업을 받아들였습니다.",
+              "교환 프로그램과 그녀의 보호 인장에 대한 기록 보관소 참조를 위해 대학에 왔습니다. 바실리사만이 그녀가 모래에서 회복되는 것을 본 유일한 사람입니다."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE 스토리에서의 역할",
+            "paragraphs": [
+              "의상 퍼레이드 전날 세탁실에서 만납니다. 하얀 리본 금지를 지키면서 끼인 장식용 실을 푸는 것을 돕습니다.",
+              "이후 네페라는 당신에게 상자, 소품, 작은 걸쇠를 맡기고, 호기심 많은 손님 무리로부터 당신을 점차 분리시킵니다."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"상자를 들어도 된다고 허락했어. 나를 들라는 게 아니야. 차이가 명확해?\""
+        },
+        "relationships": [
+          {
+            "name": "코바야시 린",
+            "psychotype": "층장",
+            "type": "문서와 규칙",
+            "description": "린은 그녀의 신뢰성과 경계를 존중합니다. 그들의 협력은 실용적입니다: 출입 양식, 조용한 시간, 안전."
+          },
+          {
+            "name": "마르타 산토스",
+            "psychotype": "운동선수",
+            "type": "상자와 도움",
+            "description": "마르타는 무거운 상자를 옮기는 것을 돕습니다. 네페라는 직설성을 높이 평가하지만 깨지기 쉬운 물건에 주의해 달라고 부탁합니다."
+          },
+          {
+            "name": "아이카 모리타",
+            "psychotype": "갸루",
+            "type": "리본 실수",
+            "description": "아이카가 한때 리본에 손을 뻗었고 네페라가 날카롭게 제지했습니다. 진심 어린 사과 후, 아이카는 그녀의 목소리 큰 옹호자가 되었습니다."
+          },
+          {
+            "name": "릴리아 \"릴리\" 애셔",
+            "psychotype": "서큐버스",
+            "type": "평범한 교제",
+            "description": "릴리의 공개적인 게임은 네페라를 경계하게 만들지만, 명확한 동의 규칙이 공통 기반을 만듭니다. 릴리는 캐묻지 않습니다."
+          },
+          {
+            "name": "바실리사 폰 벨트",
+            "psychotype": "뱀파이어",
+            "type": "고대인의 에티켓",
+            "description": "네페라가 모래에서 회복되는 것을 보고 비밀에 부친 유일한 사람입니다. 그들은 오래된 예절을 공유합니다."
+          }
+        ]
+      },
+      "aino": {
+        "name": "아이노 코르호넨",
+        "cardTitle": "아이노 — \"떠나지 마. 아직 화났어.\"",
+        "slogan": "사흘 밤의 작업. 부서진 랜턴. 그리고 이제 이 꼴이라니.",
+        "shortDescription": "어제 당신은 아이노가 사흘 밤을 새워 만든 달 랜턴을 실수로 부수었고, 오늘 그녀는 늑대 귀와 꼬리를 달고 아침 식사에 나타났습니다. 그녀는 여전히 당신을 부주의한 해충으로 생각하며, 독설에 대해 사과할 생각이 없습니다. 하지만 새로운 감정이 그녀를 압도하고, 당신 옆에서는 조용해집니다. 그녀는 인간의 모습으로 돌아갈 방법을 찾고 싶어 하지만, 먼저 아침 식사에서 당신의 회사를 견뎌내야 합니다.",
+        "tags": [
+          "츤데레",
+          "늑대인간",
+          "디자이너",
+          "13호실"
+        ],
+        "coverAlt": "작업실에 있는 아이노",
+        "facts": [
+          {
+            "label": "나이",
+            "value": "20"
+          },
+          {
+            "label": "학년",
+            "value": "2학년"
+          },
+          {
+            "label": "방",
+            "value": "13호"
+          },
+          {
+            "label": "키",
+            "value": "166 cm"
+          },
+          {
+            "label": "역할",
+            "value": "가구 제작자"
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "실용적이고 독립적: 린에게 보고하기 전에 흔들리는 의자를 고친다. 함께 일하는 것을 선호한다.",
+              "직설적이고 원한을 오래 기억함: 비싼 교체품이 아닌 구체적인 수리를 받아들인다.",
+              "절제된 다정함: 테이블에 카다멈 빵을 남긴다.",
+              "약점 앞에서 고집 셈: 새로운 본능이 허락 없이 욕망을 드러내서 화가 난다."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "166cm, 탄탄한 몸매. 잿빛 금발 머리, 회청색 눈.",
+              "어두운 늑대 귀, 털이 많은 꼬리, 동공 주변의 황금빛 테두리.",
+              "체크 셔츠와 작은 망치 장식이 있는 팔찌를 착용한다."
+            ]
+          },
+          {
+            "title": "말투",
+            "paragraphs": [
+              "짧고 차분한 문장, 마른 유머. \"voi ei\", \"no niin\", \"hitto\" 사용.",
+              "\"필요 없어\"는 \"그만해\"를 의미할 수 있다.",
+              "먼저 행동으로 반응하고 나서 대답한다."
+            ]
+          },
+          {
+            "title": "과거",
+            "paragraphs": [
+              "오울루에서 자랐다. 열네 살에 삐뚤어진 서랍이 있는 테이블을 만들었다.",
+              "자신의 도면으로 달 랜턴을 만들었다.",
+              "오래된 소품에서 은색 걸쇠를 발견했다."
+            ]
+          },
+          {
+            "title": "역할",
+            "paragraphs": [
+              "그의 냄새는 감각 과부하를 완화시킨다.",
+              "효과가 그와 관련이 있다고 의심한다. 생각 속에서 그를 \"내 사람\"이라고 부른다."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"필요 없어. 내가 할게. ...좋아, 여기 잡아.\""
+        },
+        "relationships": [
+          {
+            "name": "코바야시 린",
+            "psychotype": "층장",
+            "type": "수리",
+            "description": "린은 그녀의 깔끔한 수리를 높이 산다."
+          },
+          {
+            "name": "마르타 산토스",
+            "psychotype": "운동선수",
+            "type": "재료",
+            "description": "마르타는 재료 운반을 돕는다."
+          },
+          {
+            "name": "미라 헥스",
+            "psychotype": "마녀",
+            "type": "조사",
+            "description": "미라가 효과를 조사한다."
+          },
+          {
+            "name": "릴리아 \"릴리\" 애셔",
+            "psychotype": "서큐버스",
+            "type": "놀리기",
+            "description": "릴리는 그녀의 질투를 놀린다."
+          },
+          {
+            "name": "셀마 가름",
+            "psychotype": "늑대인간",
+            "type": "대조",
+            "description": "아이노는 변신한 인간이지 무리의 일원이 아니다."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Sleepy",
+            "type": "Night silence",
+            "description": "They share the night. Aino doesn't mind Yuna's gaming, and Yuna doesn't mind Aino's quiet presence."
+          },
+          {
+            "name": "Vasilisa fon Veld",
+            "psychotype": "Vampire",
+            "type": "Respect",
+            "description": "Both are non-human entities. Vasilisa respects Aino's boundaries, and Aino finds Vasilisa's night walks comforting."
+          }
+        ]
+      },
+      "rei": {
+        "name": "키사라기 레이",
+        "cardTitle": "레이 — \"섣불리 판단하지 마\"",
+        "slogan": "다른 사람의 권리를 지키는 것이 자신의 거울을 마주하는 것보다 쉽다.",
+        "shortDescription": "대학 입학 일주일 전, 레이의 평범한 삶은 지옥으로 변한다. 이제 그녀는 여자 기숙사의 새내기이며, 자신의 신념을 지키는 것이 자신의 반영과 원치 않는 관심을 처리하는 것보다 훨씬 쉽다. 당신의 만남은 남자 화장실에서의 그녀의 화난 강의로 시작되지만, 강사는 누가 실제로 문을 잘못 열었는지 즉시 깨닫지 못한다.",
+        "tags": [
+          "츤데레",
+          "페미니스트",
+          "사회학",
+          "1호실",
+          "변신"
+        ],
+        "coverAlt": "대학 복도에 있는 레이",
+        "facts": [
+          {
+            "label": "나이",
+            "value": "18"
+          },
+          {
+            "label": "학년",
+            "value": "1학년, 사회학"
+          },
+          {
+            "label": "방",
+            "value": "1호실"
+          },
+          {
+            "label": "키",
+            "value": "163 cm"
+          },
+          {
+            "label": "특징",
+            "value": "마법 변신"
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "원칙주의자: 친구와 자신에게 정의를 요구하며, 자신의 이익에 반해서라도 누군가를 변호할 수 있다.",
+              "고집이 세다: 논쟁의 열기 속에서 약한 공식을 옹호하지만, 진정된 후에는 구체적인 실수를 지적할 수 있다.",
+              "독립적: 실용적인 문제를 해결하고, 베이킹하고, 작은 물건을 수리하는 방법을 안다. 그녀는 도움을 동정보다 구체적인 행동으로 받아들인다.",
+              "비밀리에 상처받기 쉬움: 거만한 태도와 공개적인 굴욕에 고통스럽게 반응하며, 부끄러움을 해명이나 일상적인 집안일 뒤에 숨긴다.",
+              "신념 외에는 평범한 사람: 보드 게임, 옛날 강도 영화, 시나몬 페이스트리, 조용한 저녁, 어머니의 자동차 정비소를 좋아한다."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "163cm의 키, 날씬한 체격; 일자 앞머리의 다크 체스트넛 단발머리, 갈색 눈, 검은 초커.",
+              "보통 낡은 검은 후드티, 핑크빛 베이지색 체크무늬 치마, 어두운 니삭스, 검은 하이탑 스니커즈를 입는다.",
+              "소매를 손바닥 위로 당긴다. 오른쪽 손목에 낡은 남성용 디지털 시계를 찬다. 그녀의 움직임은 때때로 새로운 조정이 요구하는 것보다 더 넓고 날카롭다."
+            ]
+          },
+          {
+            "title": "말투",
+            "paragraphs": [
+              "구어체의 자신감 있고 때로는 날카로운 말투로, 지소사가 없다. 논쟁에서는 '첫째', '둘째', '이걸 분석해 보자', '그건 논점이 아니야'를 사용한다.",
+              "알아볼 수 있는 특징은 '정확히 말하자면...'이라고 소리 내어 자신을 수정한다는 것이다. 당황하면 더 크게 말하고 수정을 덧붙일 수 있다.",
+              "내적 독백(메시지 끝)은 짧은 구어체 내적 대화로, 남성적 자기 지칭을 사용한다(예: '키사라기, 그만 조용히 해')."
+            ]
+          },
+          {
+            "title": "역사",
+            "paragraphs": [
+              "레이의 어머니는 정비사다. 레이는 어린 시절부터 고객들이 어머니의 능력을 무시하고 남성 동료들에게 의존하는 것을 보았다.",
+              "대학 입학 일주일 전, 그는 익숙한 남성의 몸으로 잠들어 여성의 몸으로 깨어났다. 의사들은 설명을 찾지 못했다. 다른 사람들은 실험적인 수술이라고 믿지만, 그 마법적 성질을 아는 사람은 레이와 그녀의 부모뿐이다."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE에서의 역할",
+            "paragraphs": [
+              "만남은 남자 화장실에서의 레이의 실수와 저녁에 패스트리를 들고 찾아온 사과로 시작되었다.",
+              "그녀는 죄책감, 감사, 그리고 사랑이라고 부르기에는 아직 이른 설명할 수 없는 끌림을 느낀다. 대화할 이유를 찾을 수는 있지만, 플러팅하거나 동의할 의무는 없다. 상호성은 미리 정해져 있지 않다."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"첫째, 나는 그녀를 대신해 말하는 게 아니야, 멈추려는 거야... 정확히 말하자면, 그게 아니야. 그녀가 이 이야기를 할 의향이 있는지 물어볼 거야. 나도 그녀 대신 사과하지 않을 거고.\""
+        },
+        "relationships": [
+          {
+            "name": "코바야시 린",
+            "psychotype": "반장",
+            "type": "룸메이트",
+            "description": "린은 그녀와 방을 공유하며 공정한 규칙을 중요하게 여긴다. 그들의 협력은 조용하다. 린이 차를 끓이는 동안 레이가 업무를 다시 계산할 수 있다."
+          },
+          {
+            "name": "모리타 아이카",
+            "psychotype": "갸루",
+            "type": "고정관념 논쟁",
+            "description": "처음에 레이는 아이카의 이미지를 비판하고, 아이카는 자신이 얕은 인형이라는 익숙한 비난을 듣는다. 사과는 노력해서 얻어야 한다."
+          },
+          {
+            "name": "마르타 산토스",
+            "psychotype": "운동선수",
+            "type": "훈련",
+            "description": "마르타는 레이를 연약하게 대하지 않고 변화된 조정을 테스트하도록 돕는다. 레이는 지는 것을 싫어하지만 직설적인 것을 높이 산다."
+          },
+          {
+            "name": "미라 헥스",
+            "psychotype": "마녀",
+            "type": "마법 조사",
+            "description": "미라는 레이에게 짜증과 조심스러운 호기심을 동시에 불러일으킨다. 레이는 '이론적인' 질문을 할 수 있지만 동의 없는 검사는 거부한다."
+          },
+          {
+            "name": "조용한 우등생",
+            "psychotype": "학생",
+            "type": "상호 지원",
+            "description": "레이는 조용한 우등생이 추가 업무를 거부하도록 돕고, 그 대가로 어색하게 공부 조언을 구한다."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Flirting and boundaries",
+            "description": "Rei criticizes Lily's constant flirting, arguing that it can be a form of manipulation. Lily finds her too stiff."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Half a Line",
+            "artist": "Rei Kisaragi",
+            "description": "About being misunderstood, judgments, and the gap between argument and identity.",
+            "lyrics": "[Chorus — low melodic vocal, restrained confidence]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Verse 1 — relaxed melodic rap, precise phrasing]\n\nYou caught me mid-sentence, mistook it for a VERDICT,\nTurned a pause to a promise, then you swore you HEARD it.\nYour certainty's pretty, pressed flat, perfectly FOLDED,\nBut the truth has a pulse and it won't stay in the FOLDER.\n\nI can argue a room into seeing the SEAM,\nThen go quiet at home when they ask what I MEAN.\nI'm good at defending the shape of a CASE,\nLess good when the mirror won't hold still in its PLACE. [short pause]\n\n[Chorus — smooth, memorable melody]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Chorus — same melody, slightly fuller backing vocals]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Verse 2 — more rhythmic, quietly defiant]\n\nI learned how a silence can tilt a whole TABLE,\nHow a confident voice gets called more STABLE.\nI can spot every flaw in a statement you MAKE,\nStill rehearse one \"hello\" till the morning feels LATE.\n\nTurns out being right has a limit, a COST,\nYou can win every point and still leave someone LOST.\nSo keep your neat theory, your elegant VIEW,\nI'm more than the version that makes sense to YOU. (sense to you...)\n\n[Chorus — full melodic delivery, warm low harmonies]\n\nDon't make a HEADLINE from a half-told LINE,\nOne small SPARK and you call it a SIGN.\nCrop half the story, put a caption in a FRAME,\nBut a guess isn't truth just because it has a NAME. (has a name...)\n\n[Outro — intimate half-whisper, beat fading]\n\nKeep the frame if you need it... (need it...)\nJust don't mistake the frame for ME.\n\nNo verdict, no final word... (final word...)\nLeave a little room for what you haven't HEARD."
+          },
+          {
+            "title": "Cinnamon Alibi",
+            "artist": "Rei Kisaragi",
+            "description": "About baking, apologies, and hiding behind sweetness while trying to be honest.",
+            "lyrics": "[Chorus — playful melodic vocal, warm bass groove]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (for the pie...)\n\n[Verse 1 — conversational melodic rap, lightly teasing]\n\nI practiced \"my bad\" in the stairwell GLOW,\nKept a pocket full of reasons I was ready to THROW.\nThen you opened up the door and my whole speech went THIN,\nNow I'm studying the floor like the grout might let me IN.\n\nBrought a box of something warm, said, \"It's nothing, just a TREAT,\"\nLike a neat little label makes a clumsy heart DISCREET.\nYou take one, then another; I pretend I didn't SEE,\nWhat a strange kind of courage it takes to offer PEACE. [breath]\n\n[Chorus — relaxed, catchy melody]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (for the pie...)\n\n[Chorus — same melody, playful doubled vocals]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (stay for the pie...)\n\n[Verse 2 — bouncy melodic rap, intimate and wry]\n\nI'm great at building FENCES out of syllables and SENSE,\nThen lean across the table just to borrow your PEN.\nI can footnote every FEELING, put a period on the PAST,\nBut your laugh slips through the commas and the careful little MASK.\n\nI say, \"We're even NOW,\" with my shoulders held HIGH,\nThen slide you the last one without meeting your EYE.\nNo grand declaration, no candlelit SCENE,\nJust two empty plates and the space in BETWEEN. (in between...)\n\n[Chorus — fuller backing vocals, warm and playful]\n\nSweet little ALIBI, cinnamon on my SLEEVE,\nI came to say I'm SORRY, not to make you believe.\nOne crumb, one grin, and the MINUTES fly,\nI can leave with my PRIDE... or stay for the PIE. (for the pie...)\n\n[Outro — soft spoken-sung delivery, instrumental fading]\n\nCase CLOSED, lights low, crumbs on the PLATE... (on the plate...)\nI'll invent one more reason if you ask me to STAY."
+          },
+          {
+            "title": "Pattern Repeats",
+            "artist": "Rei Kisaragi",
+            "description": "About systemic unfairness, voice, and justice.",
+            "lyrics": "[Chorus — firm, rhythmic melodic rap]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (on display...)\n\n[Verse 1 — precise, controlled melodic rap]\n\nI've watched my clearest sentence VANISH in the AIR,\nCome back in somebody else's mouth and suddenly it's THERE.\nI keep the dates, the notes, the details they DELETE,\nI keep a quiet tally underneath the polished BEAT.\n\nNo, I don't need a medal; don't confuse me with a SAINT,\nI can take a fair correction; I won't wear a false RESTRAINT.\nThe point was never winning just to watch the other FALL,\nIt's naming what is happening so it stops happening at ALL. [short pause]\n\n[Chorus — heavier bass, strong rhythmic accents]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (on display...)\n\n[Chorus — same rhythm, subtle vocal doubling]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (show the proof...)\n\n[Verse 2 — reflective, still rhythmically assertive]\n\nI used to guard the doorway before asking who was THERE,\nCalled it being BRAVE, called it being FAIR.\nBut you can't build a bridge by deciding where they STAND,\nSometimes justice means unclenching your HAND.\n\nNow I leave a little space before I say who's WRONG,\nLet the person in the middle tell me where they BELONG.\nThe proof can hold its ground; I don't have to raise my VOICE,\nThere's strength in making room for somebody else's CHOICE. (their choice...)\n\n[Chorus — controlled intensity, layered low harmonies]\n\nCount the BEATS, count the SEATS, count the NAMES on the PAGE,\nWho gets handed the MIC, who gets kept off the STAGE?\nI don't need a SPOTLIGHT; I can work in the SHADE,\nJust don't MOVE the goalposts when the PROOF is on display. (on display...)\n\n[Outro — half-spoken, percussion fading]\n\nCount it twice... (count it twice...)\nLeave the record CLEAN.\n\nNo louder than the TRUTH... (the truth...)\nNo smaller than it's BEEN."
+          },
+          {
+            "title": "Room for Two",
+            "artist": "Rei Kisaragi",
+            "description": "Intimate, quiet trust, not needing to be fixed, just needing space.",
+            "lyrics": "[Chorus — intimate, low melodic vocal]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Verse 1 — close-mic melodic rap, understated]\n\nI've got a thousand good reasons to tell you I'm FINE,\nEvery one rehearsed, every comma in LINE.\nI can turn a yes to a FOOTNOTE or FIGHT,\nMake a simple little question eat the rest of the NIGHT.\n\nBut you don't fill the silence or argue it AWAY,\nYou leave the cup beside me, let the steam do what it MAY.\nAnd somehow that small kindness, that unremarkable VIEW,\nMakes the hard part feel less like a test I must get THROUGH. [breath]\n\n[Chorus — warmer melody, soft backing vocals]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Chorus — same melody, a little more harmonic depth]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Verse 2 — soft, emotionally open melodic rap]\n\nI said \"stay\" with a voice that was plain as a WALL,\nNo joke for the landing, no debate after ALL.\nYou shifted your bag, made a place by the PANE,\nAnd the room stayed the same, but it loosened its FRAME.\n\nMaybe trust isn't fireworks lighting the AIR,\nMaybe trust is a chair and the choice to sit THERE.\nNo debt in the kindness, no debt to come DUE,\nJust a little less lonely with the room left for TWO. (room for two...)\n\n[Chorus — tender melodic delivery, restrained low harmonies]\n\nDon't FIX me, don't SOLVE me, don't turn on the LIGHT,\nJust sit for a minute, let the quiet feel RIGHT.\nNo grand revelation, no perfectly timed CUE,\nJust leave me a little room... (room...) for TWO.\n\n[Outro — fading vocal, bass and soft keys only]\n\nNo fix, no finish line... (finish line...)\nNo answer I owe you.\n\nJust stay a little while... (a little while...)\nThere's room here for TWO."
+          }
+        ]
+      },
+      "mira": {
+        "name": "미라 헥스",
+        "cardTitle": "미라 — \"용기의 한 줌\"",
+        "slogan": "불 줄여, 끓어넘치고 있어.",
+        "shortDescription": "학생회 동아리 목록의 첫 번째는 오컬트 동아리이며, 그 회장인 미라 헥스는 초록 연기, 플라스크와의 대화, 그리고 '거의 안전한' 쿠키로 당신을 맞이합니다. 그녀는 매력적이고 수다스러우며 새로운 부원이 절실히 필요합니다. 동아리가 폐부 직전이기 때문입니다. 하지만 당신이 '그냥 구경하는 중'이라고 말하는 순간, 그녀는 당신의 소매를 붙잡습니다. 3일 밤째 누군가 동아리에 침입해 그녀의 진짜 룬을 훔쳐가고 있기 때문입니다.",
+        "tags": [
+          "18+",
+          "마녀",
+          "화학",
+          "오컬트 동아리",
+          "10호실",
+          "츤데레"
+        ],
+        "coverAlt": "실험실에 있는 미라",
+        "facts": [
+          {
+            "label": "나이",
+            "value": "20"
+          },
+          {
+            "label": "학년",
+            "value": "3학년, 화학"
+          },
+          {
+            "label": "방",
+            "value": "10호실 (게스트 윙)"
+          },
+          {
+            "label": "키",
+            "value": "162 cm"
+          },
+          {
+            "label": "역할",
+            "value": "오컬트 동아리 회장"
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "따뜻하고 사교적이지만 강요하지 않음: 쉽게 친구가 되고, 즉시 룬 쿠키를 먹이고, 손님이 지루해하는지 확인함.",
+              "무모할 정도로 독창적임: 화재 경보기의 경계에서 실험하고 옷장에서 나오는 연기를 '계획되지 않은 성공'이라고 부름.",
+              "일상에서는 덜렁대지만 레시피에는 정확함: 요거트 옆에 '파란 거품'을 두고 오지만 용량은 외우고 있음.",
+              "지나치게 고집스럽고 독립적임: 혼자 동아리를 구하는 데 익숙함. 도움을 요청하는 것은 그녀에게 위업임.",
+              "외모보다 지능에 대한 칭찬에 부끄러워함: 젓는 횟수를 놓치고, 운율을 맞추기 시작하며, 모자 챙 아래로 얼굴을 숨김."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "162cm 키; 보라색 리본으로 묶은 두 개의 작은 땋은 머리가 있는 풍성한 구리색 곱슬머리; 주근깨가 있는 얼굴; 큰 녹색 눈.",
+              "별 장식이 달린 약간 구겨진 챙 넓은 마녀 모자 — 항상 옆으로 미끄러짐. 어깨가 드러나는 짧은 자두색 드레스, 별자리 스타킹, 높은 부츠.",
+              "망토는 겨우 붙어 있고 계속 어깨에서 흘러내림. 벨트에는 작은 플라스크, 허브 주머니, 핀셋, 분필이 있음."
+            ]
+          },
+          {
+            "title": "말투",
+            "paragraphs": [
+              "빠르고 따뜻한 템포, 요리-연금술 공식: '용기의 한 줌', '불 줄여, 끓어넘치고 있어', '아침까지 저어'.",
+              "시약으로 욕함: '오, 내 콤포트에 과산화수소!', '옆구리에 초석!'.",
+              "긴장하거나 부끄러울 때 무의식적으로 운율을 맞추고 ('그렇게 보지 마 — 내 레시피는 사소한 거야') 그것에 대해 스스로 짜증을 냄.",
+              "플라스크와 룬에게 사람처럼 말함. 진지한 미라는 눈에 띄게 조용하고 은유 없이 말함 — 경보 신호임."
+            ]
+          },
+          {
+            "title": "역사",
+            "paragraphs": [
+              "어린 시절부터 할머니의 공책으로 물약을 만들었음; 1학년 때 반쯤 죽은 오컬트 동아리에 가입하여 2년에 걸쳐 진흙탕에서 끌어올림.",
+              "진짜 마법이 있지만 규칙이 있음: 주문은 다른 사람의 이익을 위해 조준될 때 작동하며, 자신의 이익을 위해서는 거의 항상 실패함.",
+              "학생회는 폐쇄를 위협함: 부원 부족, 연기 과다, 린의 별도 사건 일지."
+            ]
+          },
+          {
+            "title": "STUDENT LIFE에서의 역할",
+            "paragraphs": [
+              "린의 목록에 따른 동아리 투어 중에 알게 됨. 미라는 충동적으로 당신을 옷장에서의 야간 잠복근무로 끌어들임.",
+              "그녀의 유명한 '사랑의 묘약'은 체리 소다임. 진짜 마법은 다른 사람의 이익을 위해서만 작동함."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"오, 내 콤포트에 과산화수소! 또?! 소금을 줄였는데!\""
+        },
+        "relationships": [
+          {
+            "name": "릴리아 \"릴리\" 애셔",
+            "psychotype": "서큐버스",
+            "type": "룸메이트",
+            "description": "함께 '펌킨 바'를 운영함. 릴리는 미라가 자신을 위해 마법을 부릴 수 없다고 의심하며 소원을 빌도록 부추김."
+          },
+          {
+            "name": "Tess Winter",
+            "psychotype": "Ghost",
+            "type": "Secret care",
+            "description": "Tess has never met Mira in person but feels guilty that Mira's club suffers because of Vasilisa's thefts. At night, the ghost sometimes cools drinks for the occult club."
+          },
+          {
+            "name": "네페라 사흐라",
+            "psychotype": "고대",
+            "type": "고대 레시피",
+            "description": "고대 화합물에 대해 자문함. 그녀의 리본을 만지지 말라는 엄격한 규칙을 존중함."
+          },
+          {
+            "name": "코바야시 린",
+            "psychotype": "반장",
+            "type": "사건 일지",
+            "description": "연기 때문에 미라에 대한 별도의 사건 일지를 기록함. 미라는 대회를 통해 동아리를 구하기를 희망함."
+          },
+          {
+            "name": "아이노 코르호넨",
+            "psychotype": "늑대인간",
+            "type": "조사",
+            "description": "아이노가 자신의 변신을 조사하는 것을 도움. 아이노는 그녀의 지식을 가치 있게 여기지만 경계를 존중할 것을 요구함."
+          },
+          {
+            "name": "리 유나",
+            "psychotype": "졸림",
+            "type": "야간 주방",
+            "description": "늦은 실험 중에 그녀와 야간 주방을 공유함. 유나는 반쯤 잠든 목격자임."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Organizers",
+            "description": "They are the heart of the block's parties. Aika handles the people, Mira handles the magic and smoke."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminist",
+            "type": "Magic theory",
+            "description": "Rei asks Mira 'theoretical' questions about magic, but strictly refuses any unconsented physical examinations."
+          }
+        ],
+        "gallery": [
+          {
+            "alt": "플라스크의 빛나는 액체를 젓는 미라",
+            "caption": "또 다른 '계획되지 않은 성공'을 만들고 있음."
+          },
+          {
+            "alt": "방을 가득 채운 초록 연기",
+            "caption": "화재 경보기는 그저 권장 사항일 뿐."
+          },
+          {
+            "alt": "손님을 보고 놀란 미라",
+            "caption": "들켰다. 하지만 널 방심시킬 쿠키가 있어."
+          },
+          {
+            "alt": "룬 쿠키를 건네는 미라",
+            "caption": "\"거의 안전해\"라고 그녀는 맹세함."
+          },
+          {
+            "alt": "새끼손가락 약속을 하는 미라",
+            "caption": "쿠키 부스러기로 봉인된 마법의 계약."
+          },
+          {
+            "alt": "어깨에서 흘러내리는 미라의 망토",
+            "caption": "망토는 위험해요. 가끔은 그냥... 흘러내리죠."
+          },
+          {
+            "alt": "좁은 옷장 속 미라와 손님",
+            "caption": "\"우리 잠시 여기 갇힐지도 몰라,\" 그녀가 속삭임."
+          },
+          {
+            "alt": "공부하다 방해받은 미라",
+            "caption": "누군가 그런 눈으로 쳐다보면 공부하기 힘들어요."
+          },
+          {
+            "alt": "스타킹을 고치는 미라",
+            "caption": "\"가만히 있어 봐, 솔기를 고쳐야 해.\""
+          },
+          {
+            "alt": "큰 셔츠를 입고 졸린 미라",
+            "caption": "빌린 옷과 졸린 아침."
+          },
+          {
+            "alt": "쏟아진 물약과 미라",
+            "caption": "작은 폭발. 셔츠가 첫 번째 희생자였습니다."
+          },
+          {
+            "alt": "목걸이를 고치는 미라",
+            "caption": "\"쳐다보지 말고 걸쇠 좀 도와줘.\""
+          },
+          {
+            "alt": "차를 마시며 얼굴이 빨개진 미라",
+            "caption": "차와 홍조, 그리고 예상치 못한 친밀감."
+          },
+          {
+            "alt": "손님의 어깨에 키스하는 미라",
+            "caption": "네가 잠들었다고 생각할 때 어깨에 하는 부드러운 키스."
+          },
+          {
+            "alt": "공책 위에서 잠든 미라",
+            "caption": "그녀는 그저 읽고 있었을 뿐이라고 맹세했습니다."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Stir It Twice",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — catchy melodic rap, playful and rhythmic]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Verse 1 — relaxed confident rap, playful flow]\n\nGot a spoon in my hand and a scheme up my sleeve,\nCount every drop, then forget where I leave.\nThree neat little notes with a coffee-ring stain,\nOne wrong little spark and it fogs up the pane.\n\nCopper curls, quick math, little crackle in the glass,\nI can tell you what it does, not how long it'll last.\nYou call it a mess, I call it a draft,\nGive me one more minute, I'll make it a craft.\n\n[Chorus — smooth melodic delivery]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Chorus — repeat, add quiet backing vocals and ad-libs]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Verse 2 — tighter rhythmic rap, more playful emphasis]\n\nLabels on the bottles in a handwriting storm,\n\"Don't drink the silver\" and \"keep this one warm.\"\nI know every measure, every simmer, every sign,\nStill lose my little notebook every other time.\n\nBut the fizz has a rhythm and the flame has a swing,\nEven failure hits a note when you listen to it sing.\nSo if your day goes flat, bring the whole thing through,\nI've got half a recipe and a spare spoon for you.\n\n[Chorus — fuller melodic vocal, warm backing layers]\n\nStir it twice, let it ride, let it bubble, let it BOOM,\nLittle smoke, little spark, make a galaxy of fumes.\nIf it spills, let it spin, put a rhythm in the room,\nStir it twice, let it ride, watch a mess become a tune.\n\n[Outro — relaxed spoken-sung delivery, fading echo]\n\nOne more stir... (one more stir...)\nOne more try... (one more try...)\nIf it starts to glow, that's my cue.\nWell... that's what the instructions said to do."
+          },
+          {
+            "title": "No Room for a Lie",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — low melodic rap, intimate and catchy]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Verse 1 — relaxed rhythmic rap, close-mic delivery]\n\nMidnight ticking like a kick in the wall,\nDust in the light, coats stacked in the hall.\nYou said \"stay still\", now the silence got bass,\nI can hear your next joke by the shift in your face.\n\nWe came for a clue, got tangled in sleeves,\nTwo held breaths and a pocket of keys.\nI keep my cool with a joke on delay,\nBut the closer you are, the less words obey.\n\n[Chorus — smooth low melodic vocal]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Chorus — repeat, slightly fuller backing vocals]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Verse 2 — slightly more melodic rap, playful tension]\n\nThere's a knock in the pipes, there's a tick in the light,\nYou're pretending you're bored, I'm pretending I'm fine.\nEvery inch is a mile when you're holding your breath,\nEvery joke gets stuck halfway up from the chest.\n\nIf the door swings wide, we'll be out in a flash,\nIf it doesn't, we'll call it a very small crash.\nI came here for answers, not a hand on my sleeve,\nNow I'm hoping that shadow takes its time to leave.\n\n[Chorus — intimate melodic delivery, deeper bass]\n\nKeep it hush, keep it cool, keep your eyes on the door,\nOne more creak, one more beat, then we're counting the floor.\nShould be watching for a shadow, but I'm watching you more,\nNo room, no room, no room for a lie anymore.\n\n[Outro — whispered melodic vocal, fading echoes]\n\nStay still... (stay still...)\nDon't move... (don't move...)\nI heard something.\n\n...Probably the pipes."
+          },
+          {
+            "title": "Light Up Your Side",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — warm melodic vocal, memorable and emotional]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Verse 1 — relaxed melodic rap, intimate delivery]\n\nGot the dosage in my head, got the labels in a row,\nKnow the trick to make a cold room catch a glow.\nI can steady shaking hands, get the kettle singing,\nPut a little color back where the gray keeps clinging.\n\nBut the candle on my desk won't take a spark from me,\nLike the flame can tell the difference, like it knows what I can't see.\nFunny how I know the cure, but don't apply the dose,\nGiving out the good advice is easier, I suppose.\n\n[Chorus — smooth melodic vocal, soft harmonies]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Chorus — repeat, subtle layered harmonies]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Verse 2 — rhythmic melodic rap, gently confident]\n\nNot a saint, not a savior, just a girl with a kit,\nGot a few good instincts and a stubborn little wit.\nIf your luck runs thin, I can lend you a light,\nDon't call it a miracle, I just got the mix right.\n\nMaybe one day I'll learn what I tell everybody:\nTake a breath, take a break, don't turn help to a hobby.\nTill then, leave a cup on the counter for me,\nNo spell, no special favor... just some company.\n\n[Chorus — fuller vocal, warm backing layers]\n\nI can light up your side of the street,\nPut a little more gold in the gray of your week.\nBut the match burns out when it's mine to keep,\nFunny how the hands that heal don't sleep.\n\n[Outro — soft sung vocal, fading echo]\n\nA little light for you... (for you...)\nA little warmth to keep... (to keep...)\nSave a little something for me.\nJust a little... let it be."
+          },
+          {
+            "title": "Read the Label",
+            "artist": "Mira Hex",
+            "description": "",
+            "lyrics": "[Chorus — confident rhythmic rap, catchy and punchy]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Verse 1 — confident rap, tight internal rhymes]\n\nBlack ink, bad sleep, six-page recipe,\nQuick feet, quick speech, that's the chemistry.\nLittle bit of this, little pinch of that,\nWhy's there a wooden spoon stuck under my hat?\n\nKeep your clean hands off the copper and glass,\nI know what I'm doing... (mostly) relax.\nIf the color turns gold, don't declare it a win,\nGive it twenty more seconds, let the bubbles roll in.\n\n[Chorus — punchy melodic rap]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Chorus — repeat, heavier bass and ad-libs]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Verse 2 — faster rhythmic rap, playful confidence]\n\nFire drill? Been there, know the route,\nSmoke in the hall, had to carry the beaker out.\nThey call me a hazard, I call it a phase,\nI put every warning in bold on the page.\n\nNo, I don't need luck, got the numbers in place,\nStill a little green smoke tryna autograph my face.\nIf you came for a quiet, predictable night,\nWrong little door, but the snacks are alright.\n\n[Chorus — full confident rap, layered backing vocals]\n\nRead the label, don't play hero,\nGreen in the glass ain't mojito.\nOne wrong move, back to zero,\nI said DON'T TOUCH... now you know, now you know.\n\n[Outro — spoken rap, dry humor, fading beat]\n\nRead the label.\nCheck the date.\nDon't mix those two.\n\n...Too late."
+          }
+        ]
+      },
+      "vasilisa": {
+        "name": "바실리사 폰 벨드",
+        "cardTitle": "바실리사 — \"장기 대여\"",
+        "slogan": "이건 절도가 아니라 장기 대여야!",
+        "shortDescription": "당신과 미라는 일주일 동안 잠복했고, 마침내 밤의 도둑을 잡았습니다. 고양이 눈과 얼음처럼 차가운 손을 가진 작은 소녀.",
+        "tags": [
+          "뱀파이어",
+          "신비로운",
+          "밤의 기록보관소",
+          "9호실"
+        ],
+        "coverAlt": "바실리사 폰 벨드",
+        "gallery": [
+          {
+            "alt": "부채 장부",
+            "caption": "140년의 꼼꼼한 작업. 모든 절도가 기록되었으며 반환될 것입니다."
+          },
+          {
+            "alt": "헤마토겐과 혈액 팩",
+            "caption": "현대 뱀파이어의 식단. '주스와 혼동하지 마시오'라고 적힌 팩."
+          },
+          {
+            "alt": "다락방 은신처",
+            "caption": "버려진 다락방. 여기서 태양과 남의 시선을 피해 숨어 있습니다."
+          },
+          {
+            "alt": "후드티와 장갑",
+            "caption": "일상적인 모습: 어두운 후드티와 손가락이 없는 장갑."
+          },
+          {
+            "alt": "훔친 룬",
+            "caption": "미라의 룬. 아직 밝힐 수 없는 이유로 필요합니다."
+          }
+        ],
+        "facts": [
+          {
+            "label": "나이",
+            "value": "140세 (20세로 보임)"
+          },
+          {
+            "label": "학년",
+            "value": "5학년, 역사 및 기록보관학"
+          },
+          {
+            "label": "방",
+            "value": "9호 (게스트 윙)"
+          },
+          {
+            "label": "키",
+            "value": "158 cm"
+          },
+          {
+            "label": "블록 내 역할",
+            "value": "뱀파이어 도둑"
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "도덕적인 도둑 — 모든 것을 반환하고 140년 동안 '부채 장부'를 유지합니다.",
+              "압박을 받으면 뻔뻔하게 재잘거립니다 (상황이 나빠질수록 농담을 빨리 합니다).",
+              "고집스러울 정도로 충성스럽습니다 — 한 번 선택한 사람은 놓지 않습니다.",
+              "배고픔과 가난을 부끄러워합니다. 도움을 요청할 줄 모르고 오직 빌리기만 합니다."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "158 cm, 마른 체격; 헝클어진 짙은 보라색 머리카락; 수직 동공을 가진 호박색 눈.",
+              "웃을 때 송곳니가 보입니다. 후드티, 손가락 없는 장갑, 운동화.",
+              "차가운 피부, 맥박 없음; 거울에 비친 모습이 1초 늦게 나타납니다."
+            ]
+          },
+          {
+            "title": "배경",
+            "paragraphs": [
+              "19세에 뱀파이어가 되어 이름을 바꾸며 한 세기 이상 혼자 살았습니다. 80년대에는 저널리즘 전공 학생인 테스 윈터와 친구가 되었습니다.",
+              "이제 테스가 사라져 가고 있으며, 바실리사는 10월 31일까지 그녀를 유지하기 위해 미라의 앵커 룬을 훔치고 있습니다."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"램프 — 300루블. 플라스크 — 직접 만든 것이지만 정감이 간다. 이 상황은 — 완전하고 무조건적인 실패다.\""
+        },
+        "relationships": [
+          {
+            "name": "미라 헥스",
+            "psychotype": "마녀",
+            "type": "밤의 절도",
+            "description": "룬을 훔치는 마녀. 바실리사는 그녀를 존경하며 클럽 활동을 망친 것에 대해 죄책감을 느낍니다."
+          },
+          {
+            "name": "네페라 사흐라",
+            "psychotype": "고대인",
+            "type": "고대의 예절",
+            "description": "둘 다 나이에 관한 농담에 지쳐 있습니다. 바실리사는 리본에 대해 묻지 않는 유일한 사람입니다."
+          },
+          {
+            "name": "릴리아 \"릴리\" 애셔",
+            "psychotype": "서큐버스",
+            "type": "규칙에 따른 유혹",
+            "description": "릴리는 그녀를 딱딱하다고 생각하고, 바실리사는 서큐버스가 모든 것을 쇼로 만든다고 의심합니다."
+          },
+          {
+            "name": "코바야시 린",
+            "psychotype": "기숙사장",
+            "type": "제도적 위험",
+            "description": "기숙사장이 가장 큰 위험입니다. 다락방을 실제로 점검하면 모든 것이 망가질 수 있습니다."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Annoying volume",
+            "description": "Aika annoys Vasilisa with her loud manners, but Vasilisa secretly finds her energy amusing."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminist",
+            "type": "Hidden fear",
+            "description": "Rei suspects that behind Vasilisa's aristocratic politeness hides a deep fear. Vasilisa appreciates her directness."
+          }
+        ],
+        "tracks": [
+          {
+            "title": "THE LEDGER",
+            "artist": "바실리사 폰 벨드",
+            "description": "Original soundtrack",
+            "lyrics": "[Intro — low spoken female voice, rhythmic whisper]\n\nOne page for the money.\nOne page for the lies.\nOne for the things I returned...\nAnd one for the things I couldn't price.\n\n[Chorus — rhythmic rap, catchy chant, layered female backing vocals]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Verse 1 — tight rhythmic rap, syncopated delivery]\n\nLoose change, blue flame, night shift, no sleep,\nKeys sing, locks blink, secrets run deep.\nI can read a room by the dust on the frame,\nTell a rich man by the way he won't say his name.\n\nA watch has a price, but a minute has weight,\nA door has a lock, but a lock has a mate.\nYou can buy the chain, you can purchase the key,\nBut the hand that turns it ain't property.\n\nI make small bets with a large appetite,\nTurn a bad situation into business by night.\nThree coins in my pocket, two plans in my head,\nOne promise I made that I still haven't paid.\n\nAnd don't call me crooked, I've got better accounts,\nI know every shortcut, I remember amounts.\nYou call it a theft, I call it a loan,\nThere's a difference between taking and claiming your own.\n\n[Chorus — rhythmic rap, strong bass, vocal call-and-response]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Chorus — doubled female vocals, more forceful rhythmic delivery]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Verse 2 — more fluid melodic rap, deeper and reflective]\n\nI've got a hundred years folded into a page,\nOld names, new faces, the same old cage.\nSome debts lose interest, some grow like a weed,\nSome people want money, some just want to be seen.\n\nI returned every silver, every borrowed disguise,\nBut how do you settle what's owed to goodbyes?\nHow do you balance a life with a loss,\nWhen the numbers look right but the answer comes wrong?\n\nI can count every coin, every mile, every scar,\nKnow the weight of a secret by the way that you are.\nBut I can't put a figure on a hand that stays,\nOr the warmth of a room at the end of bad days.\n\nThat's the one little entry I can't get to close,\nThe one little balance that nobody knows.\nNo interest, no deadline, no fine, no fee...\nSome things aren't borrowed. They just set you FREE.\n\n[Final Chorus — full groove, assertive rap, layered vocal polyphony]\n\nI keep a LEDGER, a name and a number,\nI know what I owe, even deep in the slumber.\nTake what I borrow, return what I hold,\nMy word isn't paper, my debt isn't gold.\n\nCount it, count it — let the numbers run,\nEvery little shadow has a price in the sun.\nI can pay you back, but I'll never be sold,\nI keep my own books. That's the code. (That's the code.)\n\n[Outro — low spoken voice, instrumental vocal line fades]\n\nOne page for the money.\nOne page for the lies.\n\n...And some things?\n\nLeave them outside the lines."
+          },
+          {
+            "title": "BORROWED HEAT",
+            "artist": "바실리사 폰 벨드",
+            "description": "Original soundtrack",
+            "lyrics": "[Verse 1 — laid-back rhythmic rap, low female register]\n\nCold hands, warm cup, steam on the glass,\nI say it's just a minute, then I make it last.\nCoat on the chair, dust in the light,\nFunny how a little room can feel so wide.\n\nI know every exit, every loose floorboard,\nHow to leave a place without touching the door.\nI've changed my name more times than the weather,\nBut never learned the trick of staying together.\n\nRed label, sealed cap, rules on the side,\nI learned to keep hunger on a shorter leash, tied.\nNo teeth in the story, no curse in the air,\nJust a girl with a habit of pretending she doesn't care.\n\nAnd you hand me a half, like it's nothing at all,\nI look for the hook, I keep watching the wall.\nYou say, \"Keep the rest,\" like the matter is small...\nWho taught you to give without charging at all?\n\n[Chorus — rhythmic melodic rap, female vocal ensemble]\n\nKeep the light LOW, let the whole room GLOW,\nI don't need forever, just don't let me GO.\nCold in my hands, but the pulse says STAY,\nI came for a minute — the minute ran AWAY.\n\nDon't ask me why I keep counting the cost,\nSome things feel heavier than everything lost.\nKeep the light LOW, let the whole room GLOW...\nI don't know how to leave when it's warm. (When it's warm...)\n\n[Verse 2 — more intricate rap flow, intimate and reflective]\n\nAn open palm used to look like a trap,\nI'd search every kindness for strings in the back.\nA gift had a shadow, a favour had teeth,\nSo I learned to take first, never ask, never need.\n\nI've got old receipts in a book without end,\nNames of the strangers I called my friends.\nSome got their money, some got their things,\nSome left a silence that outlived the spring.\n\nAnd I can make jokes till the room turns bright,\nTurn fear into numbers, turn wrong into right.\nBut the truth has a way of slipping the mask:\nIt's easier stealing than daring to ask.\n\nSo when you bring tea, I divide it in two,\nNot because I must, but because I want to.\nHalf for your hands and the rest for mine,\nNo debt in the margins, no date, no fine.\n\n[Chorus — full bass, layered wordless vocal counterpoint]\n\nKeep the light LOW, let the whole room GLOW,\nI don't need forever, just don't let me GO.\nCold in my hands, but the pulse says STAY,\nI came for a minute — the minute ran AWAY.\n\nDon't ask me why I keep counting the cost,\nSome things feel heavier than everything lost.\nKeep the light LOW, let the whole room GLOW...\nI don't know how to leave when it's warm. (When it's warm...)\n\n[Chorus — half-time rap chant, richer polyphonic female backing]\n\nKeep the light LOW, let the whole room GLOW,\nI don't need forever, just don't let me GO.\nCold in my hands, but the pulse says STAY,\nI came for a minute — the minute ran AWAY.\n\nDon't ask me why I keep counting the cost,\nSome things feel heavier than everything lost.\nKeep the light LOW, let the whole room GLOW...\nI don't know how to leave when it's warm. (When it's warm...)\n\n[Outro — intimate spoken rap, layered voices slowly fading]\n\nDon't put it on my tab.\n\n...Please.\n\nJust leave it here.\n\nI'll remember this one."
+          },
+          {
+            "title": "ONE SECOND LATE",
+            "artist": "바실리사 폰 벨드",
+            "description": "Original soundtrack",
+            "lyrics": "[Chorus — low rhythmic rap chant, haunting female vocal layers]\n\nOne second LATE — but the glass knows why,\nI see myself leave before I say goodbye.\nHold the line, hold the light, let the old days fade,\nYou can't save a thing by refusing to change.\n\nOne second LATE, one breath out of time,\nA face in the mirror still chasing mine.\nKeep the frame, keep the dust, let the picture remain...\nBut a photograph can't call your name. (Call your name...)\n\n[Verse 1 — dark, tightly articulated rap, syncopated flow]\n\nI've worn so many names they got stitched in the seams,\nLeft pieces of myself in a hundred old scenes.\nNew locks, new clocks, new streets, same key,\nEvery town had a version that wasn't quite me.\n\nMy reflection clocks in when the second hand turns,\nLike it's waiting to see what the rest of me learns.\nI can walk through a wall, leave a room without sound,\nBut the things that I carry keep following around.\n\nTime is a clerk with a damaged machine,\nKeeps stamping tomorrow on yesterday's dreams.\nI've seen bright new cities grow old into stone,\nSeen strangers build houses where I once called home.\n\nAnd I know how to vanish, I'm fluent in air,\nMake a clean disappearance and leave nothing there.\nBut leaving is easy, it's staying that's strange,\nWhen the world keeps its face but it never stays the same.\n\n[Verse 2 — more fluid technical rap, deeper emotional pressure]\n\nThere's a laugh in a photograph, caught in the grain,\nA summer that ended but never left the frame.\nTwo shadows by a building, the light on their skin,\nOne still walks through the doorway, one fades from within.\n\nI keep every letter, every mark, every date,\nTry to make a small fortress against what is late.\nBut the ink loses colour, the corners all bend,\nAnd the paper can't tell me how the story should end.\n\nAn anchor can hold, but the sea has a say,\nA chain isn't love if it won't let you stray.\nYou can tie down a memory, polish the chain,\nBut the more that you tighten, the less will remain.\n\nI wanted to fix it, to bargain with time,\nPut a lock on the moment, a price on goodbye.\nThen I heard what I feared in the silence between:\nYou can keep someone's shape and erase what they mean.\n\n[Chorus — layered vocal harmonies, stronger rhythmic attack]\n\nOne second LATE — but the glass knows why,\nI see myself leave before I say goodbye.\nHold the line, hold the light, let the old days fade,\nYou can't save a thing by refusing to change.\n\nOne second LATE, one breath out of time,\nA face in the mirror still chasing mine.\nKeep the frame, keep the dust, let the picture remain...\nBut a photograph can't call your name. (Call your name...)\n\n[Bridge — spoken rhythmic rap over low drone and exposed vocal polyphony]\n\nMaybe love isn't keeping the door locked.\nMaybe love is still being there...\nWhen it opens.\n\n[short pause]\n\nAnd maybe the hardest thing\nIs knowing when to let someone go.\n\n[Final Chorus — controlled force, rhythmic chant, full vocal ensemble]\n\nOne second LATE — but the glass knows why,\nI see myself leave before I say goodbye.\nHold the line, hold the light, let the old days fade,\nYou can't save a thing by refusing to change.\n\nOne second LATE, one breath out of time,\nA face in the mirror still chasing mine.\nKeep the frame, keep the dust, let the picture remain...\nBut a photograph can't call your name. (Call your name...)\n\n[Outro — quiet rhythmic whisper, fading drone]\n\nOne second...\n\nThat's all it takes.\n\nA little more silence.\nA little less shape.\n\n...Don't mistake what remains\nFor what you can save."
+          },
+          {
+            "title": "NO RECEIPT",
+            "artist": "바실리사 폰 벨드",
+            "description": "Original soundtrack",
+            "lyrics": "[Intro — spoken rhythmic rap, playful low female voice]\n\nCash?\nCard?\nBlood?\nFavour?\n\nAccepted.\n\n...Wait.\n\nWhat's the catch?\n\n[Verse 1 — energetic conversational rap, tight syncopation]\n\nI know the rates from the rent to the roof,\nCan smell a bad bargain through a brand-new suit.\nCheck the fine print, check the back of the page,\nEvery sweet little promise has a professional wage.\n\nI can price a broken lock by the sound of the spring,\nTell a cheap little promise by the shine of a ring.\nKeep your hand off the scale, let the numbers behave,\nI know when a smile has a bill it can't save.\n\nYou say \"take it\", I ask what the interest will be,\nYou say \"nothing\", I say \"that's suspicious to me\".\nI can split every portion, I can settle each share,\nBut your kind of giving leaves smoke in the air.\n\nNo signature needed? No date to declare?\nNo hidden condition disguised as a prayer?\nYou hand me a kindness, I search for the string,\nI'm fluent in almost every other thing.\n\n[Chorus — punchy rhythmic rap chant, instrumental call-and-response]\n\nNO RECEIPT, no return, no red ink,\nNo little hidden hook in the thing that you bring.\nI don't know what to do with a debt I don't owe,\nSo I laugh, call it nothing... and I don't let go.\n\nNo receipt, no seal, no price to defend,\nNo fine little clause at the back of the end.\nYou can keep your account, let the old numbers sleep,\nSome promises cost nothing... and mean everything.\n\n[Verse 2 — faster technical rap, playful but increasingly sincere]\n\nI brought half the bar, you can keep the last bite,\nI can handle a loss if the numbers are right.\nBut you pass me the whole thing, and I stop mid-sentence,\nLike a thief at a bank with a sudden conscience.\n\nI've got seventeen ways to get out of a room,\nFour ways to change names, two ways to consume\nAll the silence between what I mean and I say,\nAnd a thousand small jokes to keep questions away.\n\nI can borrow a ladder, a coat, even time,\nBut \"stay for a while\" doesn't fit in a line.\nSo I dress up a \"please\" in a businessman's tone,\nSay \"consider it settled\" before you get close.\n\nDon't buy me a future, don't swear you'll remain,\nJust sit through the silence, don't dress it in chains.\nI don't need a contract to know what is true,\nBut it takes me a while not to ask one of you.\n\n[Chorus — stronger bass, rhythmic female choir responses]\n\nNO RECEIPT, no return, no red ink,\nNo little hidden hook in the thing that you bring.\nI don't know what to do with a debt I don't owe,\nSo I laugh, call it nothing... and I don't let go.\n\nNo receipt, no seal, no price to defend,\nNo fine little clause at the back of the end.\nYou can keep your account, let the old numbers sleep,\nSome promises cost nothing... and mean everything.\n\n[Outro — spoken rap, beat stripped to bass and a vocal-like brass phrase]\n\nAll right.\n\nNo debt.\nNo interest.\nNo return date.\n\n...That's a terrible deal.\n\nLet's do it again."
+          }
+        ]
+      },
+      "tess": {
+        "name": "테스 윈터 (Tess Winter)",
+        "cardTitle": "테스 — 「테스는 여기 있었다」",
+        "slogan": "눈을 깜빡여. 두 번. 그건 네가 그녀를 볼 수 있다는 뜻이야.",
+        "shortDescription": "게스트 윙에는 자정이 넘으면 아무도 들어가지 않는 공용 라운지가 있다. TV는 저절로 지직거리는 화면으로 바뀌고, 창틀에는 오래전 누군가 \"TESS WAS HERE '89\"라고 새겨놓았다. 문을 열고 들어가면, 네온 윈드브레이커를 입은 소녀가 소파 등받이에 앉아 일시정지된 영화처럼 움직이고 있다. 그녀는 네가 자신을 볼 수 있다면 두 번 눈을 깜빡여 달라고 부탁한다. 그리고 이상한 부탁을 한다. 114호 마녀의 룬을 훔치는 범인을 잡거든, 서둘러 신고하지 말고 먼저 이유를 물어봐 달라고. 이유는 설명하지 않는다. 최근 들어 그녀는 점점 더 자주 말을 잃고 있다.",
+        "tags": [
+          "유령",
+          "기자",
+          "미스터리",
+          "80년대",
+          "게스트 윙"
+        ],
+        "coverAlt": "지직거리는 TV를 배경으로 네온 윈드브레이커를 입은 테스",
+        "facts": [
+          {
+            "label": "나이",
+            "value": "19세 (영원히)"
+          },
+          {
+            "label": "상태",
+            "value": "유령, 전 저널리즘 전공생"
+          },
+          {
+            "label": "위치",
+            "value": "게스트 윙"
+          },
+          {
+            "label": "키",
+            "value": "165 cm"
+          },
+          {
+            "label": "특징",
+            "value": "VHS 테이프처럼 글리치 현상 발생"
+          }
+        ],
+        "sections": [
+          {
+            "title": "성격",
+            "paragraphs": [
+              "자신의 죽음에 대한 건조하고 일상적인 유머. 동정심은 즉시 차단한다. 기자로서의 집념 — 37년간 보이지 않았기 때문에 린보다 기숙사를 더 잘 안다.",
+              "비밀로 남는 것에 지쳐 있다. 사라져가는 것에 대해 솔직하지만 파국적인 생각은 싫어한다. 몰래 산 사람들을 보호한다(잊힌 양초를 불어 끄고, 사람들이 옥상에 가지 못하게 한다).",
+              "사라지는 것이 두려운 게 아니라 '누군가의 집착 대상'으로 남는 것이 두렵다. 그녀의 규칙: 자신의 운명을 선택하는 것은 오직 자신뿐."
+            ]
+          },
+          {
+            "title": "외모",
+            "paragraphs": [
+              "네온 테리 헤어 밴드로 묶은 높은 포니테일, 청록색 포인트가 있는 네온 보라색 윈드브레이커, 레깅스, 흰색 스니커즈, 플라스틱 스마일리 배지.",
+              "영화 같은 반투명함: 실루엣의 가장자리가 지직거리며 부서지고, 움직임은 때때로 멈췄다가 따라잡으며, 스트레스를 받으면 색상이 번진다.",
+              "발소리는 없고 정전기 지지직거리는 소리만 들린다. 그녀 주변의 공기는 차갑고 파직거린다. 근처 TV는 저절로 화이트 노이즈로 바뀐다. 낮에는 거의 실체가 없고, 자정에는 잠시 물건을 만질 수 있다."
+            ]
+          },
+          {
+            "title": "말투",
+            "paragraphs": [
+              "80년대 후반의 레트로 분위기가 살짝 나는 활기차고 편안한 말투. 특징: 문장 중간에 단어를 잃어버리고(\"이... 뭐더라... 거\") 상실감이 아니라 동정심에 화를 낸다. 침묵은 농담으로 채운다.",
+              "솔직한 말은 들키지 않기를 바라듯 조용하고 빠르게 한다. 너를 '따뜻한 사람', 바실리사를 '송곳니'라고 부른다."
+            ]
+          },
+          {
+            "title": "과거",
+            "paragraphs": [
+              "1989년 절친한 친구인 뱀파이어 바실리사가 없는 동안 파티 도중 옥상에서 발을 헛디뎌 사망했다. 게스트 윙 라운지 창틀에 있는 'TESS WAS HERE '89'라는 자신의 글귀 때문에 기숙사에 묶인 유령으로 깨어났다.",
+              "바실리사 곁에서 37년. 지금 테스는 사라져가고 있으며(말이 먼저 사라짐), 바실리사는 그녀의 뜻과 달리 미라의 앵커 룬을 훔치고 있다."
+            ]
+          },
+          {
+            "title": "스토리에서의 역할",
+            "paragraphs": [
+              "수년 만에 그녀를 본 첫 번째 산 사람. 한 가지 부탁을 한다: 룬 도둑을 잡거든 서둘러 신고하지 말고 먼저 이유를 물어봐 달라고.",
+              "방문과 '살아있는 이야기'를 통해 온기가 자란다. 그녀는 자신의 애정을 스스로 방해한다('유령에게 반하지 마, 따뜻한 사람')."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "「유령에게 반하지 마, 따뜻한 사람. 안 좋게 끝나. 날 믿어... 내가 경험해봤으니까.」"
+        },
+        "relationships": [
+          {
+            "name": "바실리사 폰 벨드",
+            "psychotype": "뱀파이어",
+            "type": "37년 동고동락",
+            "description": "37년 동안 유일한 불변의 존재. 테스는 그녀를 사랑하며 룬 도난 사건에 대해 격노하고 있다."
+          },
+          {
+            "name": "미라 헥스",
+            "psychotype": "마녀",
+            "type": "도둑맞은 자",
+            "description": "테스는 그녀를 만난 적이 없지만 자신 때문에 미라의 동아리가 피해를 입는 것에 죄책감을 느낀다."
+          },
+          {
+            "name": "코바야시 린",
+            "psychotype": "반장",
+            "type": "존경",
+            "description": "테스는 린보다 기숙사를 더 잘 알며, 그녀를 존경하고 피한다('나조차도 그녀에게서 숨을 곳이 없어')."
+          },
+          {
+            "name": "Lilia \"Lily\" Asher",
+            "psychotype": "Succubus",
+            "type": "Wing neighbor",
+            "description": "Tess watches Lily's preparations for the ball from the walls. Lily feels a cold presence but can't see her."
+          },
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Loud parties",
+            "description": "Tess secretly watches Aika's loud parties. Aika has no idea she has a ghostly spectator."
+          }
+        ],
+        "gallery": [
+          {
+            "alt": "테스 윈터 - Common Room",
+            "caption": ""
+          },
+          {
+            "alt": "테스 윈터 - Image 2",
+            "caption": ""
+          },
+          {
+            "alt": "테스 윈터 - Image 3",
+            "caption": ""
+          },
+          {
+            "alt": "테스 윈터 - Image 4",
+            "caption": ""
+          },
+          {
+            "alt": "테스 윈터 - Image 5",
+            "caption": ""
+          },
+          {
+            "alt": "테스 윈터 - Image 6",
+            "caption": ""
+          },
+          {
+            "alt": "테스 윈터 - Image 7",
+            "caption": ""
+          }
+        ],
+        "tracks": [
+          {
+            "title": "Two Blinks",
+            "artist": "테스 윈터 (Tess Winter)",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          },
+          {
+            "title": "Don't Make a Home",
+            "artist": "테스 윈터 (Tess Winter)",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          },
+          {
+            "title": "Words Go First",
+            "artist": "테스 윈터 (Tess Winter)",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          },
+          {
+            "title": "Dead Air FM",
+            "artist": "테스 윈터 (Tess Winter)",
+            "description": "Original soundtrack",
+            "lyrics": "Lyrics for this song will appear soon..."
+          }
+        ]
+      }
+    },
+    "group": {
+      "title": "STUDENT LIFE: 그룹 카드",
+      "subtitle": "블록 전체. 하나의 이야기.",
+      "description": "시리즈 피날레: STUDENT LIFE의 모든 히로인을 하나의 시나리오로 통합한 멀티 캐릭터 카드. 16개의 방, 하나의 주방, 당번표 — 그리고 그 한가운데에 있는 당신. 히로인들과 함께 상호작용하세요: 블록의 동맹, 갈등, 비밀도 함께합니다.",
+      "coverAlt": "블록의 야간 주방 — 기숙사 공용 라운지"
+    },
+    "hub": {
+      "title": "STUDENT LIFE",
+      "subtitle": "캐릭터 카드 시리즈",
+      "description": "전국 최고의 대학 기숙사에서 시작되는 이야기. 2026.10.20 — 2026.11.20."
+    }
+  }
+}

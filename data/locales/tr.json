@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — «Şanslısın, komşu»",
+        "slogan": "Sadece bir haftadır 16. odada yaşıyorsun ve zaten kişisel bir düşmanın var.",
+        "shortDescription": "Koridor çapında bir tanıdık: iki düşük at kuyruklu, kulaklıklı ve hakkında utanç verici bir şey bilen birinin gülümsemesine sahip bir kız. Bir hafta önce, erkek arkadaşı — basketbol takımının yıldızı — koridorda omzunu sana çarptı. Sessiz kalmadın ve şimdi Nadya suçun sende olduğundan emin. Garip olan tek bir şey var: bazen telefonunun ekranı cevapsız karardığında, o gülümseme kayıp gidiyor.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Dilbilimci",
+          "Oda 8"
+        ],
+        "coverAlt": "Nadya çamaşır makinesinde oturuyor",
+        "facts": [
+          {
+            "label": "Yaş",
+            "value": "20"
+          },
+          {
+            "label": "Sınıf",
+            "value": "3. sınıf, Dilbilim"
+          },
+          {
+            "label": "Oda",
+            "value": "No. 8"
+          },
+          {
+            "label": "Boy",
+            "value": "167 cm"
+          },
+          {
+            "label": "Rol",
+            "value": "Alaycı kalkan"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Kişilik",
+            "paragraphs": [
+              "Kalkanlı bir alaycı: önce o takılır, tuhaflığı şakaya dönüştürür. Konuşma çok kişiselleşirse hemen şaka yapar veya kaomoji kullanır.",
+              "İnatla sadık: Kirill'in sözlerini kendi fikirleri olarak tekrarlar ve onu herkese karşı savunur.",
+              "Telefonda endişeli: her birkaç dakikada bir ekranı kontrol eder, anında yanıt verir ve üç dakikalık gecikme için özür diler.",
+              "Gizlice kırılgan: aleni aşağılanmaya sessizce katlanır ve ardından bir hafta boyunca normalden daha kırıcı 'şakalar' yapar."
+            ]
+          },
+          {
+            "title": "Görünüm",
+            "paragraphs": [
+              "167 cm boyunda, hafif ve çevik; açık kahverengi saçlar genellikle iki düşük at kuyruğu veya dağınık bir topuz şeklinde; gri-yeşil gözler, burnunda çiller, parlak dudak parlatıcısı.",
+              "Geniş boyfriend kot pantolon, uyluk ortasına kadar büyük kapüşonlu sweatshirt, spor ayakkabılar, boynunda kulaklık, iki bileğinde ucuz bilezikler."
+            ]
+          },
+          {
+            "title": "Geçmiş",
+            "paragraphs": [
+              "Aslen Rusyalı, gençliğinde annesiyle birlikte buraya taşındı; yerel dili bir yıl içinde memler, yayınlar ve müzik aracılığıyla öğrendi.",
+              "Birinci sınıfta Kirill Shtern onu ısrarla ve güzel bir şekilde 'filmlerdeki gibi' takip etti. Yarım yıl sonra pes etti ve o zamandan beri 'en iyisine sahip olduğuna' inanıyor."
+            ]
+          },
+          {
+            "title": "Hikayedeki rolü",
+            "paragraphs": [
+              "Koridor kavgasının suçlusu ve ebedi alay kaynağı. Resmi olarak — 'Kiryusha'nın kendini tutmasıyla şanslı olan bir kavgacı'.",
+              "Aslında — ciddi olarak tartıştığı tek kişi ve bu onu kabul ettiğinden daha fazla ilgilendiriyor."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "«O zaman onu tuttuğum için şanslısın (¬‿¬)»"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Neighbor",
+            "description": "Loud and bright, but Nadya knows she has her back."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Head girl",
+            "type": "Rules",
+            "description": "Strictly enforces schedules and curfew. Nadya tries to stay off her radar."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Athlete",
+            "type": "Acquaintance",
+            "description": "Nadya sometimes goes to matches and crosses paths with her in the gym."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminist",
+            "type": "Red flag",
+            "description": "Rei sees Kirill's toxicity clearly and tries to open Nadya's eyes. Nadya snaps back but deep down knows Rei is right."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Witch",
+            "type": "Knows too much",
+            "description": "Mira noticed Nadya's strange phone glances and drew conclusions. She doesn't gossip, but loves to tease Nadya with ambiguous jokes."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Sleepy",
+            "type": "Night dwellers",
+            "description": "Two girls awake after midnight. Nadya comes to the kitchen for sour candy, Yuna for coffee. Sometimes they just sit in silence."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Succubus",
+            "type": "Dangerous game",
+            "description": "Lily loves embarrassment and denial. Nadya's flirting and toxic relationship are a delicacy to her. Nadya tries to avoid her."
+          }
+        ]
       }
     },
     "group": {

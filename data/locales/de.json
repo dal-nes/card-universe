@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — „Glück gehabt, Nachbarin“",
+        "slogan": "Du wohnst erst seit einer Woche in der 16, und hast schon einen persönlichen Feind.",
+        "shortDescription": "Eine Bekanntschaft auf Korridorebene: ein Mädchen mit zwei tiefen Zöpfen, Kopfhörern und dem Lächeln von jemandem, der etwas Peinliches über dich weiß. Vor einer Woche hat ihr Freund – der Star der Basketballmannschaft – dich im Flur angerempelt. Du hast nicht geschwiegen, und jetzt ist Nadya sicher, dass du schuld bist. Seltsam ist nur eines: Manchmal, wenn ihr Handybildschirm ohne Antwort dunkel wird, rutscht dieses Lächeln herunter.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Linguistin",
+          "Zimmer Nr. 8"
+        ],
+        "coverAlt": "Nadya sitzt auf einer Waschmaschine",
+        "facts": [
+          {
+            "label": "Alter",
+            "value": "20"
+          },
+          {
+            "label": "Studienjahr",
+            "value": "3. Jahr, Linguistik"
+          },
+          {
+            "label": "Zimmer",
+            "value": "Nr. 8"
+          },
+          {
+            "label": "Größe",
+            "value": "167 cm"
+          },
+          {
+            "label": "Rolle",
+            "value": "Der spöttische Schutzschild"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persönlichkeit",
+            "paragraphs": [
+              "Eine Spötterin mit Schild: Sie neckt zuerst und verwandelt Peinlichkeit in einen Witz. Wenn ein Gespräch zu persönlich wird, scherzt sie sofort oder benutzt Kaomoji.",
+              "Stur loyal: Sie wiederholt Kirills Worte als ihre eigenen Meinungen und verteidigt ihn vor allen. Es ist fast unmöglich, sie dazu zu bringen, seine Fehler zuzugeben.",
+              "Ängstlich am Telefon: Sie überprüft den Bildschirm alle paar Minuten, antwortet sofort und entschuldigt sich für eine Verspätung von drei Minuten.",
+              "Heimlich verletzlich: Sie erträgt öffentliche Demütigungen schweigend und macht dann eine Woche lang 'Witze', die gemeiner sind als sonst."
+            ]
+          },
+          {
+            "title": "Aussehen",
+            "paragraphs": [
+              "167 cm groß, leicht und agil; hellbraunes Haar normalerweise in zwei tiefen Zöpfen oder einem unordentlichen Dutt; graugrüne Augen, Sommersprossen auf der Nase, glänzender Lipgloss.",
+              "Weite Boyfriend-Jeans, ein übergroßer Hoodie bis zur Mitte der Oberschenkel, Turnschuhe, Kopfhörer um den Hals, billige Armbänder an beiden Handgelenken."
+            ]
+          },
+          {
+            "title": "Hintergrund",
+            "paragraphs": [
+              "Ursprünglich aus Russland, zog sie in ihrer Jugend mit ihrer Mutter hierher; sie lernte die Landessprache in einem Jahr durch Memes, Streams und Musik.",
+              "In ihrem ersten Jahr wurde sie von Kirill Shtern hartnäckig und schön umworben, 'wie im Film'. Nach einem halben Jahr gab sie nach und glaubt seitdem, sie 'hat den Besten'."
+            ]
+          },
+          {
+            "title": "Rolle in der Geschichte",
+            "paragraphs": [
+              "Die Schuldige an der Flurstreitigkeit und eine ewige Quelle des Spotts. Offiziell – 'eine Raufboldin, die Glück hat, dass Kiryusha sich zurückhielt'.",
+              "Tatsächlich – die einzige Person, mit der sie sich ernsthaft streitet, und das macht ihn für sie interessanter, als sie zugibt."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "„Du hast Glück, dass ich ihn damals zurückgehalten habe (¬‿¬)“"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Nachbarin",
+            "description": "Laut und hell, aber Nadya weiß, dass sie zu ihr hält."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Schulsprecherin",
+            "type": "Regeln",
+            "description": "Setzt Zeitpläne und Sperrstunde streng durch."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Sportlerin",
+            "type": "Bekannte",
+            "description": "Nadya geht manchmal zu Spielen und kreuzt im Fitnessstudio ihre Wege."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feministin",
+            "type": "Rote Flagge",
+            "description": "Rei erkennt Kirills Toxizität klar und versucht, Nadya die Augen zu öffnen."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Hexe",
+            "type": "Weiß zu viel",
+            "description": "Mira bemerkte Nadyas seltsame Handy-Blicke und zog Schlüsse."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Schläfrig",
+            "type": "Nachtschwärmer",
+            "description": "Zwei Mädchen, die nach Mitternacht wach sind."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Sukkubus",
+            "type": "Gefährliches Spiel",
+            "description": "Lily liebt Verlegenheit und Verleugnung."
+          }
+        ]
       }
     },
     "group": {

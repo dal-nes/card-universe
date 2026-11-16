@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — \"May mắn cho cậu, hàng xóm\"",
+        "slogan": "Cậu mới sống ở phòng 16 được một tuần, và cậu đã có một kẻ thù riêng.",
+        "shortDescription": "Một người quen ở mức độ hành lang: một cô gái với hai bím tóc thấp, tai nghe và nụ cười của một người biết điều gì đó đáng xấu hổ về cậu. Một tuần trước, bạn trai của cô ấy - ngôi sao của đội bóng rổ - đã huých vai cậu ở hành lang. Cậu không im lặng, và bây giờ Nadya chắc chắn rằng cậu là người có lỗi. Điều kỳ lạ duy nhất là: đôi khi, khi màn hình điện thoại của cô ấy tối đi mà không có hồi âm, nụ cười đó lại biến mất.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Nhà ngôn ngữ học",
+          "Phòng 8"
+        ],
+        "coverAlt": "Nadya ngồi trên máy giặt",
+        "facts": [
+          {
+            "label": "Tuổi",
+            "value": "20"
+          },
+          {
+            "label": "Năm",
+            "value": "Năm thứ 3, Ngôn ngữ học"
+          },
+          {
+            "label": "Phòng",
+            "value": "Số 8"
+          },
+          {
+            "label": "Chiều cao",
+            "value": "167 cm"
+          },
+          {
+            "label": "Vai trò",
+            "value": "Tấm khiên chế giễu"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Tính cách",
+            "paragraphs": [
+              "Một người hay chế giễu với tấm khiên: cô ấy trêu chọc trước, biến sự ngượng ngùng thành một trò đùa. Nếu cuộc trò chuyện trở nên quá cá nhân, cô ấy sẽ đùa ngay hoặc sử dụng kaomoji.",
+              "Trung thành một cách bướng bỉnh: cô ấy lặp lại lời của Kirill như quan điểm của riêng mình, bảo vệ anh ấy trước mặt mọi người.",
+              "Lo lắng về điện thoại: cô ấy kiểm tra màn hình vài phút một lần, trả lời ngay lập tức và xin lỗi vì chậm trễ ba phút.",
+              "Bí mật dễ bị tổn thương: cô ấy chịu đựng sự sỉ nhục nơi công cộng trong im lặng, sau đó dành cả tuần để 'đùa' độc ác hơn bình thường."
+            ]
+          },
+          {
+            "title": "Ngoại hình",
+            "paragraphs": [
+              "Cao 167 cm, nhẹ nhàng và nhanh nhẹn; tóc nâu nhạt thường được tết thành hai bím thấp hoặc búi rối; mắt xanh xám, tàn nhang trên mũi, son bóng.",
+              "Quần jean boyfriend rộng, áo hoodie quá khổ dài đến giữa đùi, giày thể thao, tai nghe quàng cổ, vòng tay rẻ tiền trên cả hai cổ tay."
+            ]
+          },
+          {
+            "title": "Quá khứ",
+            "paragraphs": [
+              "Gốc Nga, cô ấy chuyển đến đây với mẹ từ khi còn trẻ; cô ấy học ngôn ngữ địa phương trong một năm qua meme, stream và âm nhạc.",
+              "Vào năm nhất, Kirill Shtern đã theo đuổi cô ấy một cách kiên trì và đẹp đẽ, 'như trong phim'. Sau nửa năm, cô ấy đã nhượng bộ và từ đó tin rằng cô ấy 'có người tốt nhất'."
+            ]
+          },
+          {
+            "title": "Vai trò trong câu chuyện",
+            "paragraphs": [
+              "Thủ phạm của cuộc cãi vã ở hành lang và là nguồn gốc của sự chế giễu vĩnh cửu. Chính thức — 'một kẻ hay gây gổ may mắn là Kiryusha đã kìm chế'.",
+              "Thực tế — người duy nhất cô ấy tranh cãi một cách nghiêm túc, và điều đó khiến cô ấy quan tâm đến anh ta nhiều hơn cô ấy thừa nhận."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "\"May mắn cho cậu là tôi đã giữ anh ta lại lúc đó (¬‿¬)\""
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Hàng xóm",
+            "description": "Ồn ào và tươi sáng, nhưng Nadya biết cô ấy sẽ ủng hộ mình."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Trưởng phòng",
+            "type": "Nội quy",
+            "description": "Thực thi nghiêm ngặt lịch trình và giờ giới nghiêm."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Vận động viên",
+            "type": "Người quen",
+            "description": "Nadya thỉnh thoảng đi xem các trận đấu và tình cờ gặp cô ấy ở phòng tập."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Nữ quyền",
+            "type": "Cờ đỏ",
+            "description": "Rei nhìn thấy rõ sự độc hại của Kirill và cố gắng mở mắt cho Nadya."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Phù thủy",
+            "type": "Biết quá nhiều",
+            "description": "Mira nhận thấy ánh mắt kỳ lạ của Nadya dành cho điện thoại."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Buồn ngủ",
+            "type": "Sinh vật đêm",
+            "description": "Hai cô gái thức sau nửa đêm."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Succubus",
+            "type": "Trò chơi nguy hiểm",
+            "description": "Lily yêu thích sự ngượng ngùng và phủ nhận."
+          }
+        ]
       }
     },
     "group": {

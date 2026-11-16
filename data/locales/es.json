@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — «Qué suerte tienes, vecinita»",
+        "slogan": "Solo llevas una semana viviendo en la 16 y ya tienes un enemigo personal.",
+        "shortDescription": "Una conocida a escala de pasillo: una chica con dos coletas bajas, auriculares y la sonrisa de alguien que sabe algo vergonzoso sobre ti. Hace una semana, su novio —la estrella del equipo de baloncesto— te empujó con el hombro en el pasillo. No te callaste, y ahora Nadya está segura de que la culpa es tuya. Lo único extraño es esto: a veces, cuando la pantalla de su teléfono se apaga sin recibir respuesta, esa sonrisa se desvanece.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Lingüista",
+          "Habitación 8"
+        ],
+        "coverAlt": "Nadya sentada en una lavadora",
+        "facts": [
+          {
+            "label": "Edad",
+            "value": "20"
+          },
+          {
+            "label": "Año",
+            "value": "3er año, Lingüística"
+          },
+          {
+            "label": "Habitación",
+            "value": "N.º 8"
+          },
+          {
+            "label": "Altura",
+            "value": "167 cm"
+          },
+          {
+            "label": "Rol",
+            "value": "El escudo burlón"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Personalidad",
+            "paragraphs": [
+              "Una burlona con escudo: se burla primero, convirtiendo la incomodidad en un chiste. Si una conversación se vuelve demasiado personal, bromea de inmediato o usa kaomoji.",
+              "Leal hasta la terquedad: repite las palabras de Kirill como sus propias opiniones, defendiéndolo ante todos.",
+              "Ansiosa con el teléfono: revisa la pantalla cada pocos minutos, responde al instante y se disculpa por un retraso de tres minutos.",
+              "Secretamente vulnerable: soporta en silencio la humillación pública y luego pasa una semana haciendo 'chistes' más crueles de lo habitual."
+            ]
+          },
+          {
+            "title": "Apariencia",
+            "paragraphs": [
+              "Mide 167 cm, es ligera y ágil; pelo castaño claro normalmente en dos coletas bajas o un moño desordenado; ojos gris-verdosos, pecas en la nariz, brillo de labios intenso.",
+              "Vaqueros anchos boyfriend, una sudadera oversize hasta medio muslo, zapatillas, auriculares al cuello, pulseras baratas en ambas muñecas."
+            ]
+          },
+          {
+            "title": "Trasfondo",
+            "paragraphs": [
+              "Originaria de Rusia, se mudó aquí con su madre en su juventud; aprendió el idioma local en un año a través de memes, streams y música.",
+              "En su primer año, Kirill Shtern la persiguió persistentemente y 'como en una película'. Después de medio año, cedió y desde entonces cree que 'tiene al mejor'."
+            ]
+          },
+          {
+            "title": "Rol en la historia",
+            "paragraphs": [
+              "La culpable de la pelea del pasillo y una fuente eterna de burlas. Oficialmente — 'una alborotadora que tiene suerte de que Kiryusha se contuviera'.",
+              "En realidad — la única persona con la que discute en serio, y eso hace que le interese más de lo que admite."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "«Qué suerte tienes de que lo detuviera en ese momento (¬‿¬)»"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Vecina",
+            "description": "Ruidoso y brillante, pero Nadya sabe que la respalda."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Delegada",
+            "type": "Reglas",
+            "description": "Hace cumplir estrictamente los horarios y el toque de queda."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Atleta",
+            "type": "Conocida",
+            "description": "Nadya a veces va a los partidos y se cruza con ella en el gimnasio."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feminista",
+            "type": "Bandera roja",
+            "description": "Rei ve claramente la toxicidad de Kirill e intenta abrir los ojos de Nadya."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Bruja",
+            "type": "Sabe demasiado",
+            "description": "Mira notó las extrañas miradas de Nadya al teléfono."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Somnolienta",
+            "type": "Noctámbulos",
+            "description": "Dos chicas despiertas después de la medianoche."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Súcubo",
+            "type": "Juego peligroso",
+            "description": "Lily ama la vergüenza y la negación."
+          }
+        ]
       }
     },
     "group": {

@@ -1800,6 +1800,120 @@
             "lyrics": "Lyrics for this song will appear soon..."
           }
         ]
+      },
+      "nadya": {
+        "name": "Nadya Volkogonova",
+        "cardTitle": "Nadya — ”Onnekas sinä, naapuri”",
+        "slogan": "Olet asunut huoneessa 16 vasta viikon, ja sinulla on jo henkilökohtainen vihollinen.",
+        "shortDescription": "Käytävätason tuttu: tyttö, jolla on kaksi matalaa saparoa, kuulokkeet ja sellaisen henkilön hymy, joka tietää sinusta jotain noloa. Viikko sitten hänen poikaystävänsä – koripallojoukkueen tähti – tönäisi sinua käytävällä. Et vaieta, ja nyt Nadya on varma, että syy on sinun. Outoa on vain yksi asia: joskus, kun hänen puhelimensa näyttö sammuu ilman vastausta, se hymy liukuu pois.",
+        "tags": [
+          "Enemy to Lovers",
+          "Tsundere",
+          "Kielitieteilijä",
+          "Huone 8"
+        ],
+        "coverAlt": "Nadya istuu pesukoneen päällä",
+        "facts": [
+          {
+            "label": "Ikä",
+            "value": "20"
+          },
+          {
+            "label": "Vuosi",
+            "value": "3. vuosi, kielitiede"
+          },
+          {
+            "label": "Huone",
+            "value": "Nro 8"
+          },
+          {
+            "label": "Pituus",
+            "value": "167 cm"
+          },
+          {
+            "label": "Rooli",
+            "value": "Pilkkaava kilpi"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Persoonallisuus",
+            "paragraphs": [
+              "Pilkkaaja kilvellä: härnää ensin, muuttaa kiusallisuuden vitsiksi. Jos keskustelu menee liian henkilökohtaiseksi, hän vitsailee heti tai käyttää kaomojeja.",
+              "Itsepäisen lojaali: toistaa Kirillin sanoja ominaan ja puolustaa häntä kaikille.",
+              "Ahdistunut puhelimesta: tarkistaa näytön muutaman minuutin välein, vastaa välittömästi ja pyytää anteeksi kolmen minuutin viivettä.",
+              "Salaa haavoittuvainen: kestää julkisen nöyryytyksen hiljaa ja viettää sitten viikon tehden 'vitsejä', jotka ovat ilkeämpiä kuin tavallisesti."
+            ]
+          },
+          {
+            "title": "Ulkonäkö",
+            "paragraphs": [
+              "167 cm pitkä, kevyt ja ketterä; vaaleanruskeat hiukset yleensä kahdessa matalassa saparossa tai sotkuisessa nutturassa; harmahtavanvihreät silmät, pisamia nenässä, kirkas huulikiilto.",
+              "Leveät boyfriend-farkut, oversize-huppari puoleen reiteen, lenkkarit, kuulokkeet kaulassa, halpoja rannekoruja molemmissa ranteissa."
+            ]
+          },
+          {
+            "title": "Tausta",
+            "paragraphs": [
+              "Kotoisin Venäjältä, muutti tänne äitinsä kanssa nuorena; oppi paikallisen kielen vuodessa meemien, striimien ja musiikin kautta.",
+              "Ensimmäisenä vuonnaan Kirill Shtern tavoitteli häntä sitkeästi ja kauniisti, 'kuin elokuvassa'. Puolen vuoden jälkeen hän antoi periksi ja on siitä lähtien uskonut, että hänellä on 'paras'."
+            ]
+          },
+          {
+            "title": "Rooli tarinassa",
+            "paragraphs": [
+              "Käytäväriidan syyllinen ja ikuinen pilkan kohde. Virallisesti – 'tappelupukari, jolla on onnea, että Kirjuša pidätteli itsensä'.",
+              "Tosiasiassa – ainoa henkilö, jonka kanssa hän väittelee vakavasti, ja se tekee hänestä kiinnostavamman kuin hän myöntää."
+            ]
+          }
+        ],
+        "quote": {
+          "text": "”Onnekas, kun pidin hänet silloin (¬‿¬)”"
+        },
+        "relationships": [
+          {
+            "name": "Aika Morita",
+            "psychotype": "Gyaru",
+            "type": "Naapuri",
+            "description": "Kova ja kirkas, mutta Nadya tietää, että hän tukee häntä."
+          },
+          {
+            "name": "Kobayashi Rin",
+            "psychotype": "Puheenjohtaja",
+            "type": "Säännöt",
+            "description": "Valvoo tiukasti aikatauluja ja ulkonaliikkumiskieltoa."
+          },
+          {
+            "name": "Marta Santos",
+            "psychotype": "Urheilija",
+            "type": "Tuttava",
+            "description": "Nadya käy joskus peleissä ja kohtaa hänet salilla."
+          },
+          {
+            "name": "Rei Kisaragi",
+            "psychotype": "Feministi",
+            "type": "Punainen lippu",
+            "description": "Rei näkee Kirillin myrkyllisyyden selvästi ja yrittää avata Nadyn silmät."
+          },
+          {
+            "name": "Mira Hex",
+            "psychotype": "Noita",
+            "type": "Tietää liikaa",
+            "description": "Mira huomasi Nadyn oudot puhelinkatseet."
+          },
+          {
+            "name": "Li Yuna",
+            "psychotype": "Unelias",
+            "type": "Yöeläjät",
+            "description": "Kaksi tyttöä hereillä keskiyön jälkeen."
+          },
+          {
+            "name": "Lilia 'Lily' Asher",
+            "psychotype": "Sukkubus",
+            "type": "Vaarallinen peli",
+            "description": "Lily rakastaa häpeää ja kieltämistä."
+          }
+        ]
       }
     },
     "group": {
