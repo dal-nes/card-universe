@@ -286,7 +286,7 @@
 .group-teaser {
   position: relative;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(280px, 350px) 1fr;
   gap: clamp(1.5rem, 4vw, 3rem);
   align-items: center;
   padding: clamp(1.6rem, 4vw, 3rem);
@@ -320,7 +320,7 @@
   transform: rotate(0deg) scale(1.015);
 }
 .group-teaser__cover img {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 3 / 4;
   width: 100%;
   object-fit: cover;
 }
@@ -1151,4 +1151,28 @@
   position: relative;
   margin-top: 0;
   margin-bottom: 0.8rem;
+}
+
+
+/* =========================================
+   ФИКС ДЛЯ ВЕРТИКАЛЬНОЙ ОБЛОЖКИ ГРУППЫ
+   ========================================= */
+.group-teaser {
+  grid-template-columns: minmax(300px, 380px) 1fr !important;
+  align-items: center !important;
+}
+
+.group-teaser__cover {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.group-teaser__cover img {
+  aspect-ratio: 3 / 4 !important; /* Делаем картинку строго вертикальной */
+  width: 100%;
+  height: auto;
+  object-fit: cover !important; /* Заполняет блок без искажений */
+  object-position: top center; /* Фокус на верхнюю часть (лица) */
+  border-radius: var(--radius-m);
 }
