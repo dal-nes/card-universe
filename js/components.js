@@ -34,7 +34,7 @@ window.SL = window.SL || {};
       ];
     }
     
-    links.push({ page: "discord", href: "https://discord.gg/Kjnr8nKnU", label: t("navigation.discord"), external: true });
+    links.push({ page: "discord", href: "https://discord.com/channels/1545168469497221140/1545173861568483348", label: t("navigation.discord"), external: true });
 
     links.forEach((link) => {
       const a = el("a", { attrs: { href: link.href } });
@@ -102,7 +102,7 @@ window.SL = window.SL || {};
           { href: "group.html", key: "navigation.group" }
         ];
       }
-      links.push({ href: "https://discord.gg/Kjnr8nKnU", key: "navigation.discord", external: true });
+      links.push({ href: "https://discord.com/channels/1545168469497221140/1545173861568483348", key: "navigation.discord", external: true });
       
       links.forEach((link) => {
         const a = el("a", { attrs: { href: link.href } });
